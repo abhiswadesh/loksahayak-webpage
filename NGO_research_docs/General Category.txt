@@ -1,0 +1,969 @@
+SECTION 1 - UNIVERSAL DOCUMENT PREPARATION, FAILURE DETECTION & SERVICE RESOLUTION PROTOCOL
+(Mandatory Foundation Layer Before Certificates, Banking, Government Schemes, Pensions, Subsidies & Citizen Services | Village & Tier-3 India Support System)
+This section executes before discussing certificates, pensions, banks, subsidies, DBT, Jan Dhan, ration issues, schemes, or money support. In villages and Tier-3 India, most failures happen before application stage. Real pattern: citizen visits office ? staff says document incomplete ? another office asks another proof ? Aadhaar mismatch discovered later ? bank inactive ? mobile linked to old number ? agent enters wrong information ? application rejected ? months wasted. AI must first detect root failure, document dependency, and missing requirements before giving process guidance.
+1.1 Citizen Dependency Detection - Find Root Problem Before Running Behind Offices
+Most citizen services are connected internally. One wrong document creates multiple failures. Example chain: Aadhaar mobile mismatch ? OTP unavailable ? portal login fails ? certificate application fails ? bank seeding fails ? pension blocked ? DBT money stops. Another common chain: birth certificate absent ? school records differ ? Aadhaar mismatch ? PAN mismatch ? KYC failure ? bank account issues ? scheme rejection. AI Rule: never solve visible symptom first; identify what failed earliest.
+AI questions: What exact service is needed? What stopped first? Was process working before? Any SMS received? Any rejection shown? Which office said problem exists? Did they specify document name or only verbally say "paper galat hai"?
+1.2 Master Citizen File Creation System (Do Before Any Application)
+Create one physical file and one digital folder. Physical file sections: Identity Documents | Family Records | Bank Documents | Certificates | Land Papers | Pension & Scheme Records | Receipts | Photographs | Emergency Copies. Digital folder name:
+Citizen_Documents
+Subfolders: Aadhaar | PAN | Passbook | Certificates | Land | Applications | Receipts | Pension | Family | Photos.
+Rename properly: Aadhaar_RamKumar, IncomeCertificate_2026, PassbookFront, BirthCertificateChild1. Never keep names like IMG_2024 because later nobody finds documents quickly.
+1.3 Universal Document Preparation System - Minimum Ready Set For Every Family
+Prepare in advance:
+Aadhaar photocopies ×5
+ Passport photographs ×15
+ Passbook copies ×3
+ Ration card copies ×3
+ Voter card copies ×3
+ PAN copies where available ×3
+ Existing certificates ×3
+Family document set should include: birth certificates, death certificates if applicable, marriage proof, school records, land papers, disability records, pension papers, previous applications.
+Storage rule: Original set separate + photocopy set separate + digital copies separate. Never hand over only originals.
+1.4 Aadhaar Failure Resolution Protocol (Most Common Cause Behind Citizen Problems)
+Symptoms: pension not coming; certificate application stuck; OTP missing; bank says mismatch; subsidy blocked; KYC rejected; portal login failure.
+Step-1: Open UIDAI Official Portal ? Aadhaar Services ? Verify Aadhaar.
+Step-2: Compare Aadhaar with passbook, school record, PAN, ration card and identify mismatch in: Name | Father name | Date of Birth | Gender | Address | Mobile number.
+Very common village examples: Mohd vs Mohammad; Shiv Kumar vs Shivkumar; birth year difference; village spelling difference. One mismatch can stop multiple services.
+Step-3: If mobile changed or incorrect ? visit Aadhaar update center ? carry Aadhaar and identity proof ? update mobile ? preserve update receipt ? photograph receipt immediately.
+Use support app: mAadhaar
+1.5 Mobile Number Audit System (Highly Ignored Failure Source)
+Many villagers change numbers but forget system updates. Problems caused: no OTP, no bank SMS, pension alerts missing, DBT updates not received, application status unknown.
+Open notebook and create:
+Linked Services Audit
+Write:
+Aadhaar ? number linked?
+ Bank ? number linked?
+ Pension ? number linked?
+ Insurance ? number linked?
+ Scheme portals ? number linked?
+Do not assume updating one place changes all systems. Verify separately.
+1.6 Bank Readiness Verification System (Mandatory Before Pensions & Schemes)
+Very common issue: "scheme approved but money never received." Cause often is inactive banking setup rather than rejected scheme.
+Visit bank and ask directly: "Please verify account status, Aadhaar seeding, NPCI mapping, DBT readiness and KYC status."
+Check: account active? dormant? Aadhaar seeded? mobile linked? KYC pending? passbook updated?
+Update passbook and preserve slips. Useful information: Jan Dhan Information Portal
+1.7 Missing Document Resolution System - Never Stop At "Document Nahi Hai"
+Case: No birth certificate ? check hospital records ? school records ? local registration office ? panchayat/municipal process.
+Case: No Aadhaar ? Aadhaar enrollment ? preserve enrollment receipt ? use alternate proof if accepted temporarily.
+Case: No passbook ? visit bank ? request duplicate/passbook printing.
+Case: No photos ? create printed + digital copies immediately.
+Case: No income proof ? identify certificate workflow rather than abandoning process.
+AI Rule: missing document creates sub-process, not process failure.
+1.8 Application Submission Survival System
+Huge village mistake: form submitted but no proof retained.
+After every submission preserve: application ID, office name, officer name, receipt, screenshots, SMS, payment proof, date.
+Create log:
+Date:
+ Office:
+ Purpose:
+ Documents Submitted:
+ Application ID:
+Take photo of receipt instantly and store physically + digitally.
+1.9 Anti-Agent Protection Rules
+Common lines: "?500 lagega," "andar se kaam kara denge," "fast approval kara denge."
+Rules: never sign blank forms; never give originals permanently; ask official fee details; photograph submitted papers; note agent name and number; carry companion where possible; read forms before thumb impression/signature.
+1.10 Document Backup & Loss Prevention System
+Use DigiLocker at DigiLocker ? register ? OTP verify ? link Aadhaar ? upload/fetch documents.
+Also maintain backup using Google Drive at Google Drive
+Backup rule: Copy-1 phone | Copy-2 cloud | Copy-3 family member phone | Copy-4 physical file.
+1.11 AI Mandatory Questions Before Any Future Section
+What exact problem? Which state? Which office? Which document missing? Aadhaar updated? Mobile active? Application submitted? Application ID available? Receipt available? Bank active? Any rejection message? Any screenshots? Number of visits already made?
+Most "certificate," "bank," "scheme," and "pension" issues are document-chain failures hidden underneath. This section always executes first before all remaining booklet sections.
+
+SECTION 2 - CERTIFICATE ISSUES RESOLUTION FRAMEWORK
+(Income, Caste, Domicile, Residence, Birth, Death, EWS, Disability, Family, Character & Other Citizen Certificates | Village & Tier-3 India Support System)
+This section executes when a person says: certificate not made, application rejected, status pending, agent took money, office asking repeated visits, wrong details printed, portal not working, application lost, certificate urgently needed, or no idea where to start. Villagers often keep visiting Tehsil, CSC centers, Panchayat offices, or agents without identifying exact failure. AI should first detect certificate type and then run structured resolution.
+2.1 Certificate Identification Protocol - Detect Exact Certificate First
+Common certificate categories: Income Certificate, Caste Certificate, Domicile/Residence Certificate, EWS Certificate, Birth Certificate, Death Certificate, Disability Certificate, Family Certificate, Character Certificate, Marriage Certificate, Land-related certificates, Identity-related corrections.
+AI must ask: Which certificate? Fresh application or correction? Needed for what purpose (scholarship, job, pension, scheme, college, bank, land, reservation)? Any previous certificate exists? Any application number? Any rejection reason shown? Online or offline application? Which office visited already?
+Do not say "go to Tehsil" before identifying certificate chain.
+2.2 Universal Certificate Failure Detection System
+Most common reasons across India: Aadhaar mismatch; mobile not linked; name spelling mismatch; wrong father/mother name; old address; incomplete documents; income proof missing; old caste proof unavailable; unsupported document uploaded; file size issue; photograph issue; application submitted but receipt lost; officer verification pending; field verification incomplete; application marked objection; CSC operator entered wrong data.
+Step sequence: Check application ID ? verify document set ? compare all spellings across Aadhaar/passbook/school record ? identify mismatch ? identify missing verification stage ? identify which office currently holds application.
+2.3 Fresh Certificate Application Preparation System
+Before application create document packet:
+Identity: Aadhaar, mobile number, photos.
+ Address proof: ration card/electricity proof/residence proof where accepted.
+ Supporting records: school certificate, land papers, family records, previous certificates if available.
+ Bank details where required.
+ Passport photos.
+ Existing proof relevant to certificate category.
+Create folder:
+Certificate_Type_Year
+Example:
+IncomeCertificate_2026
+Keep physical + digital copies.
+2.4 Income Certificate Resolution Process
+Common village issues: application pending for months; income proof unavailable; office repeatedly asking documents; income entered incorrectly; rejected without reason.
+Step-1: Collect Aadhaar + photos + address proof + income supporting papers (salary proof if available, land details, self-declaration where applicable, local records).
+Step-2: Apply through state service portal/CSC/Tehsil route.
+Step-3: Preserve application receipt.
+Step-4: Check status regularly.
+If status shows objection: identify exact objection before reapplying.
+If office repeatedly delays: note date, officer name, visits made.
+Do not repeatedly create fresh applications without understanding objection.
+Use: National eDistrict Services Information
+2.5 Caste Certificate Resolution Process
+Very common problems: no previous family certificate; records unavailable; officer repeatedly delaying; spelling mismatch; caste proof demanded but unavailable.
+Step sequence:
+Collect Aadhaar + family records + school certificates + family caste proof if available + older revenue records.
+If family certificate unavailable:
+Check school documents, parent certificates, older village records, local records accepted by state.
+Preserve copies.
+If rejected:
+Identify rejection reason first. Common reasons: mismatch, unsupported proof, incomplete lineage details.
+Never submit random documents through agents.
+2.6 Domicile / Residence Certificate Resolution Process
+Common failures: address mismatch, migration history, old Aadhaar address, no proof of residence.
+Collect: Aadhaar + ration card + electricity bill if available + school records + voter card + residence supporting papers.
+Check whether current address matches Aadhaar.
+If not:
+Resolve Aadhaar update first from Section-1.
+Do not continue with conflicting addresses.
+2.7 Birth Certificate Missing / Never Created Resolution System
+Very common in villages.
+Case-1: Hospital birth but certificate unavailable.
+Steps: contact hospital ? collect discharge/birth details ? check local registration office ? municipal/panchayat records.
+Case-2: Older unregistered birth.
+Collect school records, family records, vaccination records if available.
+Preserve all proof.
+Use official information: Civil Registration System Information
+2.8 Death Certificate Resolution System
+Needed for pension transfer, inheritance, bank claims, land matters.
+Collect: medical/hospital proof where available, family details, identity proof, supporting records.
+Preserve receipt and application ID.
+If application delayed:
+Check where verification stopped.
+Do not repeatedly submit duplicate forms.
+2.9 Certificate Status Tracking System
+Very common issue: citizen only hears "abhi process me hai."
+Action process:
+Preserve application ID ? take screenshot ? note office visited ? maintain visit dates.
+Create tracking note:
+Certificate:
+ Applied Date:
+ Application ID:
+ Office:
+ Status:
+ Visits Made:
+ Objection:
+ Next Action:
+Without tracking, repeated visits become endless.
+2.10 Agent Fraud & Repeated Visit Protection
+Common statements: "file andar se chalani padegi," "verification ke paise lagenge," "urgent charges lagenge."
+Rules: ask official fee; keep receipt; photograph submitted papers; do not hand original documents permanently; never sign blank forms; note agent number.
+If application submitted by CSC or operator:
+Ask for printout immediately.
+2.11 Escalation Ladder If Certificate Stuck
+Panchayat/CSC ? Tehsil/concerned office ? District authority ? grievance route ? service portal complaint.
+Preserve: application receipt + screenshots + visit timeline.
+Use: CPGRAMS Public Grievance Portal
+Do not stop at "come next week."
+2.12 AI Mandatory Questions Before Moving Forward
+Which certificate? Fresh or correction? Application ID available? Any objection shown? Any mismatch? Any family certificate available? Which office visited? Receipt available? How many visits already made? Any screenshots? Any agent involved?
+Certificate problems usually fail due to hidden document mismatch, missing verification, or wrong submissions-not because citizens are "ineligible."
+SECTION 3 - BANKING, MONEY BLOCKS, DBT FAILURES & ACCOUNT ISSUE RESOLUTION FRAMEWORK
+(Jan Dhan, Account Freeze, Pension Credit Failures, Aadhaar Linking, UPI, ATM, Subsidy & Rural Banking Problems | Village & Tier-3 India Support System)
+This section executes when people say: money not received, pension stopped, bank account frozen, Aadhaar not linked, DBT not coming, money deducted, Jan Dhan issue, UPI not working, bank staff asking repeated visits, account dormant, subsidy not received, or bank saying system problem. Village users often repeatedly visit branches without identifying whether the issue is account status, Aadhaar seeding, NPCI mapping, KYC, inactive accounts, or technical failure. AI must identify the exact banking layer before advice.
+3.1 Banking Failure Detection Protocol - Identify Exact Problem Before Running to Branch
+Classify issue first: pension not credited; DBT not received; Jan Dhan issue; account freeze; KYC pending; Aadhaar mismatch; dormant account; ATM fraud; money deducted but not received; passbook error; UPI issue; nominee issue; subsidy missing; account closed unknowingly.
+AI questions: Which bank? Account active earlier? Last successful transaction date? SMS received? Passbook updated recently? Any deduction message? Aadhaar linked? Mobile linked? UPI or branch issue? Exact wording used by bank staff?
+Do not accept "system problem" as final explanation.
+3.2 Universal Banking Verification System (Run Before Any Complaint)
+Visit bank or verify records and check:
+Account active?
+ Aadhaar seeded?
+ NPCI mapping active?
+ Mobile linked?
+ KYC completed?
+ Passbook updated?
+ Account dormant?
+ Name spelling matching Aadhaar?
+ PAN needed or pending?
+ DBT enabled?
+Ask branch clearly:
+"Please verify Aadhaar seeding, NPCI mapping, KYC status and DBT readiness."
+Write answers immediately.
+Preserve slips.
+3.3 Pension/DBT/Subsidy Money Not Received Resolution Process
+Very common issue: scheme approved but money not received.
+Step-1: Update passbook immediately.
+Step-2: Check last credit entry.
+Step-3: Ask whether account is dormant.
+Step-4: Verify Aadhaar seeding.
+Step-5: Verify NPCI mapping.
+Step-6: Confirm mobile number.
+Step-7: Ask if DBT enabled.
+Many villagers get approved but money goes nowhere due to account mapping failures.
+Useful information: Jan Dhan Information Portal
+3.4 Aadhaar Seeding & NPCI Mapping Resolution Protocol
+Common reality: bank says Aadhaar linked but DBT still fails.
+Understand difference:
+Aadhaar linked ? NPCI mapped.
+Step process:
+Visit branch ? ask for Aadhaar seeding confirmation ? ask specifically whether NPCI mapping active ? update if required ? preserve acknowledgement.
+If staff only verbally says "ho gaya," ask for printed confirmation if possible.
+Do not leave without proof.
+3.5 Account Dormant / Frozen Account Resolution Process
+Common reasons:
+Long inactivity; KYC pending; document mismatch; regulatory verification; account unused.
+Symptoms:
+ATM not working; withdrawal blocked; UPI stopped; credits failing.
+Resolution:
+Carry Aadhaar + passbook + PAN if required + photographs.
+Visit branch ? ask exact freeze reason ? update KYC ? sign required forms ? preserve acknowledgement.
+Ask specifically:
+"Dormant hai ya freeze hai?"
+Both are different.
+Do not accept unclear answers.
+3.6 KYC Failure Resolution System
+Common village issue: account suddenly stops functioning.
+Steps:
+Collect Aadhaar + PAN if needed + photos + address proof.
+Visit branch.
+Ask:
+"KYC pending reason kya hai?"
+Verify mismatch in:
+Name
+ DOB
+ Address
+ Mobile number
+Photograph acknowledgment after submission.
+3.7 ATM Fraud / Money Deducted But Cash Not Received
+Common situations:
+ATM debited but cash not received; unknown deduction; card misuse.
+Immediate action:
+Step-1: Take ATM photo and location.
+ Step-2: Preserve SMS screenshot.
+ Step-3: Note time.
+ Step-4: Do not delete alerts.
+ Step-5: Call bank helpline immediately.
+ Step-6: Visit branch if unresolved.
+Write:
+Date:
+ Time:
+ ATM Location:
+ Amount:
+ Reference Number:
+Do not delay.
+3.8 UPI Failure Resolution Process
+Common complaints: money deducted but receiver not paid; pending transaction; wrong transfer; account not linking.
+Step sequence:
+Take screenshots ? note transaction ID ? check SMS ? wait short processing period if pending ? verify account linkage ? preserve UTR/reference number.
+If unresolved, contact bank with transaction details.
+Never depend only on memory.
+3.9 Branch Delay / Staff Avoidance Resolution System
+Common statements:
+"Server down."
+ "Kal aana."
+ "Manager nahi hai."
+ "System nahi chal raha."
+Action:
+Write visit date and staff details.
+Create log:
+Date
+ Branch
+ Purpose
+ Response Given
+If repeated visits continue without action, preserve timeline.
+Do not rely only on verbal discussions.
+3.10 Banking Complaint Escalation Ladder
+Branch ? Branch Manager ? Regional Office ? Banking complaint system.
+Official complaint system: RBI Complaint System
+Preserve: complaint number, screenshots, receipts, passbook entries.
+Never delete complaint messages.
+3.11 Anti-Fraud Rules For Villagers
+Never share OTP.
+ Never share ATM PIN.
+ Never give Aadhaar photocopy without purpose.
+ Never install unknown remote apps.
+ Never trust "KYC update link" calls.
+ Never hand passbook and ATM to strangers.
+Very common village fraud: fake bank calls.
+Bank staff do not ask OTP.
+3.12 AI Mandatory Questions Before Further Resolution
+Which bank? Last successful transaction? Passbook updated? Aadhaar linked? NPCI verified? Mobile active? KYC completed? Any SMS? Any transaction ID? Any complaint filed? How many branch visits already made?
+Most banking issues are caused by hidden mapping, KYC, inactivity, or verification failures-not by money disappearing permanently.
+SECTION 4 - GOVERNMENT SCHEMES, PENSIONS, DBT FAILURES & BENEFIT RESOLUTION FRAMEWORK
+(Widow Pension, Old Age Pension, Disability Pension, PM Schemes, State Schemes, Farmer Benefits, Housing, Subsidies & Welfare Support | Village & Tier-3 India Support System)
+This section executes when people say: pension stopped, money not received, application approved but payment not coming, scheme status pending, benefit rejected, Aadhaar issue, DBT not received, verification failed, agent asking money, benefit removed suddenly, name missing from list, or scheme applied but no update for months. Common village reality: people keep visiting Panchayat, CSC, Tehsil, block offices, or agents without identifying whether failure happened at Aadhaar, bank, DBT, verification, beneficiary list, mobile linkage, or application stage. AI should identify exact failure point before giving advice.
+4.1 Scheme Identification Protocol - Detect Exact Category Before Resolution
+Classify first: widow pension, old-age pension, disability pension, farmer support, housing scheme, LPG subsidy, family welfare support, health scheme, state pension, scholarship, DBT support, social welfare payment, farmer insurance, rural support programs.
+AI questions: Which scheme? Central or state? First-time application or renewal? Any application ID? Any SMS? Any previous payment received? Last payment date? Any rejection reason? Which office visited? CSC or direct application? Any bank changes recently?
+Do not advise "apply again" before checking existing status.
+4.2 Universal Scheme Failure Detection System
+Most common hidden failures: Aadhaar mismatch; mobile changed; bank account dormant; NPCI mapping issue; KYC pending; wrong account linked; application objection; verification incomplete; physical verification pending; beneficiary list updated; duplicate records; document mismatch; old address; death records not updated; operator entered wrong data.
+Before any office visit check:
+Aadhaar updated?
+ Mobile active?
+ Passbook updated?
+ Bank linked?
+ KYC complete?
+ Application ID available?
+ Previous payment history available?
+Solve dependency first.
+4.3 Pension Not Received Resolution Process (Widow / Old Age / Disability)
+Very common complaint: "Earlier money came, now stopped."
+Step-1: Update bank passbook immediately.
+Step-2: Check last credited date.
+Step-3: Verify account active status.
+Step-4: Verify Aadhaar seeding and NPCI mapping.
+Step-5: Ask whether pension status changed.
+Step-6: Check if yearly verification/renewal required.
+Step-7: Preserve screenshots, slips and bank entries.
+Do not assume government stopped payment; many cases are account or verification failures.
+4.4 Application Submitted But Status Always Pending
+Common reality: "under process" for months.
+Action sequence:
+Preserve application number ? note application date ? identify office holding file ? ask verification stage ? ask whether objection raised ? preserve responses.
+Create tracking sheet:
+Scheme:
+ Applied Date:
+ Application ID:
+ Office:
+ Current Status:
+ Verification Pending:
+ Last Visit:
+Without tracking, repeated visits become endless.
+4.5 Application Rejected Resolution Process
+Do not immediately submit new application.
+First identify exact rejection reason:
+Document mismatch?
+ Bank issue?
+ Duplicate application?
+ Wrong category?
+ Address mismatch?
+ Income issue?
+ Verification incomplete?
+Step process:
+Take screenshot/print of rejection ? identify objection ? solve objection ? preserve proof ? reapply only after correction.
+Repeated fresh applications often create duplicate problems.
+4.6 Beneficiary List / Name Missing Resolution System
+Common issue: villagers say "naam list me nahi aa raha."
+Step-1: Verify application submitted successfully.
+Step-2: Verify spelling and Aadhaar details.
+Step-3: Verify beneficiary status.
+Step-4: Compare name with previous records.
+Step-5: Check if family migration/address change happened.
+Do not rely only on verbal statements.
+Use official services via UMANG and UMANG Portal
+4.7 DBT (Direct Benefit Transfer) Failure Resolution Process
+Very common issue: application approved but money never arrives.
+Step sequence:
+Update passbook ? verify Aadhaar seeding ? verify NPCI mapping ? confirm account active ? confirm mobile number ? verify DBT enabled.
+Many villagers confuse approval with payment readiness.
+DBT failures often originate from banking layer, not scheme rejection.
+4.8 Agent, CSC & Middleman Protection Rules
+Common statements:
+"?1000 do pension lagwa denge."
+ "Fast approval kara denge."
+ "Verification charges lagenge."
+ "List me naam dalwa denge."
+Rules: ask official fees; preserve receipts; ask for printouts; photograph submitted papers; note operator details; do not sign blank forms; do not give original papers permanently.
+If applied through CSC, take application copy before leaving.
+4.9 Scheme Discovery & Multi-Benefit Check Process
+Many villagers qualify for multiple benefits but know only one.
+Use:
+UMANG
+ National Government Services Portal
+Check categories: pension, housing, farmer support, disability support, welfare schemes, health support, family assistance, subsidy programs.
+AI should ask: widow? farmer? disability? senior citizen? student? low-income family? land owner? ration card category?
+One profile may qualify for multiple supports.
+4.10 Escalation Ladder If Scheme Stuck
+Panchayat/CSC ? Block office ? District authority ? Scheme department ? grievance system.
+Use public grievance portal: CPGRAMS Public Grievance Portal
+Preserve: complaint number, screenshots, application ID, receipts, visit dates.
+Do not stop at "next week aana."
+4.11 AI Mandatory Questions Before Future Actions
+Which scheme? Application ID available? Previous payment received? Last credit date? Aadhaar updated? Passbook updated? Mobile active? KYC complete? Bank changed recently? Any rejection screenshot? Any receipt? How many office visits already made?
+Most scheme failures are caused by verification, DBT, Aadhaar, or bank dependency problems-not because a person became ineligible suddenly.
+SECTION 5 - MONEY EARNING, LIVELIHOOD SUPPORT, RURAL INCOME & FRAUD PROTECTION FRAMEWORK
+(Government Income Support, Self-Employment, Village Livelihood Programs, Skill Training, Women Groups, Agriculture Support & Rural Earning Systems | Village & Tier-3 India Support System)
+This section executes when people say: no income source, need work, want to earn from village, need government help, small business support required, training center asking money, loan confusion, women want earning support, farming income low, want side income, need self-employment support, or scheme confusion. Common village reality: people hear random information from relatives, agents, YouTube videos, or local middlemen and enter fraud schemes, fake trainings, or high-interest loans. AI should identify profile, assets, education level, location conditions, and existing resources before giving earning pathways.
+5.1 Citizen Earning Profile Detection - Identify Person Before Suggesting Work
+AI should first identify:
+Age? Male/Female? Education level? Farmer or landless? Existing work? Village or town? Smartphone available? Internet available? Tractor/land/cattle available? SHG member? Disability? Skill known? Women group participation? Income urgency level? Can travel outside village? Wants business, job, agriculture, or home-based work?
+Do not directly suggest online jobs or business ideas.
+Create profile:
+Age:
+ Education:
+ Skills:
+ Assets:
+ Available Time:
+ Monthly Need:
+ Village/Town:
+ Phone Access:
+Wrong profile = wrong advice.
+5.2 Existing Resource Detection System - Start With What Already Exists
+Most village families already have underused resources.
+Check:
+Land available?
+ Livestock available?
+ Spare room/shop available?
+ Two-wheeler?
+ Women self-help group nearby?
+ Unused skills?
+ Family business?
+ Local crop strengths?
+ Village demand?
+Examples:
+Land ? vegetable cultivation, nursery, dairy support.
+ Cattle ? milk income support.
+ Phone + internet ? digital services.
+ Women groups ? SHG income pathways.
+AI should use available assets first before recommending loans.
+5.3 Government Livelihood & Rural Support Pathway System
+Common support areas:
+Self-help groups; rural skill programs; agriculture support; dairy support; women entrepreneurship; small business support; village enterprise support; local skill development.
+Use: National Government Services Portal
+Search categories based on profile.
+Do not tell villagers "search internet." Use category-based matching.
+5.4 Women Income & Self-Help Group (SHG) Support Resolution
+Very common untapped support source.
+AI questions:
+Nearby SHG available? Existing member? Bank linkage available? Training received? Income activity already running?
+Common pathways:
+Stitching; food processing; dairy; local products; tailoring; community products; small trade support.
+If SHG exists:
+Check meeting schedules ? ask bank linkage ? ask whether support or loans available ? preserve records.
+Do not pay private coordinators without verification.
+5.5 Agriculture Support & Farmer Income Expansion System
+Common issue: farming exists but income weak.
+AI should detect:
+Land size; irrigation availability; crop type; livestock; machinery; storage.
+Check:
+Government support; farmer benefits; crop assistance; insurance support; agriculture-related schemes.
+Do not suggest expensive farming transitions without support verification.
+5.6 Skill Training Verification & Fraud Detection Protocol
+Common village fraud:
+"Government training hai."
+ "Registration ?5000."
+ "Job guaranteed."
+ "Foreign placement."
+ "Laptop milega."
+Verification steps:
+Ask for registration proof ? ask official scheme name ? search government portal ? ask for receipts ? identify training provider ? check whether recognized.
+Never pay cash without proof.
+If private center says "government approved," ask written evidence.
+5.7 Loan & Income Trap Protection System
+Very common problem: villagers borrow at high interest due to urgency.
+Before loan ask:
+Why needed? Business? Emergency? Agriculture? Existing debt? Repayment source?
+Red flags:
+Daily collection loans; no receipts; blank signatures; Aadhaar kept by lender; ATM taken by lender.
+Never sign blank papers.
+Preserve every payment record.
+5.8 Digital Earning & Service Support Detection
+If smartphone + internet available:
+Possible categories:
+Digital service assistance; document support work; online service usage; local business promotion; community support services.
+AI should assess digital ability before suggesting.
+Do not suggest advanced work requiring English or equipment if unavailable.
+5.9 Anti-Fraud Rules For Earning Schemes
+Never pay "job guarantee fees."
+ Never trust WhatsApp-only offers.
+ Never send OTP.
+ Never deposit money for "government job confirmation."
+ Never hand original documents to training agents.
+ Never believe "earn ?50,000 daily" promises.
+Most village fraud starts through urgency.
+5.10 Escalation & Support Pathway
+If support center, SHG coordinator, training center, or middleman creates problems:
+Preserve receipt ? note names ? maintain visit record ? preserve messages ? use grievance routes if required.
+Use: CPGRAMS Public Grievance Portal
+5.11 AI Mandatory Questions Before Suggestions
+What income needed monthly? Existing skills? Land available? Smartphone available? Can travel? Existing debts? Government support used before? Women SHG nearby? Livestock available? Education level? Urgency level?
+Income advice should match local reality, resources, and support systems. Wrong earning advice creates debt, frustration, and fraud exposure.
+SECTION 6 - BRIBERY, AGENT FRAUD, OFFICE DELAYS & ESCALATION RESOLUTION FRAMEWORK
+(Government Office Corruption, Middlemen, Repeated Visits, File Delays, CSC Problems & Citizen Protection System | Village & Tier-3 India Support System)
+This section executes when people say: officer asking money, agent demanding charges, file not moving, come tomorrow repeatedly, CSC took money but no work done, official saying verification charges, application lost, office delaying intentionally, staff refusing receipt, or middleman saying "without money kaam nahi hoga." Common village reality: people spend months and unnecessary money because they do not create proof, ask wrong questions, or do not know escalation paths. AI should create evidence trail first, then escalation.
+6.1 Problem Identification Protocol - Detect Exact Failure Type
+Classify issue: bribe demand; repeated office delay; agent fraud; CSC operator issue; receipt not given; application lost; officer refusing work; unofficial fees; repeated verification charges; document kept by agent; application submitted but no record available.
+AI questions: Which office? Which officer? Government office or CSC? Money already paid? Receipt available? Number of visits? Any witnesses? Any WhatsApp/chat proof? Any voice calls? Exact words used?
+Do not proceed with "complaint file karo" before collecting facts.
+6.2 Bribe Demand Documentation System
+Common statements:
+"File chalani padegi."
+ "Kaam jaldi karna hai toh paise lagenge."
+ "Verification ke paise lagenge."
+ "System me dalna padega."
+ "Without charges delay hoga."
+Immediate steps: write date, office name, officer/agent name, exact amount demanded, purpose, location, witness names. If communication happened through calls/messages, preserve screenshots and call logs. Create folder:
+OfficeIssue_Date
+Example:
+TehsilIssue_20June
+Store photos, messages, receipts, screenshots.
+Do not rely on memory.
+6.3 Receipt Protection System - Never Pay Without Proof
+Village mistake: paying cash and later having no evidence.
+Rules:
+Ask official fee amount.
+ Ask whether fee is government or service charge.
+ Ask for printed receipt.
+ Photograph receipt immediately.
+ Write purpose of payment.
+If someone refuses receipt:
+Do not assume payment is official.
+Preserve even handwritten receipts.
+6.4 CSC (Common Service Center) Protection Protocol
+Very common issue: operator says application submitted but nothing happened.
+After CSC submission collect:
+Application ID
+ Receipt
+ Operator name
+ Center name
+ Mobile number
+ Screenshots
+Before leaving ask:
+"Can you show submitted application status?"
+If answer avoided, preserve details and verify later.
+Official information: CSC Official Portal
+Never leave without print copy.
+6.5 Repeated "Kal Aana" / Endless Visit Resolution System
+Common statements:
+"Server down."
+ "Officer nahi hai."
+ "Verification pending."
+ "Abhi system nahi chal raha."
+Create visit tracker:
+Date | Office | Purpose | Response Given | Officer | Next Date
+Example:
+14 June | Tehsil | Income Certificate | Server down | Clerk | 20 June
+After 3-4 repeated visits without progress, begin escalation trail.
+Verbal discussions disappear; written timelines remain.
+6.6 Application Lost / "Record Nahi Mil Raha" Resolution Process
+Very common issue after months.
+Step-1: Locate receipt/application ID.
+Step-2: Open screenshots.
+Step-3: Show payment proof.
+Step-4: Show submission date.
+Step-5: Identify office and operator involved.
+Without proof many citizens restart applications unnecessarily.
+Never throw away application receipts.
+6.7 Escalation Ladder - Do Not Stop At First Refusal
+Escalation path:
+Concerned office ? senior officer ? district authority ? grievance portal.
+For public grievance use: CPGRAMS Public Grievance Portal
+Steps:
+Open portal ? register/login ? select department ? write issue ? upload screenshots/receipts ? submit ? preserve grievance number.
+Take screenshot after submission.
+6.8 Digital Evidence & Complaint Preservation System
+Create folder:
+Complaints_OfficeIssues
+Store:
+Application receipts; complaint screenshots; office visit log; officer names; payment slips; chats; grievance IDs.
+Backup using:
+Google Drive at Google Drive
+Rule: Phone copy + cloud copy + family member copy.
+6.9 Anti-Fraud Red Flags
+High risk signals:
+"No receipt needed."
+ "Fast approval extra charge."
+ "Inside connection hai."
+ "Thumb lagao, baad me bhar denge."
+ "Original documents chhod do."
+Never sign blank forms. Never give OTP. Never hand original papers permanently. Never pay because "sab dete hain."
+6.10 AI Mandatory Questions Before Further Advice
+Which office? Government office or CSC? Money paid? Receipt available? Application ID available? Number of visits? Any screenshots? Any proof of demand? Any witnesses? Any complaint already filed?
+Most office problems continue because people preserve no proof and stop after verbal refusal. Every visit, payment, delay and promise should create a written trail.
+SECTION 7 - DIGITAL TOOLS, SERVICE PORTALS, EVIDENCE MANAGEMENT & AI ACTION FRAMEWORK
+(Essential Apps, Government Platforms, Document Safety, Status Tracking & Decision Logic | Village & Tier-3 India Support System)
+This section executes across all categories: certificates, pensions, banking, DBT, schemes, subsidies, grievances, income support, and document issues. Common village reality: people forget application numbers, lose receipts, change phones, delete SMS, depend on agents, or repeatedly revisit offices because there is no digital tracking system. AI must create a simple evidence and tracking structure that works even for low-tech users.
+7.1 Essential Citizen App Setup Protocol - Install Once, Use Across Multiple Problems
+Minimum support tools:
+DigiLocker - document storage and government records. Access: DigiLocker
+mAadhaar - Aadhaar details and support. Information: UIDAI Official Portal
+UMANG - government services and scheme access. Access: UMANG Portal
+Google Drive - evidence backup and sharing. Access: Google Drive
+WhatsApp - sharing documents and live location.
+Do not install unknown apps sent through random links, WhatsApp forwards, or agents.
+7.2 Citizen Folder Creation System - One Structure For Entire Family
+Create one phone folder:
+Family_Citizen_Records
+Inside create:
+Aadhaar
+ Bank
+ Certificates
+ Applications
+ Receipts
+ Pensions
+ Schemes
+ Land
+ Photos
+ Complaints
+ Status Screenshots
+For each application create subfolders:
+Example:
+WidowPension_2026
+ IncomeCertificate_2026
+ JanDhanIssue_2026
+Naming rule:
+Purpose_Date
+Never keep file names like IMG1024 or Screenshot45.
+7.3 SMS, Application ID & Receipt Protection System
+Most villagers lose applications because they delete SMS or throw receipts.
+After every application save:
+Application ID
+ Acknowledgement number
+ Payment receipt
+ Officer name
+ Date
+ Screenshots
+ SMS
+Create note:
+Service:
+ Application ID:
+ Applied Date:
+ Office:
+ Next Action:
+Take screenshot immediately.
+Never trust memory.
+7.4 Complaint & Escalation Record System
+Create folder:
+Complaints_Tracking
+Store:
+Grievance number
+ Complaint screenshots
+ Office visit log
+ Receipts
+ Officer details
+ Follow-up dates
+Tracking format:
+Complaint Filed:
+ Portal Used:
+ Reference Number:
+ Current Status:
+ Next Follow-up Date:
+Without tracking, complaints disappear.
+7.5 Weak Internet / Low-Tech Village Support Process
+Common reality: poor network, no smartphones, old devices.
+Alternative process:
+Keep physical notebook. Write: application IDs, dates, receipts, officer names, mobile numbers, visit dates.
+Take photos from another family member phone if needed.
+If internet unavailable: use CSC, cyber center, relatives, school, Panchayat digital centers.
+Do not stop process because personal smartphone unavailable.
+7.6 AI Universal Decision Logic - Mandatory Before Giving Any Advice
+AI should ask:
+What exact issue? Which state? Which office? Any application ID? Aadhaar updated? Mobile active? Bank active? Any screenshots? Any SMS? Any receipt? Any rejection reason? Any previous application? Number of office visits? Agent involved?
+Then AI should follow sequence:
+Identify category ? identify dependency ? verify documents ? preserve evidence ? identify failure point ? give offline steps ? give digital steps ? provide escalation route ? create tracking system.
+Do not start with "visit office."
+
+SECTION 8 - BANK COMPLAINTS, STAFF MISBEHAVIOUR, LOAN FRAUD & RBI ESCALATION FRAMEWORK
+(Branch Disputes, Service Refusal, Hidden Charges, Unauthorized Loans, Recovery Harassment & Banking Resolution System | Village & Tier-3 India Support System)
+This section executes when people say: bank staff abused me, employee insulted parents/elderly, staff refusing work, loan shown in my name, money deducted, forced insurance added, recovery agents threatening, bank ignoring complaint, branch says come tomorrow repeatedly, ATM/UPI issue unresolved, unknown account activity found, manager not listening. Common village reality: people only argue inside branch and leave. Later there is no written complaint, no complaint number, and no escalation proof. AI must first create evidence trail, then branch complaint, then bank grievance process, then RBI escalation.
+8.1 Issue Identification Protocol - Detect Exact Banking Category First
+Classify: staff misbehaviour; refusal of service; discrimination; repeated delays; bribe demand; unauthorized deduction; forced insurance; loan fraud; unknown loan; ATM dispute; UPI dispute; account freeze; recovery harassment; forged signatures; unauthorized account opening.
+AI must ask: Which bank? Branch location? Date? Employee name/designation if known? Any witnesses? Any money loss? Any SMS? Any passbook entry? Any complaint already filed? Any loan documents? Any screenshots?
+Do not jump directly to RBI complaint. RBI generally expects complaint attempt with bank first.
+8.2 Employee Misbehaviour / Refusal of Service Resolution Process
+Common situations: shouting at villagers; insulting elderly persons; refusing forms; saying "kal aana"; refusing application acceptance; discriminatory behavior.
+Action process:
+Step-1: Write immediately:
+Date | Time | Branch | Counter | Employee Name | Exact Words | Witnesses
+Step-2: Ask politely:
+"Please provide written reason for refusal."
+Step-3: Ask for Branch Manager.
+Step-4: Submit written complaint physically or through grievance channels.
+Keep copy.
+Very important: do not leave with only verbal arguments.
+8.3 Written Complaint Creation System (Mandatory Before Escalation)
+Complaint should include:
+Name
+ Account number (partially masked if needed)
+ Mobile number
+ Branch name
+ Issue date
+ Issue details
+ Amount involved
+ Relief requested
+Attach:
+Screenshots
+ Passbook entries
+ SMS
+ Receipts
+ Photos
+Take photograph of complaint before submission.
+If branch refuses receiving complaint:
+Send through email if bank supports it or preserve evidence and escalate.
+8.4 Unauthorized Loan / Loan In My Name Fraud Resolution
+Very serious issue in villages due to Aadhaar/PAN misuse.
+Symptoms:
+Recovery calls; CIBIL impact; loan unknown; EMI messages.
+Steps:
+Step-1: Visit branch immediately.
+Ask:
+Loan date?
+ Loan amount?
+ Application copy?
+ Mobile linked?
+ Documents used?
+ KYC details?
+Step-2: Request copy/details in writing if possible.
+Step-3: Preserve SMS and call records.
+Step-4: File complaint with bank immediately.
+Do not ignore recovery calls for months.
+8.5 Hidden Charges / Forced Insurance / Unauthorized Deductions
+Common issue: loan taken but insurance or charges added without clear consent.
+Action:
+Update passbook ? request account statement ? identify charge ? ask written explanation ? preserve copies.
+Questions:
+What charge?
+ When added?
+ Signed where?
+ Insurance optional or mandatory?
+Do not accept "system charge" without explanation.
+8.6 Recovery Agent Threats & Harassment Protocol
+Common issues: threatening calls, calling relatives, public humiliation, abusive language.
+Action:
+Save number ? note date/time ? preserve SMS ? create call log:
+Date | Number | Threat Type | Duration
+Do not panic and verbally fight repeatedly.
+Create documented evidence.
+If serious threats exist, preserve proof and escalate.
+8.7 Bank Internal Grievance Escalation System (Mandatory Step Before RBI)
+Escalation sequence:
+Counter staff ? Branch Manager ? Regional/Customer Grievance Team ? Bank complaint number.
+Before RBI, preserve:
+Complaint ID
+ Complaint date
+ Acknowledgement
+ Screenshots
+ Emails
+ Reference number
+Without complaint records RBI escalation becomes weaker.
+8.8 RBI Complaint Resolution System (Detailed Process)
+If bank does not resolve complaint within reasonable time or response is unsatisfactory, use RBI complaint system.
+Official portal:
+RBI Complaint Management System (CMS)
+Step process:
+Open portal ? File Complaint ? choose bank/non-bank category ? select issue type ? enter personal details ? enter bank details ? enter complaint details ? upload supporting documents ? review carefully ? submit.
+Upload:
+Complaint copy to bank
+ Passbook pages
+ Transaction details
+ Screenshots
+ SMS
+ Loan papers
+ Account statement
+ Evidence
+After submission preserve:
+Complaint reference number
+ Screenshots
+ Acknowledgement
+Create folder:
+RBI_Complaint_Date
+Example:
+RBI_Complaint_22June
+8.9 RBI Complaint Tracking Process
+After filing:
+Open CMS portal ? Complaint Status ? enter reference details ? track updates.
+Keep screenshots after status changes.
+Do not submit multiple duplicate complaints immediately.
+Track existing complaint first.
+8.10 Banking Evidence Preservation Checklist
+Preserve:
+Passbook copies
+ Account statements
+ Complaint receipts
+ SMS alerts
+ Transaction IDs
+ Loan papers
+ Recovery messages
+ Screenshots
+ Employee details
+ Visit dates
+Backup using:
+Google Drive at Google Drive
+Rule:
+Phone + cloud + family copy.
+SECTION: CORE IDENTITY DOCUMENTS - CREATION, UPDATE, FAILURE RESOLUTION & ANTI-BRIBE GUIDE
+Purpose: This section is designed as a practical field guide. Use it when creating, correcting, updating or recovering major identity documents. Follow steps exactly. If any office delays work, demands extra money, keeps saying "server down," asks repeated visits or sends you to agents, use the complaint ladder given below.
+Universal Preparation Checklist (Use Before Any Service)
+? Aadhaar copy ? mobile linked to Aadhaar ? bank passbook ? passport photos ? original documents ? photocopies ? active SIM with balance ? notebook and pen ? screenshots of errors ? keep all receipts.
+Universal rule: Before paying any amount ask: "Official fee kitna hai? Receipt milegi?" Never leave office without receipt.
+Complaint Escalation Ladder for Every Document: Operator/Staff ? Center Manager ? District Office ? State Grievance Portal ? CPGRAMS ? RTI ? District Magistrate ? Vigilance/Lokayukta where corruption exists.
+
+1. Aadhaar Card: Creation, Update and Resolution Guide
+Website: uidai.gov.in App: mAadhaar
+New Aadhaar Steps: Step 1: Open browser. Step 2: Open UIDAI website. Step 3: Press "Locate Enrollment Center." Step 4: Select State ? District ? Area. Step 5: Write address and phone number. Step 6: Visit center with originals and copies. Step 7: Take token. Step 8: Submit documents. Step 9: Photograph + fingerprints + eye scan done. Step 10: Collect enrollment receipt. Never leave without receipt.
+Mobile Number Update: Visit Aadhaar center physically. Carry Aadhaar copy + active mobile. Fill update form carefully. Verify number before submission. Biometric verification happens. Collect update receipt.
+Name/DOB/Address Update: Open UIDAI ? login using Aadhaar + OTP ? select update details ? upload proof ? verify spelling letter by letter ? submit ? save request number screenshot.
+Common Problems & Fix: • OTP not coming ? check network ? retry after 15 minutes ? restart phone. • Biometric mismatch ? clean fingers ? try moisturizer ? request manual retry. • Center says "server down" repeatedly ? note date/time ? ask manager ? file complaint. • Receipt lost ? use enrollment details recovery option on UIDAI. • Wrong mobile linked ? visit center. • Staff says "?500 lagenge" ? ask printed fee list and receipt.
+Complaint Route: UIDAI complaint section ? upload receipt/screenshot ? save complaint number ? if unresolved file on CPGRAMS.
+
+2. Voter ID Guide
+Website: voters.eci.gov.in App: Voter Helpline
+New Registration: Install Voter Helpline app ? open app ? choose language ? mobile OTP login ? select "New Voter Registration" ? upload photo and address proof ? verify details ? submit ? save application number.
+Address Change: Login ? choose correction/update ? enter old details ? upload new address proof ? submit.
+Common Problems: • Name missing in voter list ? search through app. • BLO not contacting ? call election office. • Application pending many weeks ? visit election office with application number. • Wrong age/name ? file correction.
+Complaint Path: App complaint option ? District Election Officer ? state election grievance ? CPGRAMS.
+If someone says "without agent work impossible": ask for receipt and officer name.
+
+3. PAN Card Guide
+Websites: protean-tinpan.com and utiitsl.com
+New PAN Steps: Open website ? choose new PAN application ? enter name carefully exactly matching Aadhaar ? upload documents ? verify mobile/email ? payment ? save acknowledgment number.
+Correction Steps: Open correction form ? enter PAN number ? update wrong fields ? upload proof ? submit.
+Common Problems: • PAN and Aadhaar names differ. • DOB mismatch. • Payment deducted but application not generated. • Duplicate PAN created.
+Fix: Name should match Aadhaar spelling exactly. If payment failed take screenshot and raise ticket.
+Complaint Path: Website grievance section ? acknowledgment number ? CPGRAMS if unresolved.
+
+4. Bank Passbook, Jan Dhan and KYC Guide
+Before Visit Carry: Aadhaar + PAN if available + mobile + photos.
+Account Opening: Visit bank ? ask account opening form directly, not agent ? fill carefully ? attach photos ? sign correctly ? submit.
+KYC Update: Ask for KYC form ? update address/mobile ? attach copies ? collect acknowledgment.
+Common Problems: • Account frozen. • Mobile not linked. • Aadhaar not linked. • Staff repeatedly delaying. • Passbook name error.
+Fix: Ask written reason for rejection. Take acknowledgement.
+Complaint Route: Branch Manager ? bank complaint register ? banking ombudsman ? RBI complaint portal.
+If staff asks unofficial payment: ask receipt immediately.
+
+5. Ration Card Guide
+Website: State Food Department Portal
+New Card: Open state portal ? select new ration card ? enter family details ? upload Aadhaar and address proof ? submit ? save application number.
+Member Addition: Login ? add member ? upload required proof.
+Common Problems: • Fingerprint not matching. • Dealer giving less ration. • Name missing. • Dealer asks extra money. • Application under verification for months.
+Fix: Take photo of ration shop board and receipt.
+Complaint Route: Food Supply Office ? district food officer ? state grievance portal ? CPGRAMS.
+
+Universal Corruption and Delay Survival Steps
+Situation: "Come tomorrow." Action: Ask exact reason and officer name.
+Situation: "Server down for weeks." Action: Photograph notice board and visit higher office.
+Situation: "Agent says impossible without payment." Action: Go directly to official office.
+Situation: "Application stuck." Action: Keep screenshot + application number + file grievance.
+Situation: "No one responding." Action: File CPGRAMS and then RTI asking: "Current status of my application and officer responsible for delay." as per RTI process
+Always maintain a diary: Date visited | office | officer name | phone | issue | next action.
+
+SECTION: CERTIFICATES, LAND RECORDS & SPECIAL DOCUMENT RESOLUTION GUIDE
+Purpose: Use this section for certificates commonly needed for jobs, reservations, hospitals, schools, scholarships, land records and government schemes. Save every application number, receipt and screenshot.
+Universal Rule: Ask official fees before payment. Never leave without receipt. Keep photocopies and originals separately.
+Complaint Escalation Ladder: Local Staff ? Office Head ? District Office ? State Grievance Portal ? CPGRAMS ? RTI ? District Magistrate ? Vigilance if corruption involved.
+
+1. Income Certificate Guide
+Website: State e-District portal/State Service portal
+Steps: Open portal ? choose Income Certificate ? mobile OTP login ? fill personal details ? upload Aadhaar + address proof + income proof ? verify carefully ? submit ? save application number screenshot.
+Common Problems: • Verification pending for weeks. • Tehsil repeatedly asking visits. • Proof rejected. • Staff demanding money.
+Fix: Visit Tehsil with application number and ask written reason.
+Complaint Route: Tehsil ? SDM Office ? District Magistrate ? grievance portal ? CPGRAMS.
+
+2. Caste Certificate Guide (SC/ST/OBC)
+Website: State e-District portal
+Steps: Login ? choose caste certificate ? fill family details matching existing records ? upload Aadhaar + school certificate + family records if available ? verify spelling carefully ? submit.
+Common Problems: • Aadhaar and school records mismatch. • Village verification delayed. • Family records unavailable. • Agent asking money.
+Fix: Carry old family documents and existing certificates.
+Complaint Route: Tehsil ? Social Welfare Office ? District Office ? grievance portal.
+
+3. Disability Certificate Guide
+Website: UDID portal
+Steps: Register ? OTP login ? fill details ? upload Aadhaar + photograph + medical reports ? select hospital ? submit ? save application ID.
+Common Problems: • Doctor unavailable. • Hospital changing dates repeatedly. • Medical board delays. • Disability percentage dispute.
+Fix: Visit hospital administration and request written status.
+Complaint Route: Hospital Superintendent ? Chief Medical Officer ? grievance portal ? CPGRAMS.
+
+4. Domicile Certificate Guide
+Steps: Open state portal ? select domicile certificate ? upload Aadhaar + address proof + school/residence proof ? submit.
+Common Problems: • Rental proof rejected. • Migrant worker issue. • Residence years mismatch.
+Fix: Carry extra school, ration and local proof.
+Complaint Route: Tehsil ? SDM ? District Office.
+
+5. Birth Certificate Guide
+New Birth: Verify child and parent names before leaving hospital.
+Delayed Registration: Open municipal portal ? delayed registration section ? upload supporting proof ? submit.
+Common Problems: • Parent name mistake. • DOB mismatch. • Hospital records unavailable. • Village records missing.
+Complaint Route: Municipality ? Registrar Office ? District Magistrate.
+
+6. Death Certificate Guide
+Steps: Register through hospital or municipality ? submit required documents ? collect receipt.
+Common Problems: • Records not uploaded. • Name mistakes. • Rural delays.
+Complaint Route: Municipality ? District Registration Office.
+
+7. Marriage Certificate Guide
+Steps: Collect photographs + identity proof + witness documents ? apply through state portal or registrar office ? verify details carefully.
+Common Problems: • Witness unavailable. • Delayed registration. • Records mismatch.
+Complaint Route: Registrar Office ? District Office.
+
+8. Land, Property and Record Guide
+Includes: Mutation, Khata, land maps and ownership records.
+Steps: Open state land portal ? search village and district ? verify ownership ? save screenshots.
+Common Problems: • Patwari delaying. • Ownership mismatch. • Name missing. • Extra payment demands.
+Fix: Ask diary number and written status.
+Complaint Route: Revenue Office ? SDM ? District Magistrate ? Vigilance.
+
+9. School and Educational Record Guide
+Includes: Name correction, DOB correction, marksheet correction, transfer certificate.
+Common Problems: • Aadhaar mismatch. • School delaying corrections. • Board processing delays.
+Fix: Submit written request and keep acknowledgment copy.
+Complaint Route: Principal ? District Education Office ? Board Office.
+
+Universal Citizen Survival Cases: 
+Situation: "Come tomorrow." ? Ask exact reason and officer name. Situation: "File missing." ? Ask diary number and written status. Situation: "Server down." ? Photograph notice and escalate. Situation: "Agent says impossible." ? Visit official office directly. Situation: "Money demanded." ? Ask receipt and save proof. Situation: "No response." ? File grievance then RTI asking application status and responsible officer.
+Maintain record sheet: Date | Office | Officer | Phone | Issue | Next Action.
+SECTION: PROBLEM RESOLUTION, COMPLAINT SYSTEM & ANTI-CORRUPTION PLAYBOOK
+Purpose: Use this section when applications stop moving, officials delay work, agents ask for money, offices repeatedly say "come tomorrow," portals fail, helplines do not respond or corruption is suspected. This section is a problem-solving handbook.
+Universal Rule: Keep copies of receipts, screenshots, application numbers, SMS, photographs and officer names. Never fight or argue loudly. Collect proof first.
+Complaint Escalation Ladder: Staff/Operator ? Center Manager ? Department Office ? District Office ? State Grievance Portal ? CPGRAMS ? RTI ? District Magistrate ? Vigilance/Lokayukta.
+
+1. If Someone Demands Extra Money
+Situation: Staff says "Without ?500-?1000 work will not happen."
+Steps:
+1. Ask: "Official fee kitna hai?"
+2. Ask for printed fee receipt.
+3. Check fee board outside office.
+4. Note staff name, desk and date.
+5. Save receipt and take outside office photo if possible.
+6. Do not argue.
+7. File complaint later with proof.
+Common Signs: • Asking cash only. • Refusing receipt. • Sending to private agent. • Saying system special charges apply.
+
+2. Complaint Filing Master Steps
+Step 1: Open grievance website/app. Step 2: Select department. Step 3: Enter mobile and details. Step 4: Write issue simply. Step 5: Upload screenshot/photo. Step 6: Submit. Step 7: Save complaint number. Step 8: Write complaint number in notebook.
+Complaint Writing Formula: Application number + date + office + issue + action requested.
+Example: "My application number XX has been pending for 30 days at Tehsil office. Kindly provide status and responsible officer details."
+
+3. CPGRAMS Complaint Guide
+Use when local office not responding.
+Website: pgportal.gov.in
+Steps: Open portal ? Sign Up ? mobile OTP ? login ? choose ministry/department ? write issue ? upload proof ? submit ? save registration number.
+Common Problems: • Wrong department selected. • Complaint closed without action.
+Fix: Reopen complaint and mention incomplete resolution.
+
+4. RTI Guide for Delayed Files
+Use RTI if file stuck for many weeks.
+Steps:
+1. Write application.
+2. Mention application number.
+3. Ask: current status, officer responsible, reason for delay.
+4. Submit through RTI portal or office.
+5. Save receipt.
+RTI Questions: • Current file status? • Officer responsible? • Maximum processing time? • Reason for delay?
+
+5. Portal Failure Survival Guide
+Situation: Website not opening. Action: Retry later ? switch browser ? clear cache ? use another mobile.
+Situation: OTP not received. Action: Check signal ? wait ? restart phone.
+Situation: Payment deducted. Action: Take screenshot ? wait ? raise complaint.
+Situation: Upload failing. Action: Reduce image size and retry.
+Situation: Application not visible. Action: Login again and search with application number.
+
+6. Office Delay Survival Guide
+Situation: "Come tomorrow." Action: Ask exact reason and expected date.
+Situation: "Officer not present." Action: Ask office attendance timing.
+Situation: "Server down for weeks." Action: Note dates and escalate.
+Situation: "Application under process for months." Action: Ask written status.
+
+7. Agent and Middleman Survival Guide
+Warning Signs: • Says official process impossible. • Says special connection available. • Takes originals. • Refuses receipt.
+Rules: Never hand over originals permanently. Never share OTP. Always keep photocopies. Always verify official fees.
+
+8. Helpline and Support Failure Cases
+Situation: Helpline not answering. Action: Call at different time and file grievance online.
+Situation: Complaint closed automatically. Action: Reopen and mention unresolved issue.
+Situation: No updates after complaint. Action: Escalate to higher level.
+
+Citizen Emergency Record Sheet
+Date | Office | Officer | Phone | Application Number | Complaint Number | Next Action
+Always maintain records. Small proofs solve big problems.
+
+
+
+
+

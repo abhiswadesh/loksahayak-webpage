@@ -1,0 +1,1326 @@
+SECTION 0: Health Emergency, Fast Escalation, Free Health Apps and Citizen Support Systems
+Health emergencies frequently become worse because families do not know escalation routes, complaint systems, emergency numbers and digital support tools. During treatment delay, doctor neglect, medicine unavailability, hospital refusal or unethical behavior, fast escalation may matter more than waiting silently.
+Problem A: Family Does Not Know Whom To Contact During Medical Emergency Common situations include sudden unconsciousness, accident, breathing difficulty, severe bleeding, pregnancy emergency and stroke symptoms.
+Immediate response process: Call emergency support immediately and clearly provide patient age, exact location, nearby landmark and symptoms. Do not disconnect call quickly.
+Important emergency numbers: 112 - National Emergency Response, 108 - Ambulance service available in many states, 102 - Maternal and child transport support in many states.
+Common issue: Families spend time searching hospital names instead of activating emergency systems.
+Action: Use emergency systems first.
+
+Problem B: Doctor Not Available, Patient Waiting Long Time, No Information Given Common situations include family waiting outside emergency room or ICU for hours, no updates provided and doctor not explaining treatment.
+Action process: Ask nurse or desk for treating doctor name ? Ask expected update timing ? Meet senior doctor or department head ? Request written treatment summary or discharge records.
+Common issue: Families assume they cannot ask questions.
+Recommended questions:
+• What condition exists?
+ • Why test advised?
+ • What treatment started?
+ • What danger signs exist?
+ • When update expected?
+Common corruption: Family repeatedly moved without explanation.
+Escalation path: Treating Doctor ? Senior Doctor ? Department Head ? Medical Superintendent ? District Health Authority.
+Digital route: CPGRAMS Portal
+
+Problem C: Hospital Staff Behaves Rudely Or Neglects Patient Common situations include staff refusing information, ignoring patients, repeated delays and disrespectful communication.
+Action process: Stay calm and preserve doctor name, department, patient number, date and timing. Request hospital grievance desk and meet Medical Superintendent if issue continues.
+Common mistake: Arguments begin at ward level and never reach responsible authority.
+Escalation path: Staff ? Department Head ? Medical Superintendent ? District Health Officer.
+Digital route: CPGRAMS Portal
+Smartphone process: Open portal ? Login ? Lodge Public Grievance ? Select Health Department ? Mention hospital and issue ? Upload evidence ? Save grievance number.
+
+Problem D: Family Does Not Know Fast Escalation System During Government Hospital Problems
+Fast escalation ladder:
+Hospital Duty Doctor ? Department Head ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO) ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Use when:
+• doctor absent
+ • treatment refused
+ • severe delay
+ • medicine unavailable
+ • unofficial money demanded
+ • negligence suspected
+
+Problem E: Family Does Not Know Free Health Apps Exist
+Useful free systems:
+ABHA Official site: ABHA Health ID. Use: Digital health records, prescriptions, reports and medical history. Setup process: Register ? Verify mobile ? Create Health ID ? Link records.
+eSanjeevani Official site: eSanjeevani. Useful for villages where specialist doctors unavailable. Process: Register ? Select consultation ? Join online consultation ? Receive advice.
+UMANG Official site: UMANG App. Useful for government services and health systems.
+DigiLocker Official site: DigiLocker. Store Aadhaar, health reports, insurance cards and medical documents.
+
+Problem F: Family Loses Medical Records During Emergency Common situations include prescriptions, discharge summaries, blood reports and insurance papers lost during treatment.
+Action process: Create phone folder called "Health Records". Create subfolders: Reports, Prescriptions, Insurance, Scans and Emergency Documents. Save screenshots and PDF copies immediately.
+Recommended backup: WhatsApp self-chat, DigiLocker and secondary family phone.
+
+Problem G: Family Does Not Know State Complaint Systems Differ Health systems vary by state. Complaint portals and insurance systems may differ.
+Recommended escalation process for all states: Hospital ? District Health Officer ? State Health Department ? CPGRAMS.
+Do not wait for local resolution if emergency care delayed.
+
+RTI Use Cases During Health Neglect or Delay Use RTI when treatment records hidden, complaints ignored, medicine stock unavailable or hospital action records withheld.
+Portal: RTI Online Portal
+Sample: "Provide action records and treatment information related to patient complaint submitted on [Date]."
+Preserve prescriptions, bills, complaint numbers, reports and screenshots throughout treatment and escalation processes.
+SECTION 1: Health Identity, Documents and Healthcare Foundation System
+Many healthcare failures occur before treatment starts because health records, identity documents and medical history are missing, incorrect or scattered. Families frequently lose prescriptions, vaccination cards, blood reports and hospital records. During emergencies this creates delays, repeated testing and confusion. Every family should maintain one physical health file and one digital folder.
+Recommended health file contents: Aadhaar copies, blood group details, vaccination cards, prescriptions, discharge summaries, allergy information, insurance cards, disability certificates if applicable, previous reports, current medicines list and emergency contacts.
+Problem A: Family Does Not Maintain Health Records Common situations include old prescriptions lost, discharge papers missing, reports scattered across hospitals and family unable to explain previous treatment.
+Action process: Create one folder named "Health Records" inside phone and one physical file at home. Create subfolders including Prescriptions, Blood Reports, Hospital Papers, Insurance and Emergency Documents. Save photographs and PDFs after every hospital visit.
+Recommended backup: WhatsApp self-chat, DigiLocker and secondary family phone.
+Official platform: DigiLocker
+
+Problem B: Family Does Not Know Blood Group Or Medical History Common situations include emergencies where blood required immediately and family unaware of blood group, allergies or ongoing medicines.
+Action process: During routine checkups or blood tests ask for blood group information and record permanently. Maintain list of diabetes, blood pressure, allergies, surgeries and current medicines.
+Common issue: Family assumes remembering verbally is enough.
+Action: Keep written and digital copies.
+
+Problem C: Health ID Or Digital Medical Records Not Created Digital health systems may help preserve reports, prescriptions and treatment records.
+Official platform: ABHA Health ID
+Setup process: Open website ? Register using mobile number ? Verify OTP ? Create Health ID ? Link health records.
+Use: Digital prescriptions, reports and medical history.
+Common issue: Families create accounts but never save login information.
+Action: Preserve username and mobile details inside health file.
+
+Problem D: Birth Certificate Or Child Health Records Missing Birth records and child health cards frequently become necessary for vaccination systems, school admissions, health schemes and identity systems.
+Action process: Visit Gram Panchayat, Municipal office, hospital registration desk or CSC center. Carry parent Aadhaar, birth proof and mobile number. Fill details carefully and preserve acknowledgment.
+Common corruption: Staff demanding extra processing money or "urgent fees."
+Action: Request written fees and receipts.
+Escalation path: Panchayat Office ? Block Office ? District Administration.
+Digital route: CPGRAMGS Portal
+
+Problem E: Family Does Not Know Which Hospital To Visit Common confusion: Small illnesses reach district hospitals while serious cases remain delayed at local facilities.
+Basic treatment flow: Village/Sub-Centre ? PHC ? CHC ? District Hospital ? Medical College ? Specialized Institution.
+General understanding:
+Sub-Centre: Basic health support and field services.
+PHC: Basic treatment and outpatient services.
+CHC: Expanded treatment and referral support.
+District Hospital: Major treatment and specialist care.
+Medical College: Advanced care and specialist departments.
+Common issue: Families waste time moving randomly between hospitals.
+Action: Ask referral reasons clearly.
+
+Problem F: Government Health Workers Not Visiting Or Services Delayed Common situations include ASHA visits not happening, vaccination information not reaching families and health monitoring delays.
+Action process: Confirm issue over multiple occasions and preserve dates. Meet health worker and ask schedule. If issue continues escalate.
+Escalation path: ASHA Worker ? ANM ? Medical Officer ? Block Health Officer ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Problem G: Family Does Not Know Free Health Apps Exist
+Useful systems:
+ABHA for digital medical records. Official site: ABHA Health ID
+eSanjeevani for online consultations where specialists unavailable. Official site: eSanjeevani
+UMANG for government services. Official site: UMANG App
+DigiLocker for storing health and identity documents. Official site: DigiLocker
+
+Problem H: Family Does Not Know Complaint Systems During Health Problems Common situations include doctor absent, treatment refusal, medicine unavailable, unofficial money demand and severe delays.
+Fast escalation path: Duty Doctor ? Department Head ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO) ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Digital complaint route: CPGRAMGS Portal
+Smartphone process: Open portal ? Login ? Lodge Public Grievance ? Select Health Department ? Mention hospital and issue ? Upload reports and evidence ? Submit ? Save complaint number.
+RTI Use Cases During Health Identity Problems Use RTI when records hidden, treatment papers denied, complaints ignored or delays unexplained.
+Portal: RTI Online Portal
+Sample: "Provide records and status regarding health service complaint submitted on [Date]."
+Preserve reports, prescriptions, complaint numbers and screenshots throughout treatment and escalation processes.
+SECTION 2: Vaccination, Child Health, Nutrition and Growth Monitoring Systems
+Child health support systems frequently prevent severe illnesses, disability and long-term health complications. Many children miss vaccinations, nutrition support and growth monitoring because of migration, misinformation, fear, record loss and irregular health services. Families often discover problems only after serious illness develops. Common support systems include vaccination programs, Anganwadi support, nutrition support, growth monitoring, school health services and maternal-child care systems.
+Common documents frequently required include birth certificate, vaccination card, Aadhaar (if available), parent Aadhaar, child health records and mobile number.
+Problem A: Child Missed Vaccinations Or Family Does Not Know Vaccination Schedule Common situations include migration, vaccination cards lost, family not informed and confusion about dates.
+Action process: Visit ASHA worker, ANM or nearest health center and ask for vaccination status review. Carry child records and previous vaccination card if available. Request next due date and preserve information.
+Common issue: Families assume missed vaccines cannot be completed later.
+Action: Ask for catch-up vaccination guidance.
+Common corruption: Staff asking unofficial money for free vaccination services.
+Action: Request receipts and preserve details.
+Escalation path: ASHA Worker ? ANM ? Medical Officer ? Block Health Officer ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Problem B: Vaccination Card Lost Common impact includes difficulty tracking immunization history, school requirements and scheme access.
+Action process: Visit vaccination center, ASHA worker or health facility where child received services. Carry parent details and child information. Request duplicate records if available.
+Common issue: Families delay reconstruction until school admission.
+Action: Replace immediately.
+Escalation path: Health Center ? Medical Officer ? District Health Authority.
+
+Problem C: Child Not Gaining Weight Or Growth Concerns Exist Common indicators include repeated illness, visible weakness, poor appetite, delayed growth and developmental concerns.
+Action process: Visit Anganwadi center, health center or doctor. Ask for growth monitoring and nutritional guidance. Preserve growth records.
+Common issue: Families assume child will improve automatically.
+Action: Monitor early.
+Common corruption: Nutrition distribution records manipulated or support diverted.
+Action: Preserve dates and ask distribution records if services repeatedly absent.
+Escalation path: Anganwadi Worker ? Supervisor ? Child Development Project Officer ? District Authority.
+Digital route: CPGRAMGS Portal
+
+Problem D: Anganwadi Center Closed Frequently Or Services Irregular Common situations include center frequently locked, food not distributed, activities absent and attendance recorded without services.
+Action process: Verify issue over multiple days and maintain dates. Speak with worker and ask service schedule.
+Possible corruption: False attendance, food stock diversion and ghost entries.
+Evidence useful: Photos, dates and parent observations.
+Escalation path: Anganwadi Worker ? Supervisor ? Child Development Project Officer (CDPO) ? District Women and Child Department.
+Digital route: CPGRAMGS Portal
+Smartphone process: Login ? Lodge Public Grievance ? Select Women and Child Development Department ? Mention Anganwadi issue ? Upload evidence ? Submit ? Save grievance number.
+
+Problem E: Child Frequently Sick But Family Delays Medical Attention Common situations include repeated fever, breathing issues, severe weakness, recurring infections and delayed treatment.
+Action process: Maintain record of symptoms and duration. Visit health center rather than repeatedly using home treatment without review.
+Common issue: Families wait until illness becomes severe.
+Action: Seek medical review early.
+Escalation if treatment repeatedly unavailable: PHC ? CHC ? District Hospital ? Medical College.
+
+Problem F: Family Forced To Buy Medicines Which Should Be Available Free Common situations include government hospitals prescribing outside medicines without explanation.
+Action process: Ask whether medicine unavailable or unavailable temporarily. Request written prescription and ask whether alternatives exist.
+Common corruption: Medicine shortages, unofficial referrals and external purchase pressure.
+Escalation path: Treating Doctor ? Medical Superintendent ? Chief Medical Officer ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Problem G: Family Does Not Know Child Nutrition Support Systems Exist Support may include nutrition through Anganwadi systems, school meals and maternal-child programs.
+Suggested process: Ask Anganwadi worker regarding eligibility, schedules and support systems.
+Common issue: Families unaware support exists until child becomes severely undernourished.
+Action: Verify regularly.
+
+Problem H: Child Health Emergency And Family Panics Common situations include breathing difficulty, unconsciousness, seizures, severe bleeding and sudden emergencies.
+Immediate response process: Call emergency support and provide exact location, child age, symptoms and nearby landmarks.
+Emergency numbers: 112 National Emergency Response, 108 Ambulance service in many states, 102 Maternal and child transport support in many states.
+Common mistake: Searching hospitals before requesting emergency support.
+Action: Activate emergency services immediately.
+
+RTI Use Cases During Child Health Problems Use RTI when vaccine records unavailable, nutrition distribution hidden, complaints ignored or health services repeatedly absent.
+Portal: RTI Online Portal
+Sample: "Provide vaccination and child health service records for area [Name]."
+Preserve vaccination cards, growth records, prescriptions, complaint numbers and screenshots throughout child healthcare processes.
+SECTION 3: Government Health System, Hospital Access and Treatment Pathways
+Many families lose valuable time because they do not understand which health facility should be visited first, where referrals happen and how government hospitals function. Common problems include doctor absence, repeated referrals, medicine shortages, long waiting times and no treatment information. Understanding the health system can reduce delays and unnecessary expenses.
+Basic treatment pathway: Village/Sub-Centre ? Primary Health Centre (PHC) ? Community Health Centre (CHC) ? District Hospital ? Medical College ? Specialized Hospital.
+General understanding:
+Sub-Centre: Basic field support and local health services.
+PHC: Basic treatment, outpatient services and routine care.
+CHC: Larger facility with expanded treatment and referrals.
+District Hospital: Specialist doctors and advanced services.
+Medical College: Higher-level specialist care and major procedures.
+Problem A: Family Does Not Know Which Hospital To Visit Common situations include serious patients kept at small facilities too long or minor problems taken directly to medical colleges.
+Action process: Ask health worker or doctor whether referral needed and why. Ask expected treatment available at current facility.
+Common issue: Families move randomly between hospitals.
+Action: Ask referral reasons clearly and preserve referral papers.
+
+Problem B: Doctor Not Available In Government Hospital Common situations include empty OPD rooms, repeated statements such as "doctor not available", "come tomorrow" or staff absence.
+Action process: Ask duty roster, ask which doctor responsible and request information regarding replacement arrangements.
+Common corruption: Attendance marked while services unavailable.
+Evidence useful: Date, time, photographs where legally appropriate and patient slips.
+Escalation path: Duty Staff ? Medical Officer ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO).
+Digital route: CPGRAMGS Portal
+Smartphone process: Open portal ? Login ? Lodge Public Grievance ? Select Health Department ? Mention hospital and doctor issue ? Upload evidence ? Submit ? Save grievance number.
+RTI route: RTI Online Portal
+Sample: "Provide doctor attendance records for [Hospital Name] on [Date]."
+
+Problem C: Patient Waiting Long Time Without Information Common situations include family waiting several hours, no explanation regarding tests and no treatment updates.
+Action process: Ask treating doctor name, department and expected waiting time. Ask staff whether specialist review or tests pending.
+Recommended questions:
+• What condition suspected?
+ • Why tests advised?
+ • How long wait expected?
+ • What warning signs exist?
+Common issue: Families wait silently and leave without understanding treatment.
+Escalation path: Treating Doctor ? Department Head ? Medical Superintendent.
+Digital route: CPGRAMGS Portal
+
+Problem D: Government Hospital Refers Patient Repeatedly Common situations include patient moved between PHC, CHC and district hospitals without explanation.
+Action process: Ask reason for referral and ask what treatment unavailable at current hospital. Preserve referral slips and prescriptions.
+Common corruption: Informal referrals toward private facilities without clear explanation.
+Action: Ask whether government alternatives available.
+Escalation path: Treating Doctor ? Medical Superintendent ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Problem E: Government Hospital Medicine Unavailable Common situations include patient receiving prescriptions and told to purchase medicines outside.
+Action process: Ask whether shortage temporary and whether alternatives available. Request prescription copy.
+Common corruption: Unnecessary outside medicine referrals.
+Evidence useful: Prescription, date and medicine details.
+Escalation path: Pharmacy ? Medical Superintendent ? Chief Medical Officer.
+Digital route: CPGRAMGS Portal
+RTI sample: "Provide medicine stock and availability records for [Hospital Name]."
+
+Problem F: Staff Demands Unofficial Payment In Government Facility Common situations include registration money, bed allocation money, fast treatment charges and unofficial service fees.
+Action process: Ask whether fee officially required and request written receipt.
+Common corruption: Free services converted into paid services.
+Action: Preserve payment requests, names and dates.
+Escalation path: Medical Superintendent ? Chief Medical Officer ? District Administration.
+Digital route: CPGRAMGS Portal
+
+Problem G: Family Does Not Understand OPD, Emergency and Admission Systems
+General understanding:
+OPD: Routine consultation and non-emergency services.
+Emergency: Immediate serious treatment.
+IPD: Patient admitted for treatment.
+Referral: Patient transferred to higher facility.
+Action process: Ask clearly whether patient under OPD, emergency or admission category.
+Common issue: Families assume waiting order same for emergency and routine cases.
+
+Problem H: Family Does Not Know Free Telemedicine Exists
+Useful platform: eSanjeevani
+Official site: eSanjeevani
+Use: Specialist consultation when doctors unavailable nearby.
+Process: Register ? Select consultation ? Join session ? Save prescription.
+Useful for villages with limited specialist access.
+
+RTI Use Cases During Hospital Access Problems Use RTI when doctor attendance hidden, medicine stock unavailable, referrals unclear or complaints ignored.
+Portal: RTI Online Portal
+Sample: "Provide attendance, medicine stock and referral records regarding [Hospital Name]."
+Preserve OPD slips, referral papers, prescriptions, complaint numbers and screenshots throughout treatment and escalation processes.
+SECTION 4: Health Insurance, Cashless Treatment, Government Schemes and Financial Protection Systems
+Many families sell land, borrow money or take high-interest loans because they do not know health insurance systems and government treatment support programs. Patients frequently discover insurance only after treatment starts. Common issues include hospitals refusing cards, hidden charges, cashless denial, misinformation and middlemen. Health support systems may include central schemes, state schemes and employer-based systems.
+Major national support systems include Ayushman Bharat and state-specific health insurance schemes.
+Official information: Ayushman Bharat PM-JAY
+Common documents frequently required include Aadhaar, ration card, mobile number, family details and identity records.
+Problem A: Family Does Not Know If Eligible For Health Insurance Scheme Common situation: Family assumes insurance available only for government employees or rich families.
+Verification process: Visit nearest Common Service Centre (CSC), hospital help desk or official scheme portal. Check eligibility using Aadhaar, mobile number or family information.
+Official verification: Ayushman Bharat PM-JAY
+Smartphone process: Open website ? Select beneficiary section ? Enter details ? Verify eligibility ? Save information.
+Common issue: Families discover eligibility after treatment completed.
+Action: Verify before emergencies occur.
+
+Problem B: Family Does Not Know How To Create Ayushman Card Or Health Card
+Card creation process: Visit CSC center, authorized hospital help desk or approved registration center. Carry Aadhaar, mobile number and family details. Complete verification and preserve acknowledgment.
+Common corruption: Unofficial money demanded for free services.
+Action process: Ask whether payment officially required and request receipt.
+Escalation path: Help Desk ? District Health Authority ? Scheme Authority.
+Digital route: CPGRAMGS Portal
+
+Problem C: Hospital Refuses Cashless Treatment Despite Eligibility Common situations include "Machine not working", "Card not accepted", "Server issue", "Beds unavailable" and "Cash payment required."
+Action process: Ask whether hospital officially empanelled under scheme and request written reason for refusal.
+Common corruption: Hospital avoiding cashless processing or preferring private payment.
+Evidence useful:
+• patient ID
+ • hospital name
+ • screenshots
+ • prescriptions
+ • bills
+Escalation path: Hospital Help Desk ? Insurance Desk ? Medical Superintendent ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Problem D: Hospital Demands Extra Charges During Cashless Treatment Common examples include "file charges", "processing charges", "doctor charges", "special medicine charges" and "service fees."
+Action process: Ask itemized bill and ask whether amount covered under insurance package.
+Common corruption: Cashless systems converted partially into paid treatment.
+Action: Request written explanation and preserve payment evidence.
+Escalation path: Hospital Administration ? Scheme Help Desk ? District Health Authority.
+Digital route: CPGRAMGS Portal
+RTI route: RTI Online Portal
+Sample: "Provide package details and billing records regarding treatment provided under health scheme."
+
+Problem E: Family Does Not Know Which Hospitals Accept Insurance Common issue: Patients travel to facilities and discover treatment unavailable.
+Action process: Verify hospital list before treatment through official systems or help desk.
+Official information: Ayushman Bharat PM-JAY
+Common issue: Families depend entirely on local advice.
+Action: Verify directly before travel.
+
+Problem F: Middlemen Promise Fast Approval Or Insurance Release Common examples include "Pay and treatment approved immediately", "special connection available" or "card activation money."
+Action process: Never transfer money personally and verify through official systems only.
+Common corruption: Fake agents targeting emergency situations.
+Evidence useful: Screenshots, phone numbers and payment details.
+For fraud complaints: National Cyber Crime Portal
+
+Problem G: Family Does Not Know State Health Schemes Exist Many states operate additional health support systems besides national schemes.
+Suggested process: Ask District Health Office, CSC center and government hospitals regarding state-specific health support.
+Recommended path for all states: Local Hospital ? District Health Office ? State Health Department ? National systems.
+Common issue: Families only know one scheme.
+
+Problem H: Hospital Delays Discharge Due To Billing Confusion Common situations include unclear bills, insurance verification delays and repeated payment discussions.
+Action process: Ask for detailed billing summary and insurance approval status. Preserve reports and payment records.
+Common corruption: Unnecessary delay and unofficial payment pressure.
+Escalation path: Hospital Billing Desk ? Medical Superintendent ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Smartphone Guide For Insurance Complaints Open CPGRAMGS Portal ? Login ? Lodge Public Grievance ? Select Health Department ? Mention scheme, hospital and issue ? Upload reports and evidence ? Submit ? Save grievance number.
+
+RTI Use Cases During Health Insurance Problems Use RTI when hospitals deny schemes without explanation, package details hidden, billing records unavailable or complaints ignored.
+Portal: RTI Online Portal
+Sample: "Provide treatment package and claim records related to patient treatment under health scheme."
+Preserve Ayushman cards, reports, bills, complaint numbers and screenshots throughout insurance and treatment processes.
+SECTION 5: Hospital Admission, Emergency Care, ICU, Referral and Treatment Process Systems
+Many families panic during emergencies because they do not understand OPD systems, admission processes, ICU procedures, referrals and treatment flow. Hospitals frequently provide incomplete information, repeated delays and unclear instructions. Families often move between departments without understanding what is happening. Lack of information frequently creates unnecessary stress and financial loss.
+Basic treatment flow: Registration ? OPD/Emergency ? Doctor consultation ? Tests ? Admission if required ? Treatment ? Referral if needed ? Discharge ? Follow-up.
+Common documents frequently required include Aadhaar, previous prescriptions, reports, insurance card if available, emergency contacts and mobile number.
+Problem A: Family Does Not Know Difference Between OPD, Emergency and Admission Common situation: Families believe all patients treated according to arrival order.
+General understanding:
+OPD: Regular consultation and non-emergency services.
+Emergency: Serious conditions requiring urgent treatment.
+IPD: Patient admitted for treatment.
+ICU: Critical care monitoring and advanced support.
+Referral: Transfer to another facility.
+Action process: Ask staff clearly whether patient under OPD, emergency or admission category.
+Common issue: Families wait in wrong department and lose time.
+
+Problem B: Emergency Patient Not Attended Quickly Common situations include accident cases waiting, severe breathing problems delayed, unconscious patients waiting and no doctor visible.
+Immediate action process: Inform emergency desk immediately and clearly describe symptoms. Ask for emergency doctor and duty medical officer.
+Examples requiring emergency response:
+• unconsciousness
+ • severe bleeding
+ • chest pain
+ • breathing difficulty
+ • seizures
+ • stroke symptoms
+Common issue: Family waits in general registration line.
+Escalation path: Duty Doctor ? Emergency In-Charge ? Medical Superintendent ? District Health Authority.
+Emergency support: 112 National Emergency Response, 108 Ambulance services in many states.
+Digital complaint route: CPGRAMGS Portal
+
+Problem C: Family Waiting Outside ICU Without Information Common situations include families waiting several hours without updates, doctors unavailable and no explanation regarding patient condition.
+Action process: Ask nurse for treating doctor details and expected update timing. Ask when doctor rounds happen.
+Recommended questions:
+• What condition exists?
+ • What treatment started?
+ • What danger exists?
+ • What changes happened today?
+ • What next steps expected?
+Common issue: Families assume asking questions inappropriate.
+Action: Ask clearly and preserve doctor names.
+Escalation path: Treating Doctor ? ICU Senior Doctor ? Department Head ? Medical Superintendent.
+Digital route: CPGRAMGS Portal
+
+Problem D: Patient Referred Repeatedly Without Explanation Common situations include patient moved from PHC ? CHC ? District Hospital ? Private Hospital without clear reason.
+Action process: Ask referral reason and ask exactly what treatment unavailable at current hospital. Preserve referral papers and prescriptions.
+Common corruption: Informal referrals toward specific private hospitals.
+Action: Ask whether government alternatives available.
+Escalation path: Doctor ? Medical Superintendent ? Chief Medical Officer.
+Digital route: CPGRAMGS Portal
+RTI sample: RTI Online Portal "Provide referral records and reasons regarding patient transfer on [Date]."
+
+Problem E: Hospital Asks Family To Buy Tests Outside Immediately Common situations include repeated external test recommendations without explanation.
+Action process: Ask whether tests unavailable inside hospital and whether alternatives exist. Request written test prescription.
+Common corruption: Informal links with outside laboratories.
+Evidence useful:
+• prescription
+ • doctor name
+ • date
+ • laboratory details
+Escalation path: Department Head ? Medical Superintendent ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Problem F: Family Does Not Know Admission Process Admission process generally follows: Doctor consultation ? admission recommendation ? bed allocation ? registration ? treatment initiation.
+Action process: Ask admission category, ward details, expected treatment and estimated stay duration.
+Common issue: Families move repeatedly between counters and lose documents.
+Recommended file:
+• Aadhaar
+ • reports
+ • prescriptions
+ • insurance records
+ • photographs
+Keep digital copies.
+
+Problem G: Hospital Delays Discharge Without Explanation Common situations include billing delays, doctor unavailable, signatures pending and unnecessary waiting.
+Action process: Ask discharge summary status, doctor approval status and billing stage.
+Common corruption: Delays used for unnecessary charges or pressure.
+Action: Preserve dates and request written explanation.
+Escalation path: Ward Desk ? Billing Desk ? Medical Superintendent.
+Digital route: CPGRAMGS Portal
+
+Problem H: Family Does Not Know Rights During Treatment Families may request:
+• prescriptions
+ • discharge summaries
+ • reports
+ • treatment details
+ • bills
+ • explanations regarding treatment
+Common issue: Families leave hospitals without records.
+Action: Collect all records before discharge.
+
+Smartphone Guide For Hospital Complaints Open CPGRAMGS Portal ? Login ? Lodge Public Grievance ? Select Health Department ? Mention hospital, doctor and issue ? Upload prescriptions, reports and evidence ? Submit ? Save grievance number.
+
+RTI Use Cases During Hospital Admission Problems Use RTI when treatment information hidden, referral reasons unclear, discharge delayed or records denied.
+Portal: RTI Online Portal
+Sample: "Provide treatment, referral and discharge records regarding patient admitted on [Date]."
+Preserve admission slips, referral records, prescriptions, complaint numbers and screenshots throughout treatment and escalation processes.
+SECTION 6: Doctor Neglect, Communication Problems, Delay, Misbehavior and Patient Rights
+Many families face situations where doctors provide little information, speak harshly, do not explain treatment, delay attention or appear to ignore patient concerns. Families often remain silent because they believe questioning doctors is disrespectful or fear treatment quality may worsen. Lack of communication creates confusion, panic and delayed decisions. This section focuses on patient rights, respectful treatment and fast escalation methods.
+Problem A: Doctor Does Not Explain Patient Condition Common situations include only medicines prescribed, tests written without explanation, family waiting outside ICU and no information regarding diagnosis or treatment plan.
+Action process: Ask short and direct questions respectfully.
+Suggested questions:
+• What condition suspected?
+ • Why are these tests needed?
+ • Is condition serious?
+ • What treatment started?
+ • What warning signs should family watch?
+ • When next update expected?
+Common issue: Families leave hospital without understanding treatment.
+Action: Ask for written discharge summary, reports and prescriptions before leaving.
+Escalation path: Treating Doctor ? Senior Doctor ? Department Head ? Medical Superintendent.
+Digital complaint route: CPGRAMGS Portal
+
+Problem B: Doctor Speaks Rudely Or Refuses To Listen Common situations include interruptions, dismissive behavior, no eye contact, anger toward patient questions and refusal to discuss concerns.
+Action process: Remain calm and avoid arguments. Preserve doctor name, department, patient ID, date and time. Request hospital grievance desk or senior doctor review.
+Common mistake: Family begins arguments in crowded areas and issue escalates emotionally.
+Escalation path: Doctor ? Department Head ? Medical Superintendent ? District Health Authority.
+Digital route: CPGRAMGS Portal
+Smartphone process: Open portal ? Login ? Lodge Public Grievance ? Select Health Department ? Mention hospital, doctor and behavior issue ? Upload evidence if available ? Submit ? Save grievance number.
+
+Problem C: Patient Waiting Long Time With No Information Common situations include patient waiting several hours, test results delayed, doctor absent and family not informed about expected timing.
+Action process: Ask treatment desk or nurse:
+• Which doctor assigned?
+ • What stage pending?
+ • Estimated waiting time?
+ • Tests pending or specialist review pending?
+Common issue: Families assume silence means treatment progressing normally.
+Action: Ask clearly after reasonable waiting periods.
+Escalation path: Treating Doctor ? Department Head ? Medical Superintendent.
+Digital route: CPGRAMGS Portal
+
+Problem D: Doctor Refers Patient To Specific Private Hospital Without Explanation Common situations include statements such as "Go immediately there", "Treatment impossible here" and referrals toward one specific private hospital.
+Action process: Ask:
+• What treatment unavailable here?
+ • Is government alternative available?
+ • Why referral necessary?
+ • Can referral be written?
+Preserve referral slips.
+Common corruption: Informal referral relationships may exist.
+Action: Seek explanation before shifting unless emergency condition exists.
+Escalation path: Doctor ? Medical Superintendent ? Chief Medical Officer.
+Digital route: CPGRAMGS Portal
+RTI sample: RTI Online Portal "Provide referral reasons and records regarding patient transfer dated [Date]."
+
+Problem E: Doctor Not Available During Duty Hours Common situations include OPD closed, repeated "come tomorrow" responses and doctors absent while attendance recorded.
+Action process: Ask duty roster and responsible department details. Preserve date, time and OPD slip.
+Common corruption: Attendance present while services unavailable.
+Evidence useful:
+• OPD slips
+ • photographs where legally appropriate
+ • dates
+ • staff names
+Escalation path: Medical Officer ? Medical Superintendent ? Chief Medical Officer ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Problem F: Family Feels Treatment Neglected Or Symptoms Ignored Common situations include repeated severe pain complaints ignored, symptoms dismissed and family concerns repeatedly minimized.
+Action process: Explain symptoms clearly and mention changes such as worsening breathing, severe pain, unconsciousness and new symptoms.
+Common issue: Families communicate emotionally without giving clear details.
+Suggested format:
+Patient age ? symptoms ? duration ? worsening signs ? previous treatment.
+Escalation path: Treating Doctor ? Senior Doctor ? Department Head.
+For emergencies: 112 National Emergency Response, 108 Ambulance services in many states.
+
+Problem G: Hospital Staff Refuses To Share Reports Or Medical Records Common situations include delayed reports, refusal to provide copies and statements such as "Come later."
+Action process: Ask for written discharge summary, prescriptions, investigations and reports before leaving.
+Common issue: Families leave hospitals without collecting documents.
+Escalation path: Record Desk ? Department Head ? Medical Superintendent.
+Digital route: CPGRAMGS Portal
+RTI route: RTI Online Portal
+Sample: "Provide medical records and treatment documents related to patient admission dated [Date]."
+
+Problem H: Family Does Not Know Patient Rights Exist
+Patients may request:
+• treatment information
+ • prescriptions
+ • discharge summaries
+ • reports
+ • explanation of treatment
+ • billing details
+ • referral reasons
+Common issue: Families believe asking questions creates problems.
+Action: Ask respectfully and preserve records.
+
+Fast Health Escalation Ladder
+Doctor ? Senior Doctor ? Department Head ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO) ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Use when:
+• neglect suspected
+ • no information provided
+ • severe delay
+ • doctor absent
+ • treatment refused
+ • rude behavior repeated
+Preserve prescriptions, doctor names, patient IDs, screenshots, complaint numbers and reports throughout escalation processes.
+SECTION 7: Private Hospitals, Overcharging, Unethical Practices, Billing Disputes and Patient Rights
+Many families fear private hospitals because treatment costs, billing systems and decisions often become difficult to understand. During emergencies, families may feel pressured to agree immediately without understanding treatment details. Common complaints include unnecessary tests, pressure for deposits, unclear ICU recommendations, inflated bills, delayed discharge and unethical behavior. Families frequently believe they have no rights because treatment already started.
+Common documents to preserve from first day: Registration slip, prescriptions, investigation reports, admission papers, payment receipts, estimates, discharge papers and doctor names.
+Problem A: Hospital Demands Large Advance Deposit Before Treatment Common situations include statements such as "Deposit first", "ICU only after payment", "No treatment before advance."
+Action process: Ask for written estimate and ask what treatment immediately required. During emergency situations ask whether stabilization treatment can begin while billing discussions continue.
+Common issue: Families panic and borrow money immediately without understanding details.
+Evidence useful:
+• estimate papers
+ • receipts
+ • payment screenshots
+ • doctor names
+Escalation path: Billing Desk ? Hospital Administration ? Medical Superintendent ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Problem B: Hospital Adds Charges Without Explanation Common examples include file charges, consumables charges, nursing charges, service charges, repeated consultation charges and unexplained package additions.
+Action process: Ask for itemized bill.
+Suggested questions:
+• Why charged?
+ • Was service actually used?
+ • Which doctor advised it?
+ • Included in package or separate?
+Common corruption: Multiple unclear entries added during long admissions.
+Action: Compare bills daily rather than waiting until discharge.
+Escalation path: Billing Department ? Hospital Administration.
+Preserve bills and screenshots.
+
+Problem C: Family Told ICU Needed But No Explanation Given Common situations include immediate ICU recommendation without understanding seriousness.
+Action process: Ask:
+• Why ICU needed?
+ • What condition critical?
+ • How long monitoring expected?
+ • What treatment unavailable outside ICU?
+Common issue: Families assume ICU always mandatory without clarification.
+Action: Ask questions respectfully and preserve responses.
+Common corruption concern: Unnecessary prolonged ICU use allegations sometimes arise.
+Escalation path: Treating Doctor ? Senior Doctor ? Hospital Administration.
+
+Problem D: Hospital Recommends Many Tests Without Explanation Common situations include repeated blood tests, imaging and expensive investigations without understanding reasons.
+Action process: Ask:
+• Why test required?
+ • Urgent or routine?
+ • Can reports affect treatment decisions?
+ • Alternative available?
+Common corruption concern: Informal referral arrangements with diagnostic facilities.
+Evidence useful:
+• prescriptions
+ • laboratory names
+ • dates
+Escalation path: Doctor ? Department Head ? Administration.
+
+Problem E: Hospital Delays Discharge Repeatedly Common situations include "doctor unavailable", "billing pending", "signatures pending" and unexplained waiting.
+Action process: Ask discharge summary status, doctor approval stage and billing stage.
+Common issue: Additional days increase room and service charges.
+Action: Request timeline and preserve details.
+Escalation path: Ward Desk ? Billing Desk ? Administration.
+Digital route: CPGRAMGS Portal
+
+Problem F: Hospital Refuses To Release Reports Or Medical Records Common situations include reports delayed, records withheld and statements such as "collect later."
+Action process: Request:
+• discharge summary
+ • prescriptions
+ • investigation reports
+ • scans
+ • billing records
+Common issue: Families leave without documents.
+Escalation path: Medical Records Department ? Hospital Administration.
+RTI generally applies to public authorities; for private facilities use hospital grievance mechanisms, consumer systems and health authorities where applicable.
+
+Problem G: Body Not Released Due To Bill Dispute Common situations include family unable to pay entire amount immediately and pressure during emotionally difficult situations.
+Action process: Stay calm and preserve all documents, estimates and payment records. Meet hospital administration and ask for written explanation.
+Evidence useful:
+• bills
+ • payment records
+ • names
+ • recordings where legally appropriate
+Escalation path: Hospital Administration ? District Health Authority ? District Administration.
+Digital route: CPGRAMGS Portal
+Common mistake: Family argues with security staff rather than escalation authorities.
+
+Problem H: Family Does Not Know Rights In Private Hospitals
+Families may ask for:
+• itemized bills
+ • estimates
+ • treatment information
+ • discharge summaries
+ • reports
+ • prescriptions
+ • doctor details
+Common issue: Families sign documents without reading.
+Action: Read estimates and preserve copies.
+
+Fast Escalation During Serious Hospital Disputes
+Treating Doctor ? Senior Doctor ? Billing Desk ? Hospital Administration ? District Health Authority ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Use when:
+• overcharging suspected
+ • treatment delayed
+ • records withheld
+ • body release dispute
+ • severe negligence concerns
+For financial or fraud-related issues involving false promises or scams: National Cyber Crime Portal
+Preserve estimates, prescriptions, reports, bills, screenshots and complaint numbers throughout treatment and dispute processes.
+SECTION 8: Medical Negligence, Treatment Errors, Wrong Treatment and Patient Rights Protection
+Medical negligence concerns may involve delayed treatment, ignored symptoms, wrong medicines, treatment mistakes, surgery-related problems, record manipulation and failure to communicate risks. Not every poor outcome means negligence occurred, but families frequently do not know how to preserve evidence or escalate properly. Emotional reactions often replace documentation, causing important information to be lost.
+Important records to preserve immediately:
+• prescriptions
+ • admission slips
+ • discharge summaries
+ • reports
+ • bills
+ • doctor names
+ • dates and timings
+ • referral papers
+ • payment receipts
+Do not throw documents away.
+Problem A: Family Feels Serious Symptoms Were Ignored Common situations include repeated severe pain complaints ignored, breathing difficulty dismissed, worsening condition overlooked and family concerns repeatedly minimized.
+Action process: Clearly communicate symptoms using structured information.
+Suggested format:
+Patient age ? symptoms ? duration ? worsening signs ? previous treatment.
+Example: "Age 62, severe chest pain for 2 hours, increasing intensity, sweating, previous diabetes."
+Common issue: Families explain emotionally but important medical details become unclear.
+Escalation path: Treating Doctor ? Senior Doctor ? Department Head ? Medical Superintendent.
+Digital route: CPGRAMGS Portal
+
+Problem B: Wrong Medicine Suspected Or Sudden Deterioration After Treatment Common situations include unexpected reactions, severe side effects, wrong patient medicine exchange and worsening condition after treatment.
+Immediate action process: Inform doctor immediately and preserve medicine strips, prescriptions and treatment details.
+Do not discard:
+• medicine wrappers
+ • injections records
+ • prescriptions
+ • discharge papers
+Common issue: Families throw medicines away and evidence disappears.
+Escalation path: Treating Doctor ? Senior Doctor ? Medical Superintendent.
+
+Problem C: Surgery Done But Family Was Not Properly Informed Common situations include family not understanding risks, procedure details or possible complications.
+Action process: Request copies of consent papers, treatment summaries and surgery records.
+Suggested questions:
+• Why surgery required?
+ • Risks explained?
+ • Alternatives available?
+ • What complications expected?
+Common issue: Families sign papers quickly without reading.
+Action: Read and preserve copies.
+Escalation path: Department Head ? Hospital Administration ? Medical Superintendent.
+
+Problem D: Hospital Refuses To Share Medical Records Common situations include delayed reports, refusal to provide investigations and repeated instructions to "come later."
+Action process: Ask specifically for:
+• prescriptions
+ • reports
+ • scans
+ • discharge summary
+ • treatment notes
+Common issue: Families leave hospital without collecting records.
+Escalation path: Medical Records Department ? Administration ? Medical Superintendent.
+Digital route: CPGRAMGS Portal
+For government institutions RTI may help.
+Portal: RTI Online Portal
+Sample: "Provide complete treatment and medical records regarding patient admitted on [Date]."
+
+Problem E: Family Suspects Negligence But Has No Evidence Common situations include verbal discussions only, emotional stress and no documentation.
+Evidence collection process:
+Preserve:
+• prescriptions
+ • reports
+ • doctor names
+ • timings
+ • referrals
+ • bills
+ • discharge papers
+ • screenshots
+ • SMS records
+Common mistake: Social media posting before collecting evidence.
+Action: Preserve facts first.
+
+Problem F: Hospital Changes Statements Repeatedly Common situations include diagnosis changing repeatedly, staff giving conflicting explanations and treatment plans changing without explanation.
+Action process: Ask for written treatment summary and daily updates where possible.
+Suggested questions:
+• Current diagnosis?
+ • What changed?
+ • What tests confirmed this?
+Common issue: Families depend on verbal conversations.
+Action: Request written documentation.
+Escalation path: Treating Doctor ? Department Head ? Administration.
+
+Problem G: Family Wants Second Opinion But Feels Afraid Common situations include confusion regarding surgery, ICU, expensive treatment and uncertain diagnosis.
+Action process: Ask for reports and seek another medical opinion respectfully.
+Useful free consultation platform: eSanjeevani
+Official site: eSanjeevani
+Process: Register ? Select consultation ? Upload reports ? Receive medical advice.
+Common issue: Families assume second opinion insults doctors.
+Action: Second opinions are normal healthcare practice.
+
+Problem H: Family Does Not Know Fast Escalation During Suspected Negligence
+Fast escalation ladder:
+Treating Doctor ? Senior Doctor ? Department Head ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO) ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Digital complaint route: CPGRAMGS Portal
+Smartphone process: Login ? Lodge Public Grievance ? Select Health Department ? Mention hospital, doctor and issue ? Upload reports and evidence ? Submit ? Save grievance number.
+
+RTI Use Cases During Medical Negligence Concerns Use RTI when treatment records hidden, referral reasons unavailable, complaints ignored or hospital records denied.
+Portal: RTI Online Portal
+Sample: "Provide treatment records, doctor notes and action reports regarding patient admitted on [Date]."
+Preserve prescriptions, reports, bills, screenshots, complaint numbers and discharge summaries throughout all medical dispute and escalation processes.
+SECTION 9: Ambulance Systems, Emergency Transport, Accident Response and Immediate Action Guide
+Many patients lose valuable time during emergencies because families do not know ambulance numbers, transport systems, emergency steps and referral procedures. During accidents, stroke, heart attack, seizures and pregnancy emergencies, delays may permanently affect health outcomes. Families often spend time searching hospitals or arranging private vehicles instead of activating emergency support.
+Important emergency numbers:
+112 - National Emergency Response
+ 108 - Ambulance services in many states
+ 102 - Maternal and child transport support in many states
+During calls provide:
+• exact location
+ • nearby landmark
+ • patient age
+ • symptoms
+ • accident details if applicable
+Do not disconnect immediately.
+Problem A: Family Does Not Know When Situation Is Emergency Common situations include severe chest pain, breathing difficulty, unconsciousness, stroke symptoms, severe bleeding, seizures and major accidents.
+Immediate danger signs:
+• unconsciousness
+ • severe bleeding
+ • breathing difficulty
+ • severe chest pain
+ • one-sided weakness
+ • seizures
+ • severe burns
+ • head injury
+Action process: Activate emergency support immediately instead of waiting for symptoms to improve.
+Common mistake: Trying home treatment first during serious conditions.
+
+Problem B: Ambulance Not Arriving Or Delayed Common situations include repeated waiting, location confusion and call response delays.
+Action process: Call again and clearly repeat exact location and landmark. Share nearby school, temple, road crossing or major location if village difficult to identify.
+Evidence useful:
+• call timing
+ • screenshots
+ • ambulance details
+Common issue: Families provide incomplete locations.
+Escalation path: Ambulance Service ? District Health Control Room ? Chief Medical Officer.
+Digital complaint route: CPGRAMGS Portal
+
+Problem C: Ambulance Staff Demands Extra Money Common situations include fuel charges, transport charges and unofficial emergency fees.
+Action process: Ask whether charge officially applies and request written receipt.
+Common corruption: Free emergency services converted into paid support.
+Action: Preserve vehicle number, staff details and timing.
+Escalation path: Ambulance Authority ? District Health Officer ? Chief Medical Officer.
+Digital route: CPGRAMGS Portal
+
+Problem D: Accident Happens And Family Panics Common situations include road accidents, falls, machine injuries and farm accidents.
+Immediate action process:
+Step 1: Ensure area safe before approaching.
+ Step 2: Call emergency services immediately.
+ Step 3: Check breathing and responsiveness.
+ Step 4: Control severe bleeding if possible.
+ Step 5: Avoid unnecessary movement in suspected head, neck or spine injuries.
+Common mistake: Immediately lifting injured person incorrectly.
+Action: Move only when immediate danger exists.
+
+Problem E: Family Does Not Know Which Hospital To Go During Emergency Common situation: Family drives randomly between hospitals.
+Suggested emergency pathway:
+Nearest stabilization facility ? District Hospital ? Medical College ? Specialized center if needed.
+Examples:
+Heart symptoms ? facility with cardiac support.
+ Severe trauma ? trauma or major emergency center.
+ Pregnancy emergency ? maternity-capable hospital.
+Action: Ask referral reason and preserve referral papers.
+
+Problem F: Hospital Refuses Emergency Patient Or Delays Care Common situations include registration delays, deposit demands and movement between counters.
+Action process: Inform emergency desk immediately and clearly state symptoms.
+Examples:
+"Patient unconscious."
+"Severe chest pain."
+"Heavy bleeding."
+Common issue: Family enters normal OPD line.
+Escalation path: Duty Doctor ? Emergency In-Charge ? Medical Superintendent ? Chief Medical Officer.
+Digital route: CPGRAMGS Portal
+
+Problem G: Pregnancy Emergency Transport Delayed Common situations include labor pain, bleeding and emergency complications.
+Emergency support: 102 maternal transport services available in many states.
+Action process: Contact ASHA worker and emergency transport immediately. Keep health records and reports ready.
+Common issue: Families delay transfer waiting for local advice.
+Action: Escalate immediately.
+
+Problem H: Family Does Not Know Free Telemedicine Or Guidance Exists During confusion or specialist shortages families may seek additional guidance.
+Useful platform: eSanjeevani
+Official site: eSanjeevani
+Process: Register ? Select consultation ? Upload reports if available ? Receive medical guidance.
+Useful where villages lack specialists.
+
+Fast Emergency Escalation Ladder
+Ambulance Staff ? Emergency Doctor ? Emergency In-Charge ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO) ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Use when:
+• ambulance delayed
+ • emergency refused
+ • unofficial money demanded
+ • no information provided
+ • patient neglected
+
+RTI Use Cases During Emergency Service Problems Use RTI when ambulance records unavailable, emergency response delayed repeatedly or complaint records hidden.
+Portal: RTI Online Portal
+Sample: "Provide ambulance dispatch and emergency response records for incident on [Date]."
+Preserve call logs, ambulance details, referral papers, screenshots and complaint numbers throughout emergency and transport situations.
+SECTION 10: Maternal Health, Pregnancy Care, Delivery Support and Women Health Systems
+Many women and families face delays, misinformation, unofficial payments and neglect during pregnancy and delivery care. Problems frequently occur because families do not know checkups, danger signs, ambulance support, nutrition systems, referral pathways and patient rights. Delays during pregnancy emergencies may affect both mother and child.
+Common support systems may include antenatal care, institutional delivery support, nutrition support, vaccination support, transport systems and government health schemes.
+Common documents frequently required include Aadhaar, health card, pregnancy records, previous reports, bank details and mobile number.
+Problem A: Family Does Not Know Pregnancy Checkups Required Common situation: Families visit hospital only during delivery pain.
+Suggested pregnancy care process: Register pregnancy early with ASHA worker or health center. Maintain checkup schedule and preserve reports.
+Important monitoring areas:
+• blood pressure
+ • blood tests
+ • hemoglobin
+ • weight
+ • ultrasound when advised
+ • vaccination support
+Common issue: Families assume no symptoms means no checkups needed.
+Action: Attend scheduled reviews even when feeling normal.
+
+Problem B: ASHA Worker Or Health Services Not Reaching Family Common situations include pregnancy not registered, no home visits and no information regarding services.
+Action process: Meet ASHA worker and ask visit schedule and support details.
+Common issue: Families wait silently assuming services unavailable.
+Escalation path: ASHA Worker ? ANM ? Medical Officer ? Block Health Officer ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Problem C: Hospital Or Staff Demands Money For Delivery Services Common situations include unofficial registration money, bed charges, delivery fees and "service charges."
+Action process: Ask whether payment officially required and request written receipts.
+Common corruption: Free or supported services converted into unofficial payments.
+Evidence useful:
+• receipts
+ • payment screenshots
+ • names
+ • dates
+Escalation path: Medical Superintendent ? Chief Medical Officer ? District Administration.
+Digital route: CPGRAMGS Portal
+Smartphone process: Open portal ? Login ? Lodge Public Grievance ? Select Health Department ? Mention hospital and issue ? Upload evidence ? Submit ? Save grievance number.
+
+Problem D: Family Does Not Know Pregnancy Danger Signs
+Important danger signs:
+• severe bleeding
+ • severe headache
+ • swelling with high blood pressure
+ • severe abdominal pain
+ • reduced baby movement
+ • breathing difficulty
+ • seizures
+Action process: Use emergency transport immediately and do not wait for local advice.
+Emergency support:
+102 maternal transport support available in many states
+ 108 ambulance support in many states
+ 112 National Emergency Response
+Common mistake: Waiting overnight for symptoms to improve.
+
+Problem E: Pregnancy Emergency And No Transport Available Common situations include labor pain, bleeding and complications during night hours.
+Action process: Call emergency support immediately and contact ASHA worker.
+Provide:
+• exact location
+ • pregnancy stage
+ • symptoms
+ • nearby landmark
+Common issue: Families search private vehicles before activating support systems.
+Action: Use emergency systems first.
+
+Problem F: Hospital Refers Pregnant Woman Repeatedly Without Explanation Common situations include PHC ? CHC ? District Hospital ? Private Hospital movement without clear information.
+Action process: Ask:
+• why referral needed
+ • what treatment unavailable
+ • whether government alternatives exist
+Preserve referral slips and reports.
+Common corruption concern: Informal referral pressure toward private hospitals.
+Escalation path: Treating Doctor ? Medical Superintendent ? Chief Medical Officer.
+Digital route: CPGRAMGS Portal
+RTI sample: RTI Online Portal "Provide referral reasons regarding patient transfer on [Date]."
+
+Problem G: Mother Not Receiving Nutrition Support Or Benefits Common situations include nutrition support not provided, delayed services and lack of information.
+Action process: Ask Anganwadi worker and ASHA regarding available support and schedules.
+Common corruption: Distribution records maintained while services irregular.
+Evidence useful:
+• dates
+ • photographs
+ • attendance records
+Escalation path: Anganwadi Worker ? Supervisor ? Child Development Project Officer ? District Authority.
+Digital route: CPGRAMGS Portal
+
+Problem H: Family Does Not Know Rights During Delivery Care
+Families may request:
+• treatment explanations
+ • prescriptions
+ • reports
+ • discharge summary
+ • billing details
+ • referral reasons
+Common issue: Families leave hospitals without records.
+Action: Collect all documents before discharge.
+
+Fast Maternal Health Escalation Ladder
+ASHA Worker ? Medical Officer ? Department Head ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO) ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Use when:
+• delivery delayed without explanation
+ • unofficial money demanded
+ • transport unavailable
+ • treatment refused
+ • severe neglect concerns
+
+RTI Use Cases During Maternal Health Problems Use RTI when complaints ignored, transport records unavailable, benefits delayed or referral reasons hidden.
+Portal: RTI Online Portal
+Sample: "Provide treatment and referral records regarding maternal healthcare support provided on [Date]."
+Preserve prescriptions, reports, transport records, complaint numbers and discharge summaries throughout pregnancy and delivery processes.
+SECTION 11: Elderly Care, Chronic Diseases, Long-Term Treatment and Home Support Systems
+Elderly people frequently face health problems that require repeated treatment rather than one-time care. Common issues include diabetes, blood pressure problems, heart disease, arthritis, breathing problems, paralysis, memory decline and mobility difficulties. Families often ignore early symptoms and seek help only after emergencies occur. Long-term treatment systems require records, medicine tracking, regular monitoring and support systems.
+Common documents and records to maintain:
+• Aadhaar
+ • previous prescriptions
+ • blood reports
+ • medicine list
+ • discharge summaries
+ • insurance documents
+ • allergy records
+ • emergency contact list
+Problem A: Family Thinks Weakness, Memory Problems Or Fatigue Are "Normal Age" Common situations include repeated weakness, confusion, falls, forgetfulness and behavior changes.
+Action process: Observe symptoms and note duration. Record:
+• when symptoms started
+ • frequency
+ • worsening pattern
+ • medicines already used
+Common issue: Families delay medical review for months.
+Action: Do not assume all changes are normal aging.
+Escalation path if treatment unavailable: PHC ? CHC ? District Hospital ? Medical College.
+
+Problem B: Elderly Person Has Diabetes Or Blood Pressure But Medicines Stop Frequently Common situations include medicines forgotten, treatment stopped after temporary improvement and irregular follow-up visits.
+Action process: Maintain medicine chart.
+Suggested record:
+Medicine name ? dosage ? timing ? refill date.
+Common issue: Patients stop medicines after feeling better.
+Action: Follow doctor instructions and preserve prescriptions.
+Common corruption: Repeated outside medicine pressure without explanation.
+Action: Ask whether alternatives available.
+Escalation path: Treating Doctor ? Medical Superintendent ? Chief Medical Officer.
+Digital route: CPGRAMGS Portal
+
+Problem C: Elderly Person Cannot Travel Repeatedly To Hospitals Common situations include mobility problems, paralysis, weakness and distant hospitals.
+Useful free consultation system: eSanjeevani
+Official site: eSanjeevani
+Process: Register ? Select consultation ? Upload reports if available ? Receive online consultation.
+Common issue: Families unaware specialist advice may be available remotely.
+Action: Use telemedicine before unnecessary travel.
+
+Problem D: Family Does Not Know Emergency Signs In Elderly People
+Immediate danger signs:
+• chest pain
+ • sudden breathing difficulty
+ • one-sided weakness
+ • sudden confusion
+ • unconsciousness
+ • severe bleeding
+ • inability to speak
+Action process: Activate emergency systems immediately.
+Emergency numbers:
+112 National Emergency Response
+ 108 Ambulance support in many states
+Common mistake: Waiting for symptoms to improve.
+
+Problem E: Family Not Receiving Information During Long Hospital Treatment Common situations include elderly patient admitted and family repeatedly waiting without updates.
+Action process: Ask:
+• current condition
+ • treatment started
+ • test results
+ • expected discharge timeline
+Common issue: Families hesitate to ask questions.
+Escalation path: Treating Doctor ? Department Head ? Medical Superintendent.
+Digital route: CPGRAMGS Portal
+
+Problem F: Elderly Person Repeatedly Falls Or Has Walking Problems Common situations include balance issues, weakness, dizziness and poor vision.
+Action process: Record fall incidents and timing. Review medicines and discuss with doctors.
+Common issue: Families assume falls happen naturally with age.
+Action: Repeated falls require medical review.
+
+Problem G: Elderly Person Lives Alone And Medicines Missed Frequently Common situations include forgotten medicines, missed appointments and lack of support.
+Suggested process:
+Create medicine chart on paper and phone.
+Set mobile reminders.
+Maintain emergency contact list near bed.
+Keep health file accessible.
+Useful app: DigiLocker for storing health documents.
+Official site: DigiLocker
+
+Problem H: Family Does Not Know Support Or Complaint Systems Exist
+Fast escalation ladder:
+Treating Doctor ? Department Head ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO) ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Use when:
+• treatment repeatedly delayed
+ • doctor absent
+ • medicines unavailable
+ • unofficial money demanded
+ • neglect suspected
+Digital complaint route: CPGRAMGS Portal
+
+RTI Use Cases During Elderly Healthcare Problems Use RTI when treatment records unavailable, medicine stock hidden, complaints ignored or referral reasons unclear.
+Portal: RTI Online Portal
+Sample: "Provide treatment and service records regarding patient care provided on [Date]."
+Preserve prescriptions, medicine lists, reports, complaint numbers and discharge summaries throughout long-term treatment and elderly healthcare processes.
+SECTION 12: Mental Health, Addiction, Emotional Distress and Psychological Support Systems
+Mental health problems frequently remain hidden because families think emotional distress, addiction, depression, severe stress and behavioral changes are weakness, "overthinking" or personal failure. Children, students, farmers, workers, women and elderly people may face emotional struggles, but support often delayed because of fear, stigma and lack of awareness. Delays may affect education, employment, relationships and physical health.
+Common situations include depression, anxiety, addiction, emotional distress, severe stress, suicidal thoughts, sleep problems, grief, panic attacks and substance dependence.
+Problem A: Family Thinks Emotional Problems Are "Normal" Or "Attention Seeking" Common situations include continuous sadness, withdrawal, crying, hopelessness, anger, sleep changes and social isolation.
+Warning signs:
+• loss of interest
+ • isolation
+ • sleep changes
+ • appetite changes
+ • repeated hopeless statements
+ • severe stress
+ • emotional breakdowns
+Action process: Speak privately and listen without judgment. Ask simple questions:
+• Since when?
+ • What changed recently?
+ • Sleep okay?
+ • Feeling afraid or hopeless?
+ • Any harmful thoughts?
+Common issue: Family gives advice immediately instead of listening.
+Action: Listen first.
+
+Problem B: Student Or Child Suddenly Stops Studying Or Becomes Withdrawn Common situations include exam stress, bullying, fear, relationship issues, social pressure and emotional distress.
+Action process: Speak privately and avoid questioning in front of others. Meet teachers if required and investigate educational, emotional and social reasons.
+Common mistake: Immediately labeling child as lazy.
+Escalation path: Parent ? Teacher ? School Counselor ? Health professional support.
+
+Problem C: Alcohol Or Substance Dependence Affecting Family Common situations include repeated alcohol use, money loss, aggression, work problems and family conflict.
+Action process: Avoid arguments during intoxication. Document patterns:
+• frequency
+ • money impact
+ • behavior changes
+ • safety concerns
+Common issue: Families hide issue for years.
+Action: Seek support early.
+For immediate violence or danger: 112 National Emergency Response.
+
+Problem D: Person Says Life Has No Meaning Or Mentions Self-Harm Serious warning statements may include:
+• "I cannot continue"
+ • "No reason to live"
+ • "Everything finished"
+ • "Nobody needs me"
+Immediate action process:
+Do not leave person alone.
+Remove dangerous objects if immediate risk exists.
+Stay physically present.
+Contact family and urgent support immediately.
+Emergency support: 112 National Emergency Response.
+Common mistake: Assuming statements made for attention.
+Action: Always take seriously.
+
+Problem E: Severe Anxiety, Panic Or Breathing Episodes Common situations include sudden fear, shaking, sweating, fast heartbeat and feeling unable to breathe.
+Action process:
+Move person to quiet place.
+Speak calmly.
+Encourage slow breathing.
+Ask:
+• chest pain present?
+ • known medical condition?
+ • previous episodes?
+If severe or uncertain seek medical review.
+Common issue: Families immediately assume supernatural causes.
+Action: Rule out medical and mental health causes.
+
+Problem F: Family Does Not Know Mental Health Consultation Exists Many villages and smaller towns have limited specialist access.
+Useful platform: eSanjeevani
+Official site: eSanjeevani
+Process: Register ? Select consultation ? Upload details if available ? Attend online consultation.
+Useful when specialist care unavailable nearby.
+
+Problem G: Mental Health Patient Treated Rudely Or Ignored Common situations include mocking behavior, refusal to listen and dismissal of emotional symptoms.
+Action process: Preserve doctor name, hospital details, date and timing.
+Escalation path: Treating Doctor ? Department Head ? Medical Superintendent ? Chief Medical Officer.
+Digital complaint route: CPGRAMGS Portal
+
+Problem H: Family Does Not Know Emergency Mental Health Support Exists
+Immediate escalation:
+Family ? Health Center ? District Hospital ? Emergency support.
+Use emergency systems when:
+• self-harm risk
+ • violent behavior
+ • severe confusion
+ • suicide concerns
+ • inability to function safely
+Emergency support: 112 National Emergency Response.
+
+Fast Mental Health Escalation Ladder
+Treating Doctor ? Department Head ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO) ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Use when:
+• treatment denied
+ • neglect suspected
+ • severe delays
+ • disrespectful treatment
+ • support unavailable
+Digital complaint route: CPGRAMGS Portal
+
+RTI Use Cases During Mental Health Service Problems Use RTI when treatment records hidden, services unavailable repeatedly or complaints ignored.
+Portal: RTI Online Portal
+Sample: "Provide service and complaint records regarding mental healthcare support requested on [Date]."
+Preserve prescriptions, reports, complaint numbers and treatment records throughout emotional and mental health support processes.
+SECTION 13: Disability Health Systems, Certification, Assistive Support and Rehabilitation Services
+Many children, adults and elderly people with disabilities lose support because families are unaware of disability certificates, rehabilitation systems, assistive devices, therapy services, transport support and health rights. Delays frequently happen because families believe disability support only means pensions or that treatment cannot improve quality of life. Early intervention, certification and support systems may significantly improve education, mobility and independence.
+Common documents frequently required include Aadhaar, photographs, medical records, disability assessment records, bank details, income certificate and mobile number.
+Problem A: Family Does Not Know Disability Assessment Or Certification Process Common situations include hearing problems, speech difficulties, visual impairment, locomotor disability, developmental concerns, autism, intellectual disability and long-term medical conditions.
+Action process: Visit district hospital or authorized disability assessment center. Carry Aadhaar, photographs, medical reports and previous treatment records.
+Assessment process generally includes: Registration ? Medical review ? Specialist evaluation ? Verification ? Certificate process.
+Common issue: Families delay assessment for years.
+Action: Start early rather than waiting for severe complications.
+Common corruption: Unofficial money demanded for faster certification.
+Action: Request written fees and receipts.
+Escalation path: District Hospital ? Chief Medical Officer ? District Administration.
+Digital route: CPGRAMGS Portal
+
+Problem B: Disability Certificate Delayed Or Not Issued Common situations include repeated visits, incomplete information and no status updates.
+Action process: Preserve acknowledgment slips and ask expected processing timelines.
+Evidence useful:
+• application number
+ • dates
+ • medical records
+ • acknowledgment slips
+Escalation path: District Hospital ? Medical Superintendent ? Chief Medical Officer.
+Digital route: CPGRAMGS Portal
+RTI route: RTI Online Portal
+Sample: "Provide status and processing records regarding disability certificate application submitted on [Date]."
+
+Problem C: Family Does Not Know Assistive Devices Support Exists Common examples include wheelchairs, hearing aids, mobility support devices, visual support tools and rehabilitation aids.
+Action process: Ask district hospitals, rehabilitation centers and health departments regarding assistive support schemes.
+Common issue: Families purchase expensive devices without checking support programs.
+Action: Verify available assistance before spending money.
+
+Problem D: Child With Disability Not Receiving Therapy Or Rehabilitation Support Common situations include speech therapy delays, mobility therapy delays and developmental support gaps.
+Action process: Ask doctors regarding rehabilitation plans and therapy schedules.
+Common issue: Families stop therapy after initial improvement.
+Action: Follow recommended treatment schedules and preserve records.
+Escalation path: Treating Doctor ? Rehabilitation Department ? District Health Authority.
+Digital route: CPGRAMGS Portal
+
+Problem E: Person With Disability Faces Discrimination During Treatment Common situations include long delays, disrespectful behavior, refusal to assist and communication barriers.
+Action process: Preserve hospital details, doctor names and timing.
+Common issue: Families silently tolerate discrimination.
+Escalation path: Treating Doctor ? Department Head ? Medical Superintendent ? Chief Medical Officer.
+Digital complaint route: CPGRAMGS Portal
+
+Problem F: Family Does Not Know Transport Support Or Health Benefits Exist Some disability support systems may provide transport support, rehabilitation benefits and healthcare assistance depending on eligibility and state systems.
+Action process: Ask district disability office, health department and hospital support desk regarding available assistance.
+Common issue: Families learn after deadlines pass.
+Action: Verify yearly.
+
+Problem G: Family Does Not Know Digital Health Support Exists Useful systems:
+ABHA Official site: ABHA Health ID
+DigiLocker Official site: DigiLocker
+Action process: Store disability certificates, reports, prescriptions and treatment records digitally.
+Common issue: Families lose important papers.
+Action: Maintain backups.
+
+Problem H: Family Does Not Know Fast Escalation During Disability Support Delays
+Fast escalation ladder:
+Treating Doctor ? Department Head ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO) ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Use when:
+• certificate delayed
+ • treatment unavailable
+ • support denied
+ • discrimination suspected
+ • unofficial money demanded
+Digital complaint route: CPGRAMGS Portal
+
+RTI Use Cases During Disability Healthcare Problems Use RTI when certificates delayed, support unavailable, complaints ignored or records hidden.
+Portal: RTI Online Portal
+Sample: "Provide records and current status regarding disability healthcare support application submitted on [Date]."
+Preserve certificates, prescriptions, treatment records, application numbers and complaint details throughout disability support and healthcare processes.
+SECTION 15: Health Complaints, Corruption, Bribes, Fast Escalation Systems, State Support, Apps and Citizen Action Guide
+Many healthcare problems become worse not because treatment unavailable, but because families do not know complaint systems, escalation methods, state authorities, digital tools and legal rights. Common situations include doctor absence, neglect, rude behavior, unofficial money demands, medicine shortages, treatment delays, private hospital exploitation, bodies withheld over disputes and no information provided. Families frequently remain silent because they do not know where complaints should be filed or believe complaints create retaliation.
+This section combines complaint systems, corruption handling, state escalation methods, fast action systems and digital support tools for all citizens.
+Important rule: Preserve evidence before arguments.
+Useful evidence:
+• prescriptions
+ • reports
+ • bills
+ • screenshots
+ • payment records
+ • doctor names
+ • staff names
+ • dates
+ • timings
+ • referral papers
+ • photographs where legally appropriate
+
+Problem A: Doctor Absent, Neglecting Patient Or Refusing Information Common situations include OPD closed, patient waiting several hours, ICU updates unavailable and no doctor present.
+Action process: Ask treating doctor details and duty roster. Preserve OPD slips and timing.
+Fast escalation path:
+Duty Doctor ? Senior Doctor ? Department Head ? Medical Superintendent ? Chief Medical Officer (CMO/CMHO) ? District Magistrate Office ? State Health Department ? CPGRAMS.
+Digital complaint route: CPGRAMGS Portal
+Smartphone process: Open portal ? Login ? Lodge Public Grievance ? Select Health Department ? Mention hospital, doctor, date and issue ? Upload evidence ? Submit ? Save grievance number.
+RTI sample: RTI Online Portal
+"Provide doctor attendance and treatment records regarding complaint dated [Date]."
+
+Problem B: Unofficial Money, Bribe Or "Fast Treatment Charges" Demanded Common situations include money requested for beds, delivery, operations, registration, ambulance services and faster treatment.
+Action process: Ask whether fee officially applies and request receipt.
+Common corruption:
+• bed money
+ • file charges
+ • unofficial admission fees
+ • ambulance money
+ • emergency charges
+Evidence useful:
+• payment details
+ • screenshots
+ • names
+ • dates
+Escalation path:
+Medical Superintendent ? Chief Medical Officer ? District Magistrate ? State Health Department.
+Digital route: CPGRAMGS Portal
+Do not make immediate cash payments without clarification.
+
+Problem C: Private Hospital Overcharging, Delaying Discharge Or Holding Patient/Body During Billing Dispute Common situations include inflated bills, unclear charges, discharge delays and disputes after death.
+Action process:
+Request:
+• itemized bill
+ • treatment summary
+ • estimate records
+ • package details
+Common issue: Family argues emotionally and loses documentation.
+Action: Preserve bills and request written explanations.
+Escalation path:
+Hospital Administration ? District Health Authority ? District Magistrate ? State Health Department.
+Digital route: CPGRAMGS Portal
+
+Problem D: Hospital Sends Patient To Private Centers Without Clear Reason Common situations include referrals toward laboratories, hospitals and diagnostic centers.
+Action process: Ask:
+• why referral needed
+ • treatment unavailable?
+ • government alternative available?
+ • written referral possible?
+Common corruption concern: Informal referral arrangements.
+Evidence useful:
+• prescriptions
+ • referrals
+ • doctor names
+Escalation path:
+Treating Doctor ? Medical Superintendent ? Chief Medical Officer.
+Digital route: CPGRAMGS Portal
+
+Problem E: Family Does Not Know State Complaint Systems Exist
+State systems differ but fast route for all states:
+Hospital ? District Health Officer ? State Health Department ? National complaint systems.
+Use district administration if emergency escalation required.
+Common issue: Families search unknown local contacts and lose time.
+Action: Use escalation ladder directly.
+
+Problem F: Family Does Not Know Free Apps Exist Which Can Reduce Dependency On Others
+Useful systems:
+ABHA Official site: ABHA Health ID
+Use:
+• digital records
+ • prescriptions
+ • medical history
+Setup: Register ? Verify mobile ? Create Health ID ? Save credentials.
+
+eSanjeevani Official site: eSanjeevani
+Use:
+• free doctor consultation
+ • specialist access
+ • second opinions
+Setup: Register ? Select consultation ? Join doctor queue.
+Useful for villages without specialists.
+
+DigiLocker Official site: DigiLocker
+Use:
+• prescriptions
+ • insurance cards
+ • Aadhaar
+ • reports
+
+UMANG Official site: UMANG App
+Use:
+• government services
+ • health support systems
+ • certificates
+
+Problem G: Family Does Not Know Emergency Digital Systems
+Useful emergency systems:
+112 - National Emergency Response
+108 - Ambulance support in many states
+102 - Maternal and child transport in many states
+For financial or digital fraud: National Cyber Crime Portal
+
+Problem H: Family Does Not Know Highest-Level Escalation Routes
+Highest national escalation sequence:
+Hospital ? District Health Authority ? District Magistrate ? State Health Department ? CPGRAMS ? RTI ? Consumer systems if required.
+Use when:
+• negligence suspected
+ • treatment denied
+ • corruption present
+ • doctor absent
+ • medicine unavailable
+ • records hidden
+ • body withheld
+ • severe unethical conduct
+Digital complaint: CPGRAMGS Portal
+RTI portal: RTI Online Portal
+
+Universal Smartphone Complaint Guide
+Open CPGRAMS ? Login ? Lodge Public Grievance ? Select Health Department ? Enter hospital and issue details ? Upload reports, bills, screenshots and evidence ? Submit ? Save grievance number.
+Preserve complaint IDs and screenshots until issue resolved.
+
+RTI Use Cases For Health Problems
+Use RTI when:
+• doctor attendance hidden
+ • medicine stock unavailable
+ • treatment records denied
+ • referral reasons hidden
+ • complaint action unavailable
+Sample:
+"Provide records and action details regarding healthcare complaint submitted on [Date]."
+Preserve reports, bills, complaint numbers, prescriptions and screenshots throughout all escalation and corruption situations.
+
+
