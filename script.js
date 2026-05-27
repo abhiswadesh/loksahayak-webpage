@@ -1,3 +1,19 @@
+// ===== Contact Constants =====
+// Replace these two values once with the real numbers — they propagate everywhere.
+const WHATSAPP_NUMBER = '91XXXXXXXXXX'; // e.g. '919876543210' (country code + number, no +)
+const HELPLINE_NUMBER = '+91-XXXXXXXXXX';
+
+document.addEventListener('DOMContentLoaded', () => {
+    // Replace any wa.me link still containing the placeholder
+    document.querySelectorAll('a[href*="wa.me/91XXXXXXXXXX"]').forEach((a) => {
+        a.href = a.href.replace('91XXXXXXXXXX', WHATSAPP_NUMBER);
+    });
+    // Replace any tel: link still containing the placeholder
+    document.querySelectorAll('a[href*="+91XXXXXXXXXX"]').forEach((a) => {
+        a.href = a.href.replace('+91XXXXXXXXXX', HELPLINE_NUMBER);
+    });
+});
+
 // Sticky Navbar
 window.addEventListener('scroll', () => {
     const navbar = document.querySelector('.navbar');
@@ -5,57 +21,6 @@ window.addEventListener('scroll', () => {
         navbar.classList.add('scrolled');
     } else {
         navbar.classList.remove('scrolled');
-    }
-});
-
-// AI Bot Logic
-document.addEventListener('DOMContentLoaded', () => {
-    const aiBotBtn = document.getElementById('aiBotBtn');
-    const aiBotModal = document.getElementById('aiBotModal');
-    const closeAiBot = document.getElementById('closeAiBot');
-    const aiBotSend = document.getElementById('aiBotSend');
-    const aiBotInput = document.getElementById('aiBotInput');
-    const aiBotBody = document.getElementById('aiBotBody');
-
-    if (aiBotBtn && aiBotModal) {
-        aiBotBtn.addEventListener('click', () => {
-            aiBotModal.classList.add('active');
-            aiBotBtn.style.display = 'none';
-        });
-
-        closeAiBot.addEventListener('click', () => {
-            aiBotModal.classList.remove('active');
-            aiBotBtn.style.display = 'flex';
-        });
-
-        const handleSend = () => {
-            const text = aiBotInput.value.trim();
-            if (!text) return;
-
-            // Add user message
-            const userDiv = document.createElement('div');
-            userDiv.className = 'user-msg';
-            userDiv.textContent = text;
-            aiBotBody.appendChild(userDiv);
-            aiBotInput.value = '';
-
-            // Scroll to bottom
-            aiBotBody.scrollTop = aiBotBody.scrollHeight;
-
-            // Simulated AI Response
-            setTimeout(() => {
-                const aiDiv = document.createElement('div');
-                aiDiv.className = 'ai-msg';
-                aiDiv.textContent = "धन्यवाद! हम आपके सवाल को समझ रहे हैं। अधिक जानकारी के लिए आप हमारे WhatsApp हेल्पलाइन पर भी संपर्क कर सकते हैं।";
-                aiBotBody.appendChild(aiDiv);
-                aiBotBody.scrollTop = aiBotBody.scrollHeight;
-            }, 1000);
-        };
-
-        aiBotSend.addEventListener('click', handleSend);
-        aiBotInput.addEventListener('keypress', (e) => {
-            if (e.key === 'Enter') handleSend();
-        });
     }
 });
 
@@ -136,3 +101,69 @@ function googleTranslateElementInit() {
         autoDisplay: false
     }, 'google_translate_element');
 }
+
+// Custom Language Selector — drives the hidden Google Translate combo
+document.addEventListener('DOMContentLoaded', () => {
+    const selector = document.querySelector('.lang-selector');
+    if (!selector) return;
+
+    const trigger = selector.querySelector('.lang-selector__trigger');
+    const currentLabel = selector.querySelector('.lang-selector__current');
+    const menu = selector.querySelector('.lang-selector__menu');
+    const options = menu.querySelectorAll('li[data-lang]');
+
+    const closeMenu = () => {
+        selector.classList.remove('is-open');
+        trigger.setAttribute('aria-expanded', 'false');
+    };
+    const toggleMenu = () => {
+        const willOpen = !selector.classList.contains('is-open');
+        selector.classList.toggle('is-open', willOpen);
+        trigger.setAttribute('aria-expanded', String(willOpen));
+    };
+
+    trigger.addEventListener('click', (event) => {
+        event.stopPropagation();
+        toggleMenu();
+    });
+
+    document.addEventListener('click', (event) => {
+        if (!selector.contains(event.target)) closeMenu();
+    });
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') closeMenu();
+    });
+
+    const setGoogleTransCookie = (langCode) => {
+        const value = '/auto/' + langCode;
+        const domain = window.location.hostname;
+        document.cookie = 'googtrans=' + value + ';path=/';
+        if (domain) {
+            document.cookie = 'googtrans=' + value + ';path=/;domain=' + domain;
+            document.cookie = 'googtrans=' + value + ';path=/;domain=.' + domain;
+        }
+    };
+
+    const readCurrentLang = () => {
+        const match = document.cookie.match(/(?:^|; )googtrans=\/[^/]+\/([^;]+)/);
+        return match ? decodeURIComponent(match[1]) : 'hi';
+    };
+
+    const syncTriggerToLang = (langCode) => {
+        const matching = Array.from(options).find((o) => o.getAttribute('data-lang') === langCode);
+        if (!matching) return;
+        options.forEach((other) => other.classList.toggle('is-active', other === matching));
+        currentLabel.textContent = matching.textContent.trim();
+    };
+    syncTriggerToLang(readCurrentLang());
+
+    options.forEach((option) => {
+        option.addEventListener('click', () => {
+            const langCode = option.getAttribute('data-lang');
+            closeMenu();
+            setGoogleTransCookie(langCode);
+            window.location.reload();
+        });
+    });
+});

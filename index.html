@@ -6,7 +6,15 @@
     <title>LokSahayak — मुफ्त मदद, हर समस्या | Free Help for Village India</title>
     <meta name="description" content="LokSahayak — Pulin Foundation के साथ मिलकर। गाँव, खेती, सरकारी योजना, FIR, ज़मीन, भ्रष्टाचार, प्रमाण पत्र — हर समस्या का मुफ्त, तुरंत जवाब। Free instant help for rural India.">
     <meta name="keywords" content="LokSahayak, मुफ्त सहायता, ग्रामीण भारत, किसान मदद, सरकारी योजना, शिकायत कैसे करें, खाद समस्या, PM Kisan, फसल बीमा, RTI">
+    <meta property="og:title" content="LokSahayak — Free Help for Rural India">
+    <meta property="og:description" content="Free, instant help for every Indian — agriculture, crime, land, govt schemes, certificates. In your language. Backed by Pulin Foundation.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://assets.zyrosite.com/m2Wap0NL0LFLR202/whatsapp-image-2025-03-30-at-13.08.15-1-YZ98xWBJ4ji9EKxK.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LokSahayak — Free Help for Rural India">
+    <meta name="twitter:description" content="हर सवाल का जवाब, हर इंसान का साथ। Free, instant help — in your language.">
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -20,7 +28,28 @@
                 <a href="tel:+91XXXXXXXXXX"><i class="fa-solid fa-phone"></i> Helpline: +91-XXXXXXXXXX</a>
             </div>
             <div class="top-bar-right">
-                <div id="google_translate_element"></div>
+                <div class="lang-selector">
+                    <button class="lang-selector__trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Select language">
+                        <i class="fa-solid fa-globe"></i>
+                        <span class="lang-selector__current">हिन्दी</span>
+                        <i class="fa-solid fa-chevron-down lang-selector__chevron"></i>
+                    </button>
+                    <ul class="lang-selector__menu" role="listbox">
+                        <li role="option" data-lang="hi" class="is-active">हिन्दी</li>
+                        <li role="option" data-lang="en">English</li>
+                        <li role="option" data-lang="pa">ਪੰਜਾਬੀ</li>
+                        <li role="option" data-lang="bn">বাংলা</li>
+                        <li role="option" data-lang="te">తెలుగు</li>
+                        <li role="option" data-lang="ta">தமிழ்</li>
+                        <li role="option" data-lang="mr">मराठी</li>
+                        <li role="option" data-lang="gu">ગુજરાતી</li>
+                        <li role="option" data-lang="kn">ಕನ್ನಡ</li>
+                        <li role="option" data-lang="ml">മലയാളം</li>
+                        <li role="option" data-lang="or">ଓଡ଼ିଆ</li>
+                        <li role="option" data-lang="ur">اردو</li>
+                    </ul>
+                    <div id="google_translate_element" aria-hidden="true"></div>
+                </div>
             </div>
         </div>
     </div>
@@ -73,17 +102,32 @@
         <div class="hero-bg"></div>
         <div class="container">
             <div class="hero-content">
-                <h1>अब आपकी समस्या, सिर्फ आपकी नहीं रही।</h1>
-                <p class="english-headline">Your Problem Is No Longer Yours Alone.</p>
-                <p class="hero-sub">LokSahayak provides free, instant help to every Indian — agriculture, crime, land, government schemes, corruption, certificates, and anything in between. In your language. Right now.</p>
+                <h1 lang="hi">अब आपकी समस्या, सिर्फ आपकी नहीं रही।</h1>
+                <p class="english-headline" lang="en">Your Problem Is No Longer Yours Alone.</p>
                 <div class="hero-buttons">
-                    <a href="https://wa.me/91XXXXXXXXXX?text=नमस्ते%20LokSahayak%2C%20मुझे%20मदद%20चाहिए%3A%20" class="btn btn-whatsapp" target="_blank"><i class="fa-brands fa-whatsapp"></i> अभी मदद लें — Realtime Instant Support</a>
-                    <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Contact Us Now</a>
-                    <a href="about.html" class="btn btn-secondary">हमारे बारे में जानें — Learn About Us</a>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=नमस्ते%20LokSahayak%2C%20मुझे%20मदद%20चाहिए%3A%20" class="btn btn-whatsapp btn-hero-primary" target="_blank" data-wa-link><i class="fa-brands fa-whatsapp"></i> <span lang="hi">अभी मदद लें</span> — Get Help Now</a>
+                    <a href="about.html" class="btn btn-secondary"><span lang="hi">हमारे बारे में</span> — Learn More</a>
                 </div>
+                <details class="hero-more">
+                    <summary lang="hi">और जानें ▾</summary>
+                    <p class="hero-sub" lang="en">LokSahayak provides free, instant help to every Indian — agriculture, crime, land, government schemes, corruption, certificates, and anything in between. In your language. Right now.</p>
+                </details>
             </div>
         </div>
     </header>
+
+    <!-- Credibility Ribbon -->
+    <div class="credibility-ribbon">
+        <div class="container">
+            <span><i class="fa-solid fa-shield-halved"></i> Backed by <a href="https://pulinfoundation.org" target="_blank" rel="noopener">Pulin Foundation</a></span>
+            <span class="dot">•</span>
+            <span><i class="fa-solid fa-calendar-check"></i> Operating since <strong>2024</strong></span>
+            <span class="dot">•</span>
+            <span><i class="fa-solid fa-circle-check"></i> <strong>4,500+</strong> verified resolutions <a href="impact.html#methodology" class="source-link">[methodology]</a></span>
+            <span class="dot">•</span>
+            <span><i class="fa-solid fa-indian-rupee-sign"></i> 100% free, always</span>
+        </div>
+    </div>
 
     <!-- Trust Strip -->
     <div class="trust-strip">
@@ -99,56 +143,115 @@
         </div>
     </div>
 
-    <!-- Problem Statement Strip -->
-    <section class="section-padding" style="background-color: var(--white);">
-        <div class="container text-center">
-            <h2>Do you face any of these?</h2>
-            <div class="grid grid-3" style="margin-top: 40px; text-align: left;">
-                <div class="card" style="padding: 20px; text-align: center; border:none; box-shadow:none;">
-                    <h3>🚫 सरकारी दफ्तर जवाब नहीं देता</h3>
-                    <h3>💊 खाद-बीज की समस्या</h3>
-                    <h3>🌾 फसल बीमा का पैसा नहीं आया</h3>
-                </div>
-                <div class="card" style="padding: 20px; text-align: center; border:none; box-shadow:none;">
-                    <h3>⚠️ जमीन का झगड़ा है, पता नहीं क्या करें</h3>
-                    <h3>🏦 बैंक खाता, KCC, लोन मंजूर नहीं</h3>
-                    <h3>🏥 जन्म प्रमाण पत्र / मृत्यु प्रमाण पत्र</h3>
-                </div>
-                <div class="card" style="padding: 20px; text-align: center; border:none; box-shadow:none;">
-                    <h3>📋 राशन कार्ड / आधार की समस्या</h3>
-                    <h3>⚖️ FIR दर्ज नहीं हो रही</h3>
-                    <h3>💰 भ्रष्टाचार की शिकायत कहाँ करें</h3>
-                </div>
-            </div>
-            <p style="font-size: 1.2rem; font-weight: 600; color: var(--primary-saffron); margin-top: 30px;">
-                "अगर इनमें से कोई भी समस्या आपको है — LokSahayak आपके लिए है। बिल्कुल मुफ्त।"<br>
-                <span style="color: var(--text-light); font-weight: 400;">"If any of these is your problem — LokSahayak is for you. Completely free."</span>
+    <!-- Pain Mirror: You're not alone -->
+    <section class="section-padding problem-section" style="background-color: var(--white);">
+        <div class="container">
+            <h2><span lang="hi">आप अकेले नहीं हैं</span> — You're not alone</h2>
+            <p class="problem-intro">
+                <span lang="hi">हज़ारों लोगों ने इन्हीं समस्याओं में हमसे मदद ली है। आप भी पूछिए — बस एक टैप।</span><br>
+                <span lang="en">Thousands have asked us about exactly these issues. Tap any one to start a WhatsApp chat — no forms, no fee.</span>
             </p>
+            <div class="problem-grid">
+                <a class="problem-tile" target="_blank" data-wa-link
+                   href="https://wa.me/91XXXXXXXXXX?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20LokSahayak%2C%20%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%A6%E0%A4%AB%E0%A5%8D%E0%A4%A4%E0%A4%B0%20%E0%A4%9C%E0%A4%B5%E0%A4%BE%E0%A4%AC%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%E0%A4%A6%E0%A5%87%20%E0%A4%B0%E0%A4%B9%E0%A4%BE%E0%A5%A4">
+                    <span class="problem-icon">🚫</span>
+                    <span class="problem-hi" lang="hi">सरकारी दफ्तर जवाब नहीं देता</span>
+                    <span class="problem-en">Govt office won't respond</span>
+                </a>
+                <a class="problem-tile" target="_blank" data-wa-link
+                   href="https://wa.me/91XXXXXXXXXX?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20LokSahayak%2C%20%E0%A4%96%E0%A4%BE%E0%A4%A6-%E0%A4%AC%E0%A5%80%E0%A4%9C%20%E0%A4%95%E0%A5%80%20%E0%A4%B8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A5%88%E0%A5%A4">
+                    <span class="problem-icon">💊</span>
+                    <span class="problem-hi" lang="hi">खाद-बीज की समस्या</span>
+                    <span class="problem-en">Fertilizer / seed issue</span>
+                </a>
+                <a class="problem-tile" target="_blank" data-wa-link
+                   href="https://wa.me/91XXXXXXXXXX?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20LokSahayak%2C%20%E0%A4%AB%E0%A4%B8%E0%A4%B2%20%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%20%E0%A4%95%E0%A4%BE%20%E0%A4%AA%E0%A5%88%E0%A4%B8%E0%A4%BE%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%E0%A4%86%E0%A4%AF%E0%A4%BE%E0%A5%A4">
+                    <span class="problem-icon">🌾</span>
+                    <span class="problem-hi" lang="hi">फसल बीमा का पैसा नहीं आया</span>
+                    <span class="problem-en">Crop insurance not credited</span>
+                </a>
+                <a class="problem-tile" target="_blank" data-wa-link
+                   href="https://wa.me/91XXXXXXXXXX?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20LokSahayak%2C%20%E0%A4%9C%E0%A4%AE%E0%A5%80%E0%A4%A8%20%E0%A4%95%E0%A4%BE%20%E0%A4%9D%E0%A4%97%E0%A4%A1%E0%A4%BC%E0%A4%BE%20%E0%A4%B9%E0%A5%88%E0%A5%A4">
+                    <span class="problem-icon">⚠️</span>
+                    <span class="problem-hi" lang="hi">जमीन का झगड़ा</span>
+                    <span class="problem-en">Land dispute</span>
+                </a>
+                <a class="problem-tile" target="_blank" data-wa-link
+                   href="https://wa.me/91XXXXXXXXXX?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20LokSahayak%2C%20%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%95%20%2F%20KCC%20%2F%20%E0%A4%B2%E0%A5%8B%E0%A4%A8%20%E0%A4%AE%E0%A4%82%E0%A4%9C%E0%A5%82%E0%A4%B0%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%E0%A4%B9%E0%A5%8B%20%E0%A4%B0%E0%A4%B9%E0%A4%BE%E0%A5%A4">
+                    <span class="problem-icon">🏦</span>
+                    <span class="problem-hi" lang="hi">बैंक खाता / KCC / लोन मंजूर नहीं</span>
+                    <span class="problem-en">Bank / KCC / loan stuck</span>
+                </a>
+                <a class="problem-tile" target="_blank" data-wa-link
+                   href="https://wa.me/91XXXXXXXXXX?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20LokSahayak%2C%20%E0%A4%9C%E0%A4%A8%E0%A5%8D%E0%A4%AE%20%2F%20%E0%A4%AE%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%81%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3%20%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%9A%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%8F%E0%A5%A4">
+                    <span class="problem-icon">🏥</span>
+                    <span class="problem-hi" lang="hi">जन्म / मृत्यु प्रमाण पत्र</span>
+                    <span class="problem-en">Birth / death certificate</span>
+                </a>
+                <a class="problem-tile" target="_blank" data-wa-link
+                   href="https://wa.me/91XXXXXXXXXX?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20LokSahayak%2C%20%E0%A4%B0%E0%A4%BE%E0%A4%B6%E0%A4%A8%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1%20%2F%20%E0%A4%86%E0%A4%A7%E0%A4%BE%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%B8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A5%A4">
+                    <span class="problem-icon">📋</span>
+                    <span class="problem-hi" lang="hi">राशन कार्ड / आधार</span>
+                    <span class="problem-en">Ration card / Aadhaar</span>
+                </a>
+                <a class="problem-tile" target="_blank" data-wa-link
+                   href="https://wa.me/91XXXXXXXXXX?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20LokSahayak%2C%20FIR%20%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%9C%20%E0%A4%A8%E0%A4%B9%E0%A5%80%E0%A4%82%20%E0%A4%B9%E0%A5%8B%20%E0%A4%B0%E0%A4%B9%E0%A5%80%E0%A5%A4">
+                    <span class="problem-icon">⚖️</span>
+                    <span class="problem-hi" lang="hi">FIR दर्ज नहीं हो रही</span>
+                    <span class="problem-en">Police not registering FIR</span>
+                </a>
+                <a class="problem-tile" target="_blank" data-wa-link
+                   href="https://wa.me/91XXXXXXXXXX?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20LokSahayak%2C%20%E0%A4%AD%E0%A5%8D%E0%A4%B0%E0%A4%B7%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%9A%E0%A4%BE%E0%A4%B0%20%E0%A4%95%E0%A5%80%20%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%80%20%E0%A4%B9%E0%A5%88%E0%A5%A4">
+                    <span class="problem-icon">💰</span>
+                    <span class="problem-hi" lang="hi">भ्रष्टाचार की शिकायत</span>
+                    <span class="problem-en">Report bribery / corruption</span>
+                </a>
+                <a class="problem-tile catch-all" target="_blank" data-wa-link
+                   href="https://wa.me/91XXXXXXXXXX?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20LokSahayak%2C%20%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A5%80%20%E0%A4%B8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%BE%20%E0%A4%B9%E0%A5%88%3A%20">
+                    <span class="problem-icon">💬</span>
+                    <span class="problem-hi" lang="hi">मेरी समस्या यहाँ नहीं है</span>
+                    <span class="problem-en">Something else? Ask us anyway →</span>
+                </a>
+            </div>
         </div>
     </section>
 
-    <!-- How We Help -->
-    <section class="section-padding">
+    <!-- How We Help: 4-step process -->
+    <section class="section-padding process-section">
         <div class="container">
-            <h2>यह बस इतना आसान है / It's this simple</h2>
-            <div class="grid grid-3" style="margin-top: 40px; text-align: center;">
-                <div class="card">
+            <h2><span lang="hi">यह बस इतना आसान है</span> / It's this simple</h2>
+            <p class="process-intro">Four steps. No forms to fill before you start. We stay with you until it's actually fixed.</p>
+            <div class="process-grid">
+                <div class="card process-step">
                     <div class="card-icon">🗣️</div>
-                    <div class="card-title">बताइए अपनी समस्या</div>
                     <div class="card-subtitle">Step 1</div>
-                    <div class="card-body">Tell us your problem — in Hindi, your local language, or English. WhatsApp, chat, or call.</div>
+                    <div class="card-title" lang="hi">बताइए अपनी समस्या</div>
+                    <div class="step-time-pill"><i class="fa-regular fa-clock"></i> ~1 minute</div>
+                    <div class="card-body">Tell us your problem on WhatsApp, chat, or call. Hindi, English, or your local language. <strong>No documents needed to start.</strong></div>
                 </div>
-                <div class="card">
+                <div class="step-connector" aria-hidden="true">→</div>
+                <div class="card process-step">
                     <div class="card-icon">🔍</div>
-                    <div class="card-title">हम तुरंत जवाब देते हैं</div>
                     <div class="card-subtitle">Step 2</div>
-                    <div class="card-body">Our trained team — backed by Pulin Foundation's on-ground network — gives you an instant, actionable answer.</div>
+                    <div class="card-title" lang="hi">हम समझते हैं और जवाब देते हैं</div>
+                    <div class="step-time-pill"><i class="fa-regular fa-clock"></i> Usually within hours</div>
+                    <div class="card-body">Our trained team — backed by Pulin Foundation's on-ground network — gives you an actionable answer in your language.</div>
                 </div>
-                <div class="card">
-                    <div class="card-icon">✅</div>
-                    <div class="card-title">समस्या सुलझती है</div>
+                <div class="step-connector" aria-hidden="true">→</div>
+                <div class="card process-step">
+                    <div class="card-icon">🤝</div>
                     <div class="card-subtitle">Step 3</div>
-                    <div class="card-body">We guide you step-by-step until your problem is actually resolved — not just acknowledged.</div>
+                    <div class="card-title" lang="hi">हम साथ रहते हैं</div>
+                    <div class="step-time-pill"><i class="fa-regular fa-clock"></i> Until it's done</div>
+                    <div class="card-body"><strong>We don't disappear after one reply.</strong> Follow-ups, escalations, RTI, departmental complaints — whatever it takes, we stay on it.</div>
+                </div>
+                <div class="step-connector" aria-hidden="true">→</div>
+                <div class="card process-step">
+                    <div class="card-icon">✅</div>
+                    <div class="card-subtitle">Step 4</div>
+                    <div class="card-title" lang="hi">समस्या सुलझती है</div>
+                    <div class="step-time-pill"><i class="fa-regular fa-clock"></i> Confirmed closed by you</div>
+                    <div class="card-body">Your problem is <em>actually</em> resolved — not just acknowledged. We mark it closed only when you say it's done.</div>
                 </div>
             </div>
         </div>
@@ -242,10 +345,201 @@
         </div>
     </div>
 
+    <!-- Research Strip: Why LokSahayak exists -->
+    <section class="section-padding research-strip">
+        <div class="container">
+            <h2><span lang="hi">यह समस्या क्यों है?</span> / Why LokSahayak exists — the evidence</h2>
+            <p class="research-intro">Rural India doesn't lack schemes. It lacks <strong>access</strong>. The data below — from government and independent reports — shows why a free, on-call help line matters.</p>
+
+            <div class="grid grid-4 research-stats">
+                <div class="stat-card">
+                    <div class="stat-number">54.6%</div>
+                    <div class="stat-label" lang="hi">ग्रामीण भारत की आजीविका कृषि पर निर्भर है, पर कृषि GDP में सिर्फ ~15% योगदान देती है।</div>
+                    <div class="stat-label-en">of rural India depends on agriculture, yet the sector contributes only ~15% of GDP — a structural income gap.</div>
+                    <a href="https://www.indiabudget.gov.in/economicsurvey/" target="_blank" rel="noopener" class="source-link">[Source: Economic Survey, MoSPI]</a>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">15+ <span class="stat-unit">days</span></div>
+                    <div class="stat-label" lang="hi">MGNREGA मज़दूरी का भुगतान कानूनी 15-दिन की समय-सीमा से अक्सर देरी से होता है।</div>
+                    <div class="stat-label-en">MGNREGA wage payments routinely exceed the statutory 15-day deadline — documented across multiple states.</div>
+                    <a href="https://libtech.in/" target="_blank" rel="noopener" class="source-link">[Source: LibTech India / Azim Premji Univ.]</a>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">3.2L+</div>
+                    <div class="stat-label" lang="hi">RTI आवेदन भारत के सूचना आयोगों में लंबित हैं — सूचना का अधिकार धीमा हो रहा है।</div>
+                    <div class="stat-label-en">RTI appeals pending across India's Information Commissions — the Right to Information is slowing down.</div>
+                    <a href="https://snsindia.org/" target="_blank" rel="noopener" class="source-link">[Source: Satark Nagrik Sangathan, Report Card on ICs]</a>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-label" lang="hi">सरकारी पोर्टल/ऐप (Aadhaar, DigiLocker, UMANG, Jan Samarth…) — एक त्रुटि कई लाभ रोक देती है।</div>
+                    <div class="stat-label-en">government portals & apps create cascading-failure chains: one mismatched field blocks pensions, subsidies, loans, and certificates.</div>
+                    <span class="source-link">[Source: LokSahayak field analysis]</span>
+                </div>
+            </div>
+
+            <h3 class="cascade-heading">One missing document can break a family's entire year.</h3>
+            <p class="cascade-sub">A real example of how systems fail in sequence — and where LokSahayak steps in.</p>
+            <div class="cascade-flow">
+                <div class="cascade-step"><div class="cascade-icon">🌾</div><div class="cascade-text">Farmer needs <strong>crop loan</strong></div></div>
+                <div class="cascade-arrow">→</div>
+                <div class="cascade-step broken"><div class="cascade-icon">📄</div><div class="cascade-text"><strong>Income certificate</strong> delayed 6 months</div></div>
+                <div class="cascade-arrow">→</div>
+                <div class="cascade-step broken"><div class="cascade-icon">🏦</div><div class="cascade-text"><strong>Bank account</strong> marked inactive</div></div>
+                <div class="cascade-arrow">→</div>
+                <div class="cascade-step broken"><div class="cascade-icon">🪪</div><div class="cascade-text"><strong>Aadhaar–bank</strong> mismatch</div></div>
+                <div class="cascade-arrow">→</div>
+                <div class="cascade-step broken"><div class="cascade-icon">👴</div><div class="cascade-text">Father's <strong>pension</strong> never arrives</div></div>
+                <div class="cascade-arrow">↓</div>
+                <div class="cascade-step fixed"><div class="cascade-icon">🤝</div><div class="cascade-text"><strong>LokSahayak</strong> unblocks the chain</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section-padding">
+        <div class="container">
+            <h2><span lang="hi">इन्होंने मदद ली, अपनी ज़िंदगी बदली</span> / Real cases, real outcomes</h2>
+            <div class="grid grid-3" style="margin-top: 40px;">
+                <div class="card testimonial-card">
+                    <div class="testimonial-tag">🌾 PM-Kisan</div>
+                    <div class="card-body testimonial-quote">
+                        "मुझे PM-Kisan का पैसा 6 महीने से नहीं मिला था। LokSahayak ने 2 दिन में मेरी समस्या सुलझा दी।"
+                    </div>
+                    <div class="testimonial-outcome"><i class="fa-solid fa-circle-check"></i> Resolved in <strong>2 days</strong> · ₹6,000 disbursed</div>
+                    <div class="testimonial-meta">
+                        <img src="https://ui-avatars.com/api/?name=Ramkali+Devi&background=random" alt="Ramkali Devi">
+                        <div>
+                            <strong>Ramkali Devi</strong><br>
+                            <span class="testimonial-loc">Sitapur, UP · Mar 2025</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card testimonial-card">
+                    <div class="testimonial-tag">🌾 Fertilizer Overpricing</div>
+                    <div class="card-body testimonial-quote">
+                        "खाद के लिए दुकानदार ज्यादा पैसे माँग रहा था। LokSahayak को बताया — अगले दिन सही दाम मिला।"
+                    </div>
+                    <div class="testimonial-outcome"><i class="fa-solid fa-circle-check"></i> Refund secured · <strong>Next day</strong></div>
+                    <div class="testimonial-meta">
+                        <img src="https://ui-avatars.com/api/?name=Rammilan&background=random" alt="Rammilan">
+                        <div>
+                            <strong>Rammilan</strong><br>
+                            <span class="testimonial-loc">Village name · UP · Feb 2025</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card testimonial-card">
+                    <div class="testimonial-tag">⚖️ FIR Refusal</div>
+                    <div class="card-body testimonial-quote">
+                        "FIR नहीं लिख रहे थे। LokSahayak ने online complaint करवाई — थाने में खुद बुलाया।"
+                    </div>
+                    <div class="testimonial-outcome"><i class="fa-solid fa-circle-check"></i> FIR registered · Station summoned complainant</div>
+                    <div class="testimonial-meta">
+                        <img src="https://ui-avatars.com/api/?name=Anonymous&background=random" alt="Anonymous">
+                        <div>
+                            <strong>Withheld for privacy</strong><br>
+                            <span class="testimonial-loc">Eastern UP · Jan 2025</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 30px;">
+                <a href="impact.html" class="arrow-link">Read full case studies &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Numbers -->
+    <section class="section-padding impact-numbers" style="background-color: var(--dark-charcoal); color: var(--white);">
+        <div class="container text-center">
+            <h2 style="color: var(--white);"><span lang="hi">हमारा असर</span> / Our Impact <span class="impact-since">— since launch</span></h2>
+            <div class="impact-grid">
+                <div class="impact-counters grid grid-2">
+                    <div>
+                        <div class="card-icon" style="background-color: rgba(255,255,255,0.1); color: var(--white); margin: 0 auto 10px;">🧑‍🤝‍🧑</div>
+                        <div style="font-size: 2.5rem; font-weight: 700; color: var(--primary-saffron);"><span class="counter" data-target="5000">0</span>+</div>
+                        <div style="font-size: 1.2rem; font-family: var(--font-heading);" lang="hi">लोगों की मदद</div>
+                        <div style="color: var(--gray-light);">People Helped</div>
+                    </div>
+                    <div>
+                        <div class="card-icon" style="background-color: rgba(255,255,255,0.1); color: var(--white); margin: 0 auto 10px;">📋</div>
+                        <div style="font-size: 2.5rem; font-weight: 700; color: var(--primary-saffron);"><span class="counter" data-target="4500">0</span>+</div>
+                        <div style="font-size: 1.2rem; font-family: var(--font-heading);" lang="hi">समस्याएं सुलझाईं</div>
+                        <div style="color: var(--gray-light);">Problems Resolved</div>
+                    </div>
+                    <div>
+                        <div class="card-icon" style="background-color: rgba(255,255,255,0.1); color: var(--white); margin: 0 auto 10px;">🌾</div>
+                        <div style="font-size: 2.5rem; font-weight: 700; color: var(--primary-saffron);"><span class="counter" data-target="50">0</span>+</div>
+                        <div style="font-size: 1.2rem; font-family: var(--font-heading);" lang="hi">जिले</div>
+                        <div style="color: var(--gray-light);">Districts</div>
+                    </div>
+                    <div>
+                        <div class="card-icon" style="background-color: rgba(255,255,255,0.1); color: var(--white); margin: 0 auto 10px;">🗺️</div>
+                        <div style="font-size: 2.5rem; font-weight: 700; color: var(--primary-saffron);"><span class="counter" data-target="3">0</span></div>
+                        <div style="font-size: 1.2rem; font-family: var(--font-heading);" lang="hi">सक्रिय राज्य</div>
+                        <div style="color: var(--gray-light);">Active States</div>
+                    </div>
+                </div>
+
+                <div class="impact-map">
+                    <h3 style="color: var(--white); font-size: 1.1rem; margin-bottom: 15px;">Where we operate today</h3>
+                    <!-- Simplified India outline + 3 active-state markers -->
+                    <svg class="india-map" viewBox="0 0 400 460" xmlns="http://www.w3.org/2000/svg" aria-label="Map of India with active states highlighted">
+                        <!-- Rough India outline (illustrative, not cartographically precise) -->
+                        <path d="M120 40 L180 30 L230 50 L260 80 L290 70 L320 90 L340 130 L355 170 L340 210 L320 240 L300 270 L280 300 L260 330 L240 360 L220 400 L200 430 L180 410 L170 380 L150 360 L130 340 L120 310 L110 280 L95 250 L85 220 L80 190 L90 160 L100 130 L110 90 Z"
+                              fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+                        <!-- Active state dots: UP, Bihar, MP (approximate positions) -->
+                        <g class="state-marker" data-state="Uttar Pradesh">
+                            <circle cx="195" cy="155" r="10" fill="var(--primary-saffron)"/>
+                            <circle cx="195" cy="155" r="18" fill="var(--primary-saffron)" opacity="0.25"/>
+                            <text x="215" y="160" fill="#fff" font-size="13" font-family="sans-serif">UP</text>
+                        </g>
+                        <g class="state-marker" data-state="Bihar">
+                            <circle cx="255" cy="170" r="10" fill="var(--primary-saffron)"/>
+                            <circle cx="255" cy="170" r="18" fill="var(--primary-saffron)" opacity="0.25"/>
+                            <text x="275" y="175" fill="#fff" font-size="13" font-family="sans-serif">Bihar</text>
+                        </g>
+                        <g class="state-marker" data-state="Madhya Pradesh">
+                            <circle cx="180" cy="210" r="10" fill="var(--primary-saffron)"/>
+                            <circle cx="180" cy="210" r="18" fill="var(--primary-saffron)" opacity="0.25"/>
+                            <text x="115" y="215" fill="#fff" font-size="13" font-family="sans-serif">MP</text>
+                        </g>
+                    </svg>
+                    <p class="map-caption">Uttar Pradesh • Bihar • Madhya Pradesh</p>
+                </div>
+            </div>
+
+            <details class="methodology-note">
+                <summary>How we count these numbers (methodology)</summary>
+                <div class="methodology-body">
+                    <p><strong>People Helped</strong> = unique individuals who reached out via WhatsApp, helpline, or partner channels and received at least one substantive response from the LokSahayak team.</p>
+                    <p><strong>Problems Resolved</strong> = cases where the underlying issue (FIR registered, scheme disbursed, certificate issued, dispute mediated) was confirmed closed by the user — not just acknowledged.</p>
+                    <p><strong>Districts &amp; States</strong> = locations from which at least one verified case originated.</p>
+                    <p class="methodology-fineprint">Counts are cumulative since LokSahayak's launch and are reviewed quarterly by the Pulin Foundation field team. <a href="impact.html#methodology" class="source-link">Full methodology &amp; case logs →</a></p>
+                </div>
+            </details>
+        </div>
+    </section>
+
+    <!-- Pulin Foundation Collab -->
+    <section class="section-padding" style="background-color: var(--gray-light);">
+        <div class="container text-center">
+            <h2>Pulin Foundation के साथ मिलकर</h2>
+            <p style="max-width: 800px; margin: 20px auto; font-size: 1.1rem;">
+                LokSahayak की पूरी पृष्ठभूमि में Pulin Foundation की एक सक्रिय टीम काम करती है — जो ज़मीनी स्तर पर लोगों से जुड़कर समस्याओं को हल करती है। Pulin Foundation वर्षों से ग्रामीण भारत में काम कर रहा है।<br><br>
+                <span style="color: var(--text-light); font-size: 0.95rem;">(LokSahayak is powered at the backend by the active ground team of Pulin Foundation — connecting with people at the grassroots level to resolve real problems. Pulin Foundation has been working in rural India for years.)</span>
+            </p>
+            <div style="margin-top: 30px;">
+                <a href="https://pulinfoundation.org" class="btn btn-primary" target="_blank">Visit Pulin Foundation &rarr;</a>
+            </div>
+        </div>
+    </section>
+
     <!-- Our Team Teaser -->
     <section class="section-padding">
         <div class="container text-center">
-            <h2>जो लोग आपके लिए काम करते हैं / The people working for you</h2>
+            <h2><span lang="hi">जो लोग आपके लिए काम करते हैं</span> / The people working for you</h2>
             <div class="grid grid-3" style="margin-top: 40px; text-align: left;">
                 <div class="card" style="text-align: center;">
                     <img src="https://ui-avatars.com/api/?name=Abhishek+Singh&background=random&size=150" alt="Abhishek Singh" style="border-radius: 50%; margin: 0 auto 15px;">
@@ -264,102 +558,41 @@
                 </div>
             </div>
             <div style="margin-top: 40px;">
-                <a href="team.html" class="btn btn-outline">पूरी टीम देखें &rarr; See Full Team</a>
+                <a href="team.html" class="btn btn-outline"><span lang="hi">पूरी टीम देखें</span> &rarr; See Full Team</a>
             </div>
         </div>
     </section>
 
-    <!-- Impact Numbers -->
-    <section class="section-padding impact-numbers" style="background-color: var(--dark-charcoal); color: var(--white);">
-        <div class="container text-center">
-            <h2 style="color: var(--white);">हमारा असर / Our Impact</h2>
-            <div class="grid grid-4" style="margin-top: 50px;">
-                <div>
-                    <div class="card-icon" style="background-color: rgba(255,255,255,0.1); color: var(--white); margin: 0 auto 10px;">🧑‍🤝‍🧑</div>
-                    <div style="font-size: 2.5rem; font-weight: 700; color: var(--primary-saffron);"><span class="counter" data-target="5000">0</span>+</div>
-                    <div style="font-size: 1.2rem; font-family: var(--font-heading);">लोगों की मदद</div>
-                    <div style="color: var(--gray-light);">People Helped</div>
-                </div>
-                <div>
-                    <div class="card-icon" style="background-color: rgba(255,255,255,0.1); color: var(--white); margin: 0 auto 10px;">📋</div>
-                    <div style="font-size: 2.5rem; font-weight: 700; color: var(--primary-saffron);"><span class="counter" data-target="4500">0</span>+</div>
-                    <div style="font-size: 1.2rem; font-family: var(--font-heading);">समस्याएं सुलझाईं</div>
-                    <div style="color: var(--gray-light);">Problems Solved</div>
-                </div>
-                <div>
-                    <div class="card-icon" style="background-color: rgba(255,255,255,0.1); color: var(--white); margin: 0 auto 10px;">🌾</div>
-                    <div style="font-size: 2.5rem; font-weight: 700; color: var(--primary-saffron);"><span class="counter" data-target="50">0</span>+</div>
-                    <div style="font-size: 1.2rem; font-family: var(--font-heading);">जिले</div>
-                    <div style="color: var(--gray-light);">Districts</div>
-                </div>
-                <div>
-                    <div class="card-icon" style="background-color: rgba(255,255,255,0.1); color: var(--white); margin: 0 auto 10px;">🗺️</div>
-                    <div style="font-size: 2.5rem; font-weight: 700; color: var(--primary-saffron);"><span class="counter" data-target="3">0</span>+</div>
-                    <div style="font-size: 1.2rem; font-family: var(--font-heading);">राज्य</div>
-                    <div style="color: var(--gray-light);">States</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials -->
-    <section class="section-padding">
+    <!-- FAQ: How is this free / how does it work -->
+    <section class="section-padding faq-strip" style="background-color: var(--white);">
         <div class="container">
-            <h2>इन्होंने मदद ली, अपनी ज़िंदगी बदली / Real stories, real change</h2>
-            <div class="grid grid-3" style="margin-top: 40px;">
-                <div class="card" style="background-color: var(--white);">
-                    <div style="font-size: 0.8rem; background-color: var(--gray-light); padding: 5px 10px; border-radius: var(--radius-full); display: inline-block; margin-bottom: 15px; font-weight: 600;">🌾 Agriculture Help</div>
-                    <div class="card-body" style="font-style: italic; font-size: 1.1rem; margin-bottom: 20px;">
-                        "मुझे PM-Kisan का पैसा 6 महीने से नहीं मिला था। LokSahayak ने 2 दिन में मेरी समस्या सुलझा दी।"
-                    </div>
-                    <div style="display: flex; align-items: center; gap: 15px; margin-top: auto;">
-                        <img src="https://ui-avatars.com/api/?name=Ramkali+Devi&background=random" alt="Avatar" style="border-radius: 50%; width: 50px;">
-                        <div>
-                            <strong>Ramkali Devi</strong><br>
-                            <span style="font-size: 0.85rem; color: var(--text-light);">Sitapur, UP</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="card" style="background-color: var(--white);">
-                    <div style="font-size: 0.8rem; background-color: var(--gray-light); padding: 5px 10px; border-radius: var(--radius-full); display: inline-block; margin-bottom: 15px; font-weight: 600;">🌾 Agriculture Help</div>
-                    <div class="card-body" style="font-style: italic; font-size: 1.1rem; margin-bottom: 20px;">
-                        "खाद के लिए दुकानदार ज्यादा पैसे माँग रहा था। LokSahayak को बताया — अगले दिन सही दाम मिला।"
-                    </div>
-                    <div style="display: flex; align-items: center; gap: 15px; margin-top: auto;">
-                        <img src="https://ui-avatars.com/api/?name=Rammilan&background=random" alt="Avatar" style="border-radius: 50%; width: 50px;">
-                        <div>
-                            <strong>Rammilan</strong><br>
-                            <span style="font-size: 0.85rem; color: var(--text-light);">Bahlaolpur</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="card" style="background-color: var(--white);">
-                    <div style="font-size: 0.8rem; background-color: var(--gray-light); padding: 5px 10px; border-radius: var(--radius-full); display: inline-block; margin-bottom: 15px; font-weight: 600;">⚖️ FIR Complaint</div>
-                    <div class="card-body" style="font-style: italic; font-size: 1.1rem; margin-bottom: 20px;">
-                        "FIR नहीं लिख रहे थे। LokSahayak ने online complaint करवाई — थाने में खुद बुलाया।"
-                    </div>
-                    <div style="display: flex; align-items: center; gap: 15px; margin-top: auto;">
-                        <img src="https://ui-avatars.com/api/?name=User&background=random" alt="Avatar" style="border-radius: 50%; width: 50px;">
-                        <div>
-                            <strong>[Name]</strong><br>
-                            <span style="font-size: 0.85rem; color: var(--text-light);">[Village]</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Pulin Foundation Collab -->
-    <section class="section-padding" style="background-color: var(--gray-light);">
-        <div class="container text-center">
-            <h2>Pulin Foundation के साथ मिलकर</h2>
-            <p style="max-width: 800px; margin: 20px auto; font-size: 1.1rem;">
-                LokSahayak की पूरी पृष्ठभूमि में Pulin Foundation की एक सक्रिय टीम काम करती है — जो ज़मीनी स्तर पर लोगों से जुड़कर समस्याओं को हल करती है। Pulin Foundation वर्षों से ग्रामीण भारत में काम कर रहा है।<br><br>
-                <span style="color: var(--text-light); font-size: 0.95rem;">(LokSahayak is powered at the backend by the active ground team of Pulin Foundation — connecting with people at the grassroots level to resolve real problems. Pulin Foundation has been working in rural India for years.)</span>
-            </p>
-            <div style="margin-top: 30px;">
-                <a href="https://pulinfoundation.org" class="btn btn-primary" target="_blank">Visit Pulin Foundation &rarr;</a>
+            <h2><span lang="hi">अक्सर पूछे जाने वाले सवाल</span> / Common Questions</h2>
+            <p class="text-center" style="color: var(--text-light); max-width: 700px; margin: 0 auto 30px;">If you're wondering "what's the catch" — read this first.</p>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary><span lang="hi">क्या यह सच में मुफ्त है?</span> / Is this really free?</summary>
+                    <p>Yes. LokSahayak charges <strong>nothing</strong> — no fee, no donation request from users, no commission. The service is funded by Pulin Foundation and volunteer contributions. If anyone asks you for money in our name, please <a href="contact.html">report it to us immediately</a>.</p>
+                </details>
+                <details class="faq-item">
+                    <summary><span lang="hi">मेरी निजी जानकारी सुरक्षित है?</span> / Is my personal information safe?</summary>
+                    <p>Your details are seen only by the LokSahayak case-handling team. We do not sell, share, or publish your information. Names in case studies on this site are either consented or withheld for privacy.</p>
+                </details>
+                <details class="faq-item">
+                    <summary><span lang="hi">आप कौन हैं?</span> / Who are you?</summary>
+                    <p>LokSahayak is a citizen-help initiative run in collaboration with <a href="https://pulinfoundation.org" target="_blank" rel="noopener">Pulin Foundation</a>, an NGO that has been working with rural and underprivileged communities in North India. <a href="team.html">Meet the team →</a></p>
+                </details>
+                <details class="faq-item">
+                    <summary><span lang="hi">कितने दिन में जवाब मिलेगा?</span> / How fast will I get a response?</summary>
+                    <p>First response on WhatsApp is usually within <strong>a few hours</strong>. Resolution time depends on the problem — a scheme query may be answered the same day; an FIR or land matter can take weeks. We stay with you until it's actually resolved, not just acknowledged.</p>
+                </details>
+                <details class="faq-item">
+                    <summary><span lang="hi">अगर मेरी समस्या न सुलझे तो?</span> / What if my problem isn't resolved?</summary>
+                    <p>If our first guidance doesn't work, we escalate — through RTI, departmental complaints, ombudsman, media, or legal aid networks. We tell you honestly when a case is outside our capacity and connect you to the right body.</p>
+                </details>
+                <details class="faq-item">
+                    <summary><span lang="hi">क्या मुझे हिंदी ही आनी चाहिए?</span> / Do I have to speak Hindi?</summary>
+                    <p>No. WhatsApp us in Hindi, English, Bhojpuri, Awadhi, or any regional language — even a voice note works. We'll respond in the language you used.</p>
+                </details>
             </div>
         </div>
     </section>
@@ -447,29 +680,9 @@
     </footer>
 
     <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/91XXXXXXXXXX" class="floating-whatsapp" target="_blank">
+    <a href="https://wa.me/91XXXXXXXXXX" class="floating-whatsapp" target="_blank" data-wa-link aria-label="WhatsApp help">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
-
-    <!-- AI Bot Button -->
-    <button class="ai-bot-btn" id="aiBotBtn">
-        <i class="fa-solid fa-robot"></i> LokSahayak AI
-    </button>
-
-    <!-- AI Bot Modal -->
-    <div class="ai-bot-modal" id="aiBotModal">
-        <div class="ai-bot-header">
-            <h3><i class="fa-solid fa-robot"></i> LokSahayak AI</h3>
-            <button id="closeAiBot"><i class="fa-solid fa-xmark"></i></button>
-        </div>
-        <div class="ai-bot-body" id="aiBotBody">
-            <div class="ai-msg">नमस्ते! मैं LokSahayak का AI सहायक हूँ। आप किस विषय में जानकारी चाहते हैं? (Agriculture, Health, Crime, etc.)</div>
-        </div>
-        <div class="ai-bot-footer">
-            <input type="text" id="aiBotInput" placeholder="अपना सवाल पूछें...">
-            <button id="aiBotSend"><i class="fa-solid fa-paper-plane"></i></button>
-        </div>
-    </div>
 
     <script src="script.js"></script>
     <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>

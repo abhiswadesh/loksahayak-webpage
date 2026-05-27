@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>हमसे जुड़ें | Contact - LokSahayak</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -18,7 +19,28 @@
                 <a href="tel:+91XXXXXXXXXX"><i class="fa-solid fa-phone"></i> Helpline: +91-XXXXXXXXXX</a>
             </div>
             <div class="top-bar-right">
-                <div id="google_translate_element"></div>
+                <div class="lang-selector">
+                    <button class="lang-selector__trigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Select language">
+                        <i class="fa-solid fa-globe"></i>
+                        <span class="lang-selector__current">हिन्दी</span>
+                        <i class="fa-solid fa-chevron-down lang-selector__chevron"></i>
+                    </button>
+                    <ul class="lang-selector__menu" role="listbox">
+                        <li role="option" data-lang="hi" class="is-active">हिन्दी</li>
+                        <li role="option" data-lang="en">English</li>
+                        <li role="option" data-lang="pa">ਪੰਜਾਬੀ</li>
+                        <li role="option" data-lang="bn">বাংলা</li>
+                        <li role="option" data-lang="te">తెలుగు</li>
+                        <li role="option" data-lang="ta">தமிழ்</li>
+                        <li role="option" data-lang="mr">मराठी</li>
+                        <li role="option" data-lang="gu">ગુજરાતી</li>
+                        <li role="option" data-lang="kn">ಕನ್ನಡ</li>
+                        <li role="option" data-lang="ml">മലയാളം</li>
+                        <li role="option" data-lang="or">ଓଡ଼ିଆ</li>
+                        <li role="option" data-lang="ur">اردو</li>
+                    </ul>
+                    <div id="google_translate_element" aria-hidden="true"></div>
+                </div>
             </div>
         </div>
     </div>

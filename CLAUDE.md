@@ -49,10 +49,10 @@ When plan mode is active, always present a plan of action and wait for user appr
 
 this project is targeted for helping the people from rural areas in India. We are starting from North of India
 
-This is how this social service works
+Below is how this social service works
 
 - people raise a query about their issues in this page
-- our team in the backend will work on the query and give the resolution
+- our team in the backend will work on the query and give the resolution. The resolution will be provide either in the whatsapp or making a phone call.
 
 We are working with Pulin foundation (web: https://pulinfoundation.org/ fb: https://pulinfoundation.org/). This is an NGO uplifting underprivileged women, children, and communities through education and health initiatives.
 
