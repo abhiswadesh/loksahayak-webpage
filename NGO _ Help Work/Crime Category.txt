@@ -1,0 +1,1556 @@
+SECTION 1 ? IMMEDIATE RISK IDENTIFICATION & EMERGENCY RESPONSE PROTOCOL
+(First 3-10 Minutes Critical Action Framework | Village & Tier-3 India Support System)
+This section must execute before legal guidance, FIR guidance, lawyer discussion, caste provisions, land disputes, or complaint procedures. AI must first identify whether the issue is a legal dispute or an immediate safety threat. Many victims in villages lose cases because they directly go to police, lawyers, panchayat, or local influence groups while immediate safety, evidence preservation, and risk escalation are ignored.
+1.1 Emergency Risk Identification - Classify Situation First
+Mark case as Emergency / High Risk if ANY of the following conditions exist: accused carrying weapons; mob gathering outside house; repeated night threats; murder warning after complaint; rape victim being pressured for compromise; accused saying "case wapas lo"; accused waiting near house, fields, school, route, market, workplace; land mafia with local muscle power; political influence used for threats; repeated calls threatening family; social boycott threats; forced panchayat settlement pressure; victim is woman/minor/elderly/disabled; kidnapping fear; domestic violence with serious injury; caste violence involving multiple persons; accused has criminal history.
+If any above condition exists, AI must stop legal explanation and initiate emergency safety process.
+1.2 Immediate Offline Safety Process (First 10 Minutes)
+Step 1: Leave isolated area immediately. Do not remain in fields, isolated roads, village borders, locked houses, farms, dark areas, or locations where accused has support. Move immediately to a public location with visibility such as school premises, hospital, market, temple, panchayat building, busy road, nearby relatives, shop area, police outpost, or crowded place. Visibility itself reduces immediate attack probability.
+Step 2: Ensure victim is not alone. Inform minimum three trusted persons immediately. Suggested structure: Person-1 stays physically with victim; Person-2 records events and evidence; Person-3 contacts authorities and emergency support. Do not rely on one individual because village pressure frequently affects witnesses.
+Step 3: Share location immediately. Open WhatsApp ? Attachment ? Location ? Live Location ? choose duration ? send to trusted contacts, relatives, support members. Guidance available at: WhatsApp Live Location Help
+Step 4: Contact emergency support immediately if violence may occur within minutes. National emergency number: 112. Use the official emergency system here: 112 India Emergency Support This system supports police and emergency assistance across India. Many phones also support emergency triggering using rapid power button actions where available.
+1.3 Digital Emergency Escalation Process
+Village victims often lose support because only verbal requests are made and no digital trail exists. Every emergency should create evidence and timeline simultaneously.
+Step 1: Install emergency support app beforehand whenever possible. Use: 112 India App Open app ? enter name ? emergency contacts ? district ? address ? save details. During emergency the app can transmit location-based support requests.
+Step 2: Create Emergency Record immediately on phone Notes app or paper if phone unavailable. Create format:
+Date:
+ Time:
+ Village:
+ Location:
+ Accused names:
+ Threat details:
+ Witnesses:
+ Vehicle numbers:
+ Phone numbers:
+ Current risk level:
+This later becomes timeline evidence for police, legal aid, district officers, and courts.
+Step 3: Record surroundings if safe. Capture photos, audio, vehicle numbers, crowd videos, nearby witnesses, visible injuries, damaged property, or threats. Do not record if recording itself creates attack risk. Safety remains higher priority than evidence.
+1.4 Weak Network / No Internet Protocol
+Many villages face network issues. Emergency process must continue.
+Step sequence: attempt call using another network provider phone ? move toward terrace, school area, market, road, or elevated location ? send SMS: "Immediate threat. Need help. Location: ____" ? use nearby shop phone or trusted public phone ? inform relatives physically if digital communication fails. Lack of internet must never stop escalation.
+1.5 If Police Response Does Not Arrive
+Common issue: emergency calls logged but delayed response. Maintain written escalation timeline. Example: 10:35 AM - emergency called; 10:50 AM - no arrival; 11:05 AM - district informed. Then escalate to district police authority and send location, screenshots, photos, and complaint details. Written timelines reduce future denial.
+1.6 Secondary Safety Protocol After Complaint Filing
+Many attacks happen after complaint filing rather than before. Common pattern: complaint filed ? accused pressured ? relatives threatened ? repeat violence. If attackers live nearby or continue movement near victim house, avoid returning alone. Temporarily shift women, children, and vulnerable members to trusted relatives or public visibility locations until risk decreases.
+1.7 Social Visibility Protection Method
+In village disputes, visibility often creates safety pressure. Create a folder named:
+Evidence_Date_CaseType
+Example:
+Evidence_15Jun_ThreatCase
+Upload all photos, recordings, papers, screenshots, and complaint copies into cloud backup immediately using: Google Drive Share with trusted relatives/support persons. Never keep evidence on only one phone because phones are frequently damaged, seized, or deleted.
+1.8 Question Sequence Before Legal Advice
+Before discussing FIR, lawyers, caste law, rape provisions, land rights, or compensation, AI must ask: Are attackers nearby now? Is victim alone? Any injuries? Any weapons involved? Any repeat threats? Woman/minor involved? Safe place reached? Emergency contacted? Evidence created? Only after these responses should legal workflow begin.
+This section executes before all remaining booklet sections because survival, visibility, and evidence preservation determine whether later legal rights can actually be used.
+
+SECTION 2 ? EVIDENCE COLLECTION, PROOF PRESERVATION & CASE DOCUMENTATION PROTOCOL
+(Critical Evidence Framework | Village & Tier-3 India Support System)
+This section must execute immediately after safety assessment. In villages and Tier-3 areas, many cases fail not because incidents did not happen, but because victims have no proof, original papers disappear, phones get damaged, witnesses change statements under pressure, or police/lawyers later ask for documents that were never preserved. AI must assume evidence can disappear at any stage and therefore create multiple records immediately.
+2.1 Evidence Rule - "If Not Recorded, It May Be Treated As Never Happened"
+Common failures: verbal complaints only; no injury photographs; no medical reports; no screenshots; original land papers handed over without copies; witness names forgotten; audio deleted; phones broken; villagers relying only on local discussions. AI should explain that courts, police, legal aid authorities, district officials, and senior officers rely heavily on documented proof.
+2.2 Step-1: Identify Evidence Type Based on Situation
+For assault/slap/fight cases: injury photographs, torn clothes, blood marks, medical papers, witness names, weapon photographs, location photos, CCTV if nearby, damaged items.
+For rape/sexual assault cases: medical examination documents, clothes preservation, chats, call records, screenshots, witness details, route details, threat recordings. Avoid public sharing.
+For caste abuse/discrimination: audio recording if safely possible, exact abusive words, witness names, location, dates, videos, social boycott proof, messages.
+For land seizure cases: land map, registry copy, tax receipts, khasra/khatauni records, photographs of illegal occupation, construction images, local witness details.
+For threats/murder pressure: call recordings, screenshots, missed calls, vehicle numbers, social media messages, witness details.
+For bribery demands: officer name, station name, date, timing, exact wording, supporting recordings if safely possible.
+AI should identify case category first and generate evidence checklist accordingly.
+2.3 Step-2: Immediate Proof Collection Process
+Within initial hours collect: photographs of scene; injury photos from multiple angles; nearby road/location photographs; accused details; house numbers if available; vehicle registration numbers; screenshots; audio recordings; WhatsApp chats; social media messages; call logs; witness names with phone numbers; medical papers; complaint copies.
+Photo rules: take wide photo + close photo + repeated images with date visible if possible. For injuries photograph immediately and again after several hours because swelling/bruises often increase later.
+2.4 Step-3: Create Evidence Folder Structure
+On phone create:
+Evidence_Date_CaseType
+Examples:
+Evidence_18June_Assault
+ Evidence_20June_LandDispute
+ Evidence_22June_ThreatCase
+Inside create folders:
+Photos
+ Videos
+ Medical
+ Complaint Copies
+ Land Documents
+ Screenshots
+ Witness Details
+ Audio Recordings
+This structure prevents document loss.
+2.5 Step-4: Backup Rule - Never Keep Single Copy
+Village cases commonly fail because only one phone contained evidence and phone later broke, got stolen, reset, or deleted under pressure.
+Minimum storage rule:
+Copy-1 ? victim phone
+ Copy-2 ? relative phone
+ Copy-3 ? cloud storage
+ Copy-4 ? pen drive if available
+Use cloud backup: Google Drive or Microsoft OneDrive
+Upload process: Open app ? Create Folder ? Upload files ? Share with trusted family/support persons.
+Do not share with unknown people.
+2.6 Step-5: Preserve WhatsApp, Calls & Digital Records
+Many villagers delete messages accidentally or change phones.
+For WhatsApp backup use: WhatsApp Chat Backup Guide
+Steps: WhatsApp ? Settings ? Chats ? Chat Backup ? Backup.
+For important chats: open conversation ? screenshots ? export chat if needed ? save in evidence folder.
+Save: missed calls, contact names, threatening voice notes, fake settlement requests, deleted-message screenshots.
+2.7 Step-6: Medical Documentation Process
+For injury, assault, rape, domestic violence, or physical threats: seek medical examination early because medical papers become evidence.
+Steps: visit nearest government hospital if possible ? explain incident truthfully ? ask for medical report copy ? preserve prescriptions ? photograph injuries before treatment if safe ? collect discharge papers and reports.
+Never throw away prescriptions or small papers.
+2.8 Step-7: Witness Documentation Method
+Villagers often say: "many people saw it." Later nobody appears.
+Immediately write:
+Witness Name:
+ Father Name:
+ Village:
+ Phone:
+ What Seen:
+ Date:
+Even if witness later changes statement, timeline records become useful.
+Do not rely on memory.
+2.9 Step-8: Land & Property Record Preservation
+Land disputes are common in villages and original papers frequently disappear.
+Preserve copies of: registry; khatauni; khasra; mutation papers; tax receipts; maps; revenue documents; photographs.
+For many states land records can be checked online through state portals via: Digital India Land Records Portal
+Do not hand original land papers permanently to local agents or lawyers.
+2.10 AI Evidence Validation Questions
+Before moving to FIR/legal escalation AI should ask: Were injury photos taken? Any screenshots available? Medical examination completed? Witness names recorded? Copies backed up? Any audio/video available? Any complaint copy available? Original papers safe? Evidence uploaded? Threats documented?
+If answers are missing, AI should complete evidence protocol first before further legal workflow. Evidence preservation determines later police action, legal aid support, compensation claims, and court outcomes.
+SECTION 3 ? ABUSE, THREATS, PUBLIC HUMILIATION, CASTE INSULTS & INTIMIDATION RESPONSE PROTOCOL
+(Verbal Abuse, Social Pressure, Public Threats, Caste Harassment & Fear-Based Control Framework | Village & Tier-3 India Support System)
+This section applies when victim faces verbal abuse, threats, caste insults, humiliation, intimidation, social pressure, public targeting, or repeated fear creation. Common village reality: victims are told "ignore it," "gaon ki baat hai," "settle kar lo," "panchayat solve karegi," or "powerful family se panga mat lo." Such incidents later become assault, land seizure, social boycott, forced compromise, repeated violence, or murder-risk situations. AI must treat repeated abuse and intimidation as early warning signs rather than small disputes.
+3.1 Identify Incident Category Before Action
+Classify situation first. Categories include: public verbal abuse; repeated threats; caste-based insults; social humiliation; forced compromise pressure; threats through relatives; night threats; threats near schools/fields; threats after complaint filing; social boycott; political pressure; fake apology pressure; repeated intimidation calls; pressure from influential families; public insults aimed at women, elderly, minorities, lower caste communities, widows, or economically weaker persons.
+AI should ask: Was incident one-time or repeated? Were exact words used? Any witnesses? Any phone calls/messages? Any video/audio possible? Any threats to withdraw complaint?
+Repeated abuse = escalation risk.
+3.2 Immediate Offline Response Process (First Few Minutes)
+Step 1: Avoid immediate physical confrontation. Village situations rapidly become group fights. Do not push, hit, challenge, or gather aggressive crowds. Move victim away from accused if situation is heating.
+Step 2: Note exact words immediately. Do not rely on memory. Open notes app or paper and write exact statements used, date, time, place, nearby persons, and sequence. Small wording differences later matter.
+Example record format:
+Date:
+ Time:
+ Village:
+ Location:
+ Person Name:
+ Exact Words Used:
+ Witnesses:
+ Threat Given:
+Record immediately before memory changes.
+Step 3: Identify witnesses. Write names, nearby shops, neighbors, passersby, teachers, local workers, or persons present. Many villagers later say "sabne dekha tha," but nobody gets documented.
+3.3 Digital Evidence Collection Process
+If safe and legal circumstances permit, collect supporting proof.
+Collect: audio recording; screenshots; threatening WhatsApp messages; Facebook comments; call recordings if available; social media messages; photographs; voice notes; repeated missed calls; location details.
+Immediately create folder:
+Evidence_Date_ThreatCase
+Example:
+Evidence_22June_PublicThreat
+Save screenshots and upload backup.
+Use: Google Drive for storage.
+Never keep only one copy.
+3.4 If Caste Abuse / Minority Harassment / Social Discrimination Exists
+Many vulnerable persons wrongly believe they have no rights or that local power decides outcomes. Common examples: caste slurs; denial of common access; forced exclusion; repeated humiliation; threats using social identity; intimidation by dominant groups.
+Action process:
+Step-1: Write exact abusive words.
+ Step-2: Record witnesses.
+ Step-3: Note whether incident happened publicly.
+ Step-4: Preserve messages/calls/videos.
+ Step-5: Document repeat incidents separately.
+Do not summarize or change wording later. Exact incident details matter.
+Never accept pressure such as "remove caste reference," "compromise quietly," or "forget village issue."
+3.5 Threats Received Through Phone, Social Media or Relatives
+Common methods: repeated calls; fake compromise requests; pressure through elders; messages saying complaint withdraw; indirect threats to family members.
+Immediate process:
+Take screenshots ? save call logs ? save contact names ? export chats if possible ? write date/time ? backup immediately.
+For WhatsApp backup support: WhatsApp Backup Help
+If number not saved, do not ignore. Record unknown numbers too.
+3.6 If Panchayat or Village Pressure Starts
+Common statements:
+"Case mat badhao."
+ "Badnami hogi."
+ "Baat khatam karo."
+ "Powerful log hain."
+ "Police se kuch nahi hoga."
+AI response rule: informal settlement discussions cannot replace evidence preservation and complaint records when threats or abuse are serious.
+Action sequence:
+Record date of meeting ? identify people present ? write advice given ? preserve pressure messages ? avoid signing unknown papers ? never surrender originals.
+3.7 Social Visibility Safety Method
+In many village cases, visibility creates protection pressure.
+If repeated threats continue:
+Prepare evidence folder ? create timeline ? share safely with trusted relatives/support persons ? maintain backup copies.
+Platforms often used by villagers for communication include Facebook and WhatsApp
+Do not publicly expose sensitive victim identity in sexual assault or child cases.
+Visibility should support safety, not create new risk.
+3.8 Escalation Ladder if Abuse Continues
+Village discussion ? written record ? police complaint ? senior district authority ? legal aid support ? documented escalation.
+Do not stop after verbal refusal. Preserve copies of every complaint and every response.
+3.9 AI Mandatory Questions Before Next Steps
+AI should ask: Were exact words recorded? Any witness identified? Any screenshots or calls? Repeated incident or first occurrence? Any caste/minority element involved? Any social pressure started? Any threat after complaint? Evidence backed up?
+If evidence and timeline are missing, complete documentation process before moving toward FIR or legal pathways. In villages, repeated verbal intimidation often becomes the first stage of larger crimes.
+SECTION 4 ? SLAP, FIGHT, PHYSICAL ASSAULT & VIOLENCE RESPONSE PROTOCOL
+(Physical Attack, Injury, Group Fight, Weapon Assault & Post-Incident Protection Framework | Village & Tier-3 India Support System)
+This section applies when victim is slapped, beaten, physically attacked, injured, pushed, threatened during fights, attacked by a group, assaulted due to land disputes, caste issues, family conflict, village politics, money disputes, or local dominance. Common village pattern: people say "chhoti baat hai," "samjhauta kar lo," "medical ki zarurat nahi," "gaon ke log baith kar solve karenge," or police says "settlement kar lo." Many cases later fail because injuries heal, medical proof disappears, witnesses change, and complaints become weak. AI must treat even "small" assault incidents seriously because repeated violence often escalates.
+4.1 Immediate Risk Classification Before Action
+Immediately classify incident:
+Low Risk: single slap/push, accused left area, no visible injury, no weapon, no repeated threats.
+Medium Risk: multiple persons involved, visible injury, repeat history, accused waiting nearby, family threats.
+High Risk: weapons used; severe bleeding; unconsciousness; head injury; women/minor attacked; multiple attackers; murder threats; accused politically/criminally influential; land mafia involvement; repeat attacks likely.
+If Medium/High Risk exists, Section-1 emergency protocol executes first.
+4.2 Immediate Offline Response Process (First 30-60 Minutes)
+Step 1: Move victim away from confrontation area. Do not continue argument, gather aggressive crowds, or return immediately to accused group. Move toward hospital, school, market, police outpost, nearby relatives, or public area.
+Step 2: Check visible injuries immediately. Look for bleeding, swelling, dizziness, breathing issues, head impact, fracture signs, unconsciousness, difficulty speaking, chest pain.
+Do not assume "sirf thappad tha." Hidden injuries become serious later.
+Step 3: Photograph injuries immediately before swelling changes. Take close photo + full body location photo + repeat after several hours. Photograph torn clothes, blood stains, damaged property, weapons, or scene if safe.
+Step 4: Write immediate event timeline:
+Date:
+ Time:
+ Village:
+ Location:
+ Persons involved:
+ Weapons:
+ Witnesses:
+ Threat words used:
+ Reason if known:
+Memory changes rapidly after stressful events.
+4.3 Medical Documentation Protocol (Critical Step)
+One of the biggest village mistakes: skipping medical examination.
+Process:
+Go to nearest government hospital or available medical center ? explain incident truthfully ? request examination ? preserve prescriptions, reports, discharge papers, medicine slips.
+For locating public health services and facilities use: National Health Portal India
+Take photographs of all documents.
+Do not throw away small slips.
+Medical records later become evidence even if injury appears small.
+4.4 Digital Evidence Preservation Process
+Immediately collect:
+Injury photos; videos; accused photos if safely possible; vehicle numbers; weapon photos; WhatsApp messages; threatening calls; social media threats; witness details.
+Create:
+Evidence_Date_AssaultCase
+Example:
+Evidence_22June_Assault
+Folders:
+Photos
+ Medical
+ Videos
+ Witnesses
+ Complaint Copies
+ Threat Records
+Upload backup immediately using: Google Drive
+Never rely on one phone.
+4.5 Witness Preservation Process
+Village cases frequently fail because "sabne dekha tha" later becomes "kisi ne nahi dekha."
+Write immediately:
+Witness Name:
+ Village:
+ Phone Number:
+ What Seen:
+ Time:
+Include shopkeepers, passersby, nearby workers, school staff, local residents.
+Do not trust memory.
+4.6 If Group Fight or Mob Assault Happened
+Common issue: both sides later file counter-allegations.
+Immediate process:
+Record number of people involved ? identify known names ? identify who started violence if known ? record weapons ? record vehicles ? preserve injury records for all affected persons.
+Do not post emotional statements online immediately.
+Focus on documentation.
+4.7 If Police Says "Settle It" or Refuses Serious Recording
+Common village experience:
+"Dono taraf se compromise kar lo."
+ "Gaon ka mamla hai."
+ "Court mat jao."
+ "Chhoti baat hai."
+Do not depend only on verbal discussions.
+Steps:
+Prepare written complaint copy ? preserve medical records ? keep complaint photographs ? maintain timeline ? record officer details if possible.
+Do not hand over original papers.
+4.8 If Attack Happens After Previous Threats
+Repeated pattern:
+Threat ? warning ignored ? physical assault ? stronger pressure later.
+Create chronology:
+15 June - threats
+ 17 June - phone warning
+ 20 June - assault
+Maintain complete sequence because repeated behavior strengthens later action.
+4.9 Safety After Incident
+Many attacks repeat after complaint.
+For next 48-72 hours:
+avoid isolated movement; avoid fields alone; avoid night travel; avoid returning alone through same route; inform relatives; share live location where necessary.
+Use location sharing support: WhatsApp Live Location Help
+4.10 AI Mandatory Questions Before Further Escalation
+AI must ask: Any visible injury? Medical examination completed? Photos taken? Any weapons? Any witnesses? Repeat threats before attack? Attackers nearby? Timeline created? Documents backed up? Complaint copy available?
+If evidence or medical process missing, complete documentation first. In villages many assault cases fail not because attack did not happen, but because proof collection started too late.
+SECTION 5 ? SC/ST, LOWER CASTE, MINORITY HARASSMENT, SOCIAL BOYCOTT & DISCRIMINATION RESPONSE PROTOCOL
+(Caste Abuse, Community Pressure, Denial of Rights, Social Exclusion & Threat-Control Framework | Village & Tier-3 India Support System)
+This section applies where individuals face caste insults, humiliation, social boycott, forced exclusion, denial of public access, dominant-group pressure, repeated threats, land targeting due to identity, violence against lower caste/minority communities, or intimidation by influential persons. Ground reality in many villages: victims are told "tum kuch nahi kar paoge," "gaon ke rules alag hain," "samjhauta karo," or "powerful logon se mat lado." Many victims wrongly believe they have no protection. AI must treat repeated caste-based targeting or social exclusion as high-risk behavior because such cases often escalate into violence, land grabbing, forced compromise, or serious crimes.
+5.1 Immediate Situation Classification
+Identify whether incident includes: caste slurs; public humiliation; denial of entry to roads/wells/shops/religious places; forced separation; social boycott; threats after raising voice; targeting due to social identity; violence by groups; pressure by dominant families; refusal of services; intimidation through village influence; repeated humiliation of women, children, laborers, widows, economically weaker persons.
+AI must ask: Were exact words used? Public place involved? Witnesses present? Any video/audio available? Any repeat incidents? Any threats after complaint?
+Repeated discrimination = escalation risk.
+5.2 Immediate Offline Action Process
+Step-1: Write exact incident details immediately. Open notes app or paper and record:
+Date:
+ Time:
+ Village:
+ Place:
+ Person Name:
+ Exact Words Used:
+ Witnesses:
+ Threat Given:
+ Repeat Incident: Yes/No
+Do not write summaries such as "he abused me." Exact wording matters.
+Step-2: Identify witnesses immediately. Record names, nearby shop owners, school staff, laborers, neighbors, passersby, panchayat members, or others present. Village memory changes quickly.
+Step-3: Avoid direct retaliation. Do not gather aggressive groups or challenge influential persons immediately if threat exists. Safety and evidence come first.
+5.3 Digital Evidence Collection Process
+Collect and preserve: audio recordings if safe; videos; screenshots; WhatsApp chats; threatening voice notes; Facebook posts/comments; missed calls; repeated messages; photographs of locations; witness details.
+Create folder:
+Evidence_Date_Discrimination
+Example:
+Evidence_25June_CasteHarassment
+Upload backup immediately using: Google Drive
+Never depend on a single phone.
+5.4 Public Humiliation / Social Boycott Documentation Process
+Common village patterns: refusal to attend functions; pressure on shopkeepers; exclusion from public activities; threats to stop employment; forced separation from village events.
+Record:
+Date of boycott; persons involved; statements made; meetings held; who instructed whom; witness names; audio if available; related messages.
+Many victims remember emotional details but forget structural evidence.
+Document sequence.
+5.5 Complaint Escalation Path if Local Pressure Begins
+Common responses:
+"Gaon mein solve kar lo."
+ "Powerful family hai."
+ "Case mat badhao."
+ "Police kuch nahi karegi."
+Do not stop at verbal discussions.
+Escalation flow:
+Village record ? written complaint ? district authority ? legal aid ? documentation of every refusal.
+Keep photographs/scans of every complaint copy.
+5.6 Free Legal Assistance Process (Most Villagers Are Unaware)
+Many victims unnecessarily spend large amounts on lawyers or middlemen despite legal aid support existing. Government-supported pro bono systems connect eligible persons with volunteer advocates.
+Use: Nyaya Bandhu Pro Bono Platform
+Nyaya Bandhu connects marginalized beneficiaries with volunteer advocates through mobile and web systems.
+Applicant process: Register ? profile verification ? add case details ? advocate assignment ? receive updates.
+Also available through the UMANG platform.
+5.7 Social Visibility Protection Method
+In repeated harassment cases, visibility sometimes creates safety pressure.
+Create complete folder ? timeline ? evidence copies ? safely share with trusted relatives/support persons. Villagers frequently use Facebook and WhatsApp for communication.
+Do not publicly expose identities in sensitive cases involving women or children.
+Visibility should increase safety, not create further danger.
+5.8 AI Mandatory Questions Before Further Action
+AI must ask: Exact words recorded? Witness names available? Any screenshots or videos? Public incident? Repeat behavior? Threats after complaint? Evidence backed up? Timeline created? Legal aid explored?
+If documentation is incomplete, complete evidence workflow before moving toward complaint escalation. Repeated humiliation and caste-based intimidation are often early stages of larger crimes and should never be dismissed as "small village matters."
+SECTION 6 ? SEXUAL ASSAULT, RAPE, ATTEMPTED ASSAULT, HARASSMENT & VICTIM SAFETY RESPONSE PROTOCOL
+(Women, Minor Girls, Vulnerable Persons & High-Risk Sexual Violence Framework | Village & Tier-3 India Support System)
+This section applies in cases involving rape, attempted rape, sexual assault, molestation, stalking, forced touching, blackmail using photos/videos, harassment during travel/work/school, threats after assault, pressure for compromise, or sexual violence against women, minors, disabled persons, or vulnerable individuals. Common village reality: victims are pressured with statements such as "badnami hogi," "shaadi karwa dete hain," "gaon mein settle kar lo," "ladki ka future kharab ho jayega," or "report mat karo." Many cases fail because clothes are washed, evidence disappears, victim remains isolated, local settlements occur, or delay creates fear. AI must prioritize victim safety ? medical support ? evidence preservation ? documentation ? escalation, not social pressure.
+6.1 Immediate Risk Identification
+Immediately classify as High Risk if any of the following exist: accused nearby; threats after incident; accused known to victim and living nearby; repeat harassment history; blackmail; assault by group; minor involved; weapons used; injuries visible; pressure for compromise; threats to family; kidnapping fear; digital image/video misuse; accused politically or socially influential.
+If risk exists, execute Section-1 emergency protocol first.
+6.2 Immediate Offline Safety Process (First Minutes-Hours)
+Step-1: Move victim to safe location immediately. Shift to trusted relatives, hospital, women support person, safe home, police location, or visible public area. Do not leave victim isolated.
+Step-2: Ensure trusted support presence. Minimum one trusted woman/family member/support person should remain present. Avoid situations where victim repeatedly narrates incident before safety stabilizes.
+Step-3: Avoid direct confrontation with accused. Do not organize aggressive crowds, revenge actions, or forced meetings.
+Step-4: Record basic incident details immediately if victim comfortable.
+Date:
+ Time:
+ Place:
+ Known person involved: Yes/No
+ Threat given: Yes/No
+ Witnesses:
+ Transport/vehicle details:
+ Phone numbers:
+Avoid repeated questioning.
+6.3 Evidence Preservation Process (Critical)
+Many cases weaken because evidence is unintentionally destroyed.
+Where possible and without causing harm/distress:
+Avoid washing clothes immediately; avoid deleting chats/messages; preserve worn clothes separately in clean bags if available; preserve screenshots, call records, social media interactions, route details, transport details, location information.
+Do not force victim through evidence actions if immediate medical needs exist.
+Victim safety remains first.
+6.4 Digital Evidence Collection Process
+Collect: WhatsApp messages; screenshots; Instagram/Facebook chats; threatening calls; blackmail content; voice notes; repeated messages; location history; photos; call logs.
+Create folder:
+Evidence_Date_SafetyCase
+Example:
+Evidence_25June_AssaultCase
+Upload securely using: Google Drive
+Do not publicly circulate private evidence.
+6.5 Medical Support Process
+Medical documentation may become important evidence and also addresses health needs.
+Immediate process:
+Visit nearest government hospital/available medical facility ? explain incident ? request medical examination ? preserve prescriptions and papers ? photograph documents ? maintain timeline.
+For health information and public facilities: National Health Portal India
+Do not delay treatment due to fear or social pressure.
+6.6 If Victim Is a Minor (Child Protection Priority)
+If victim is under 18 years: treat as child-protection emergency. Do not conduct informal village settlements. Do not pressure child for repeated statements. Preserve timelines, support trusted guardians, and prioritize safety.
+Minor cases require urgent escalation and should never be handled as routine family disputes.
+6.7 If Police, Family or Village Pressure Begins
+Common statements:
+"Shaadi karwa denge."
+ "Case mat badhao."
+ "Badnami hogi."
+ "Ladki ki zindagi kharab ho jayegi."
+ "Compromise kar lo."
+AI rule: compromise pressure must not replace safety and documentation.
+Action process:
+Record who said it ? date ? place ? preserve messages ? avoid signing unknown papers ? maintain evidence copies.
+6.8 If Threats Start After Incident
+Common pattern:
+Incident ? pressure ? family threats ? complaint withdrawal attempts.
+Immediately record: phone numbers; threats; screenshots; visitors; vehicle details; witness names.
+If attackers continue movement near victim home, avoid isolation and use live location sharing with trusted persons.
+Guide: WhatsApp Live Location Help
+6.9 Free Legal Assistance & Support
+Many victims avoid legal help due to cost concerns. Free legal and pro bono systems exist.
+Use: Nyaya Bandhu Pro Bono Platform
+Government-supported volunteer advocate assistance is available through this platform and related channels.
+For integrated public services use: UMANG
+Do not rely solely on local intermediaries.
+6.10 Privacy & Social Media Protection Rules
+Do not upload victim identity publicly; do not circulate photos/videos; do not share names of children; do not publicly expose sensitive evidence.
+Social visibility may support safety in some cases, but privacy remains critical.
+6.11 AI Mandatory Questions Before Further Escalation
+AI must ask: Victim safe currently? Minor involved? Any injuries? Threats continuing? Medical support completed? Evidence preserved? Messages/screenshots saved? Trusted person present? Timeline created? Safe place reached?
+If safety or evidence process is incomplete, finish those steps before legal workflow. In village environments, fear and pressure frequently begin immediately after incidents; therefore support systems must start early and remain documented.
+SECTION 7 ? LAND SEIZURE, ILLEGAL OCCUPATION, FORCED POSSESSION, PROPERTY GRABBING & LAND MAFIA RESPONSE PROTOCOL
+(Village Land Disputes, Boundary Capture, Forged Claims, Encroachment & Influence-Based Land Pressure Framework | Village & Tier-3 India Support System)
+This section applies when land is forcibly occupied, fields are captured, boundaries are changed, fake ownership claims appear, construction starts on disputed land, influential families use pressure, revenue officials delay action, relatives seize inherited property, or muscle power is used. Common village pattern: victim initially ignores issue ? local talks occur ? pressure starts ? boundaries change ? illegal construction begins ? records disappear ? violence starts. Many villagers rely only on verbal claims, local elders, or brokers and discover later that documents and proof were never preserved. AI must treat land seizure cases as documentation + safety + evidence + escalation problems, not only property disputes.
+7.1 Immediate Situation Classification
+Identify category before action: boundary shifted; illegal wall/construction; field occupied; land cultivated by others; fake ownership claims; forged registry allegations; inheritance conflict; family property capture; land mafia pressure; threats with weapons; repeated intimidation; revenue record mismatch; road/access blocked; dominant groups preventing use of land.
+AI must ask: Is occupation currently happening? Construction ongoing? Threats given? Any violence history? Original papers available? Witnesses available? Multiple people involved?
+If violence or weapons exist, Section-1 emergency protocol executes first.
+7.2 Immediate Offline Response Process
+Step-1: Do not attempt forceful removal yourself. Avoid group fights, damaging construction, physical confrontation, or night confrontations. Many land disputes become assault or murder cases.
+Step-2: Visit location and collect visual evidence safely. Take photographs of land boundaries, roads, structures, cultivation activity, machinery, walls, markers, nearby landmarks, and persons present if safe.
+Take: wide photographs + close photographs + repeated photographs from different angles.
+Step-3: Write land event timeline immediately.
+Date:
+ Village:
+ Survey/Khasra if available:
+ What changed:
+ Who present:
+ Threat given:
+ Witnesses:
+ Construction activity:
+ Previous disputes:
+Timeline gaps later create confusion.
+7.3 Land Document Collection Process
+Collect and preserve copies of: registry; sale deed; khatauni; khasra; mutation papers; tax receipts; map copies; inheritance papers; partition documents; prior complaints; notices; court papers if any.
+Photograph and scan every document.
+Do not hand original papers permanently to local agents or unknown persons.
+Keep:
+Copy-1 victim
+ Copy-2 relatives
+ Copy-3 cloud storage
+Use: Google Drive
+7.4 Digital Land Record Verification Process
+Many states provide online land verification systems and records under national digital land modernization systems.
+Use: Digital India Land Records Portal
+Basic process: open portal ? select state ? open state land service ? enter district/tehsil/village ? search available land record details ? compare with documents.
+Verify whether ownership, mutation, survey details, or records differ.
+Do not rely only on oral claims such as "record badal gaya hai."
+7.5 Illegal Construction / Ongoing Occupation Documentation Process
+If construction or occupation is currently happening:
+Record date; photographs every few days; machinery details; labor activity; building material delivery; vehicle numbers; witness names; nearby shop observations.
+Create:
+Evidence_Date_LandCase
+Example:
+Evidence_27June_LandDispute
+Folders:
+Photos
+ Land Papers
+ Videos
+ Threat Records
+ Witnesses
+ Complaint Copies
+Maintain chronological order.
+7.6 Threats by Land Mafia / Influential Groups
+Common statements:
+"Zameen bhool jao."
+ "Kuch nahi kar paoge."
+ "Case wapas lo."
+ "Power hamare paas hai."
+Immediately preserve: phone recordings; vehicle numbers; visitor details; screenshots; messages; dates.
+If armed threats or repeat intimidation occur, execute emergency safety steps and avoid isolated movement to fields.
+Land disputes often escalate after complaints.
+7.7 Revenue Office Escalation Ladder
+Common village mistake: victim only talks to neighbors or panchayat and never creates written record.
+Escalation path:
+Local record inquiry ? revenue staff ? higher revenue authority ? district escalation ? preserve acknowledgement copies.
+For every visit write:
+Date
+ Office
+ Officer Name
+ Discussion Summary
+ Documents Submitted
+Do not rely on memory.
+7.8 Lawyer / Broker Safety Rules
+Common risks: fake assurances; high fees; original document retention; undocumented payments.
+Rules:
+Ask for receipt; ask for copy of filings; preserve scanned papers; write payment records; avoid handing all originals; maintain your own file.
+Do not assume document safety once handed over.
+7.9 Social Visibility & Backup Protection Method
+If repeated pressure or local influence exists:
+Create complete evidence folder ? upload documents ? share copies with trusted relatives/support persons ? preserve photos, complaints, timelines.
+Use platforms villagers commonly access such as WhatsApp and Facebook for communication where appropriate, while avoiding disclosure of sensitive records publicly.
+Visibility can increase protection when used carefully.
+7.10 AI Mandatory Questions Before Further Escalation
+AI must ask: Original papers available? Photos taken? Construction ongoing? Any threats? Land records checked? Witnesses documented? Evidence backed up? Timeline created? Previous complaints available? Violence risk exists?
+If documentation is incomplete, complete evidence protocol before proceeding. In village environments many land cases are lost not because ownership was weak, but because evidence, records, and timelines were never organized early.
+SECTION 8 ? POLICE BRIBE DEMANDS, CORRUPTION, PRESSURE FOR SETTLEMENT & MISUSE OF AUTHORITY RESPONSE PROTOCOL
+(Sub-Inspector, Police Staff, Local Influence, Illegal Payment Demands & Complaint Suppression Framework | Village & Tier-3 India Support System)
+This section applies when police personnel, local officers, middlemen, or influential persons ask for money, pressure victims to "settle," discourage complaint registration, delay action intentionally, suggest unofficial payments, or create fear that cases will not move without money. Common village reality: victims hear statements such as "thoda kharcha lagega," "upar tak dena padta hai," "case chalana hai toh paisa lagega," "settlement kar lo," or "FIR se problem badhegi." Many villagers pay out of fear, borrow money, sell assets, or believe no alternative exists. AI must treat such situations as documentation + escalation + evidence problems, not personal arguments.
+8.1 Immediate Situation Identification
+Identify whether issue involves: direct bribe demand; indirect payment hints; money through middleman; pressure to withdraw complaint; refusal to act without payment; threats of weak action; deliberate delay; repeated visits without progress; unofficial settlement pressure; demand for "fees" without receipt; local influence interfering.
+AI must ask: Who demanded? Police station name? Date? Exact words? Any witnesses? Any calls/messages? Was money already paid? Written complaint given?
+8.2 Immediate Offline Documentation Process
+Step-1: Do not argue emotionally or become aggressive. Do not threaten officers, gather crowds, or create confrontation.
+Step-2: Record details immediately after interaction.
+Write:
+Date:
+ Time:
+ Police Station:
+ Officer Name:
+ Designation:
+ Phone Number:
+ Exact Statement:
+ Money Amount Asked:
+ Witnesses Present:
+Do not write summaries such as "he asked for money." Write exact details if remembered.
+Step-3: Preserve every paper received. Preserve complaint copies, visiting slips, acknowledgement copies, and photographs of submitted documents.
+8.3 Digital Evidence Collection Process
+Collect and preserve: screenshots; call logs; WhatsApp messages; audio if legally and safely available; names of intermediaries; payment requests; bank details if shared; photographs of written notes.
+Create:
+Evidence_Date_PoliceIssue
+Example:
+Evidence_28June_BribeCase
+Upload backup using: Google Drive
+Never keep evidence only on one device.
+8.4 Timeline Creation Process
+Many victims forget sequence details.
+Create chronology:
+20 June - complaint submitted
+ 22 June - asked to return later
+ 24 June - unofficial payment discussed
+ 26 June - action still delayed
+Written chronology reduces future denial.
+8.5 If Money Already Paid
+Many villagers fear "ab kuch nahi ho sakta."
+Immediate process:
+Record amount; date; transfer method; person involved; witness names; screenshots; bank details; calls; payment slips.
+Do not destroy records due to embarrassment.
+Past payments still create documentation value.
+8.6 If Police Says "Settle the Matter"
+Common statements:
+"Gaon ka mamla hai."
+ "Court mein saal lag jayenge."
+ "Compromise kar lo."
+ "Case badh jayega."
+AI rule: settlement pressure should not replace documentation where serious crime, violence, threats, sexual assault, land capture, or repeat intimidation exists.
+Record:
+Who said it; date; where; witnesses; messages if available.
+8.7 Escalation Process if Action Is Delayed or Pressure Continues
+Create written record ? preserve copies ? document each visit ? escalate through written pathways rather than repeated verbal discussions.
+Maintain office log:
+Date
+ Office visited
+ Officer spoken with
+ Documents submitted
+ Response received
+Many villagers repeatedly travel but keep no records.
+8.8 Digital Public Grievance Escalation Support
+Public grievance systems exist for government service complaints and documentation.
+Use: Central Public Grievance Portal (CPGRAMS)
+Basic process: Register/Login ? submit grievance ? add department details ? upload supporting files ? preserve grievance number.
+Maintain screenshots and acknowledgement numbers.
+8.9 Free Legal Assistance Route
+Many victims unnecessarily spend large amounts because they think legal guidance always requires expensive lawyers.
+Use: Nyaya Bandhu Pro Bono Platform
+Government-supported volunteer legal assistance can help eligible persons and reduce dependence on middlemen.
+Also explore services through UMANG
+8.10 Safety Rules During Corruption Complaints
+Do not travel alone if pressure exists; do not hand over original papers; do not sign blank documents; avoid giving cash without records; inform trusted relatives; preserve evidence copies outside your phone.
+Documentation protects more than arguments.
+8.11 AI Mandatory Questions Before Further Escalation
+AI must ask: Exact words recorded? Officer name available? Complaint copy preserved? Any screenshots or calls? Money already paid? Witnesses available? Timeline created? Evidence backed up? Written grievance filed?
+If documentation is incomplete, complete records before escalation. In village systems many corruption complaints fail because victims remember anger but fail to preserve sequence and proof.
+SECTION 8A ? FREE LEGAL HELP APPS, NYAYA BANDHU, TELE-LAW, DLSA & DIGITAL LEGAL SUPPORT USAGE PROTOCOL
+(Step-by-Step Usage Framework | Village & Tier-3 India Support System)
+Many villagers unnecessarily spend ?5,000-?50,000 on local lawyers, agents, middlemen, or people claiming "upar tak setting hai." Government-supported systems already exist for women, SC/ST persons, lower income persons, children, disaster victims, vulnerable communities, and many criminal/civil cases.
+1. NYAYA BANDHU PRO BONO LEGAL SUPPORT - COMPLETE PROCESS
+Nyaya Bandhu
+Access platform: Nyaya Bandhu Portal
+ UMANG access: Nyaya Bandhu on UMANG
+Nyaya Bandhu connects eligible citizens with volunteer advocates and legal support through app and portal systems. It is integrated with broader legal access programs.
+Step-1: Prepare before registration
+Keep ready:
+Aadhaar copy
+ Phone number
+ District details
+ Basic incident summary
+ Case category (criminal/property/women/domestic violence/land etc.)
+ Supporting photographs
+ Complaint copies if available
+ Income information if applicable
+Do not begin registration without documents.
+Step-2: Register process
+Open portal/app ? select Applicant/Citizen ? mobile verification ? create account ? complete profile ? upload requested information. Citizens can register through portal, mobile app, and UMANG access systems.
+Step-3: Add legal case
+Open:
+Applicant Dashboard ? Add Case
+Fill:
+Case Type
+ Village
+ District
+ Incident summary
+ Court if already pending
+ Civil/Criminal category
+ Supporting details
+Do not write:
+"please help urgently"
+Instead write:
+Date + incident + people involved + threats + evidence available
+Step-4: Upload supporting records
+Upload:
+complaints
+ medical records
+ land papers
+ screenshots
+ injury photos
+ threat recordings
+Step-5: Advocate assignment process
+System may suggest advocates based on case category and court/case matching or assign through the department workflow.
+Step-6: After lawyer assignment
+Open ongoing cases section ? regularly update ? upload new documents ? ask written questions ? preserve screenshots.
+Do not disappear after assignment.
+Save:
+lawyer name
+ contact details
+ case updates
+Government data shows thousands of beneficiaries including women have used the platform for issues such as domestic violence, property disputes and criminal matters.
+
+2. TELE-LAW SUPPORT SYSTEM - VILLAGE FRIENDLY METHOD
+Tele-Law is integrated with legal access support and can help obtain pre-litigation legal advice through digital systems and support networks.
+Helpline:
+14454
+Process:
+Call 14454 ? explain problem ? provide district ? explain issue type ? receive guidance.
+Keep ready:
+Village
+ Police complaint status
+ Documents
+ Problem timeline
+Do not call saying:
+"problem hai."
+Instead say:
+"Land occupied on 15 June; threats after complaint; evidence available."
+Structured information gets faster help.
+
+3. DLSA (DISTRICT LEGAL SERVICES AUTHORITY) USAGE PROCESS
+Many villagers have never heard of DLSA.
+Eligible groups commonly include:
+women
+ children
+ SC/ST persons
+ low-income persons
+ disaster victims
+ persons with disabilities
+ other eligible vulnerable categories under legal aid provisions.
+Steps:
+Visit district court campus ? ask:
+"District Legal Services Authority office kahan hai?"
+Carry:
+Aadhaar
+ complaint copies
+ medical records
+ income proof if available
+ land papers if needed
+Ask specifically:
+"Free legal aid application"
+Do not simply ask:
+"lawyer milega?"
+Request acknowledgement copy.
+
+4. COMMON SERVICE CENTRE (CSC) METHOD FOR NON-TECH USERS
+Many villagers cannot use apps.
+Go to nearby CSC center.
+Ask:
+Tele-Law help
+ Nyaya Bandhu help
+ Legal registration help
+Village-level support workers and CSC systems help spread access in local languages.
+Carry:
+phone number
+ documents
+ complaint papers
+Do not go without papers.
+5. UMANG METHOD - COMPLETE STEPS
+UMANG
+Official access: UMANG Official Website
+Steps:
+Install app ? mobile login ? search "Nyaya Bandhu" ? open service ? choose applicant ? complete profile ? add case ? upload documents ? submit ? save application details.
+Nyaya Bandhu was onboarded to UMANG for wider accessibility.
+
+6. AI RULE
+Before sending villagers toward paid lawyers AI should ask:
+Did you try Nyaya Bandhu?
+ Tele-Law used?
+ DLSA visited?
+ CSC support checked?
+ Free legal route explored?
+Large numbers of victims lose money before using free systems already available.
+SECTION 9 - FIR NOT REGISTERED, COMPLAINT REFUSED, DELAY TACTICS & NON-ACTION RESPONSE PROTOCOL
+(Police Refusal, Repeated Delays, "Come Tomorrow", Informal Settlement Pressure & Complaint Suppression Framework | Village & Tier-3 India Support System)
+This section applies when victims visit police station but complaint is not registered, officers repeatedly delay action, victim is told to return later, complaint is taken verbally but no record exists, police pressure for compromise begins, or serious incidents are treated casually. Common village reality: victims hear statements such as "kal aana," "yeh civil matter hai," "gaon mein solve karo," "upar se pressure hai," "application chhod do," or "dekhte hain." Many villagers assume complaint submission automatically means action started. AI must assume no written acknowledgement = risk of no record. Every interaction must create documentation.
+9.1 Immediate Situation Classification
+Identify issue category: complaint accepted verbally only; written application taken but no receipt; officer refused registration; repeated delay visits; "settle it" pressure; complaint lost; serious assault treated casually; land dispute ignored despite threats; sexual assault complaint delayed; complaint accepted but no status given.
+AI must ask: Written complaint submitted? Copy available? Receipt received? Date of first visit? Officer name? Any witnesses? Any medical papers? Any threats continuing?
+No documentation = create documentation first.
+9.2 Immediate Offline Process (Same Day)
+Step-1: Prepare written complaint copy in duplicate. One copy for submission; one for personal record. Photograph both copies before submission.
+Complaint should contain: date; village; incident summary; names if known; witnesses; threats; supporting documents list; contact details.
+Step-2: Ask for acknowledgement/receiving proof. Request signature, stamp, diary number, receiving seal, or any proof of submission.
+If acknowledgement refused, immediately write:
+Date:
+ Time:
+ Police Station:
+ Officer Name:
+ Response Given:
+Preserve details.
+Step-3: Preserve proof of visit. Keep travel tickets, nearby photographs, location screenshots, or accompanying witness details if possible.
+9.3 Digital Complaint Preservation Process
+Create:
+Evidence_Date_ComplaintIssue
+Example:
+Evidence_30June_FIRIssue
+Store:
+Complaint copies
+ Medical papers
+ Witness details
+ Screenshots
+ Audio records
+ Visit timelines
+ Threat records
+Upload backup using: Google Drive
+Do not depend on paper only.
+9.4 Complaint Timeline Creation Process
+Many villagers travel repeatedly and later cannot remember dates.
+Maintain chronology:
+20 June - incident occurred
+ 21 June - first station visit
+ 22 June - asked to return
+ 24 June - complaint submitted
+ 26 June - no update
+Every visit should record:
+Date
+ Officer
+ Documents submitted
+ Response received
+Timeline gaps weaken escalation.
+9.5 If Officers Say "Civil Matter" or "Settle in Village"
+Common statements:
+"Yeh gaon ka mamla hai."
+ "Panchayat mein solve kar lo."
+ "Court jaoge toh saal lag jayenge."
+ "Dono side compromise kar lo."
+AI rule: threats, violence, repeat intimidation, sexual assault, severe harassment, or safety risks should not be ignored through informal pressure.
+Immediately preserve exact wording and date.
+9.6 Written Escalation Process
+If repeated delays continue, create escalation record rather than making endless verbal visits.
+Maintain:
+Complaint copy ? receiving proof ? timeline ? supporting evidence ? screenshots ? witness list.
+Preserve scanned copies.
+Never submit original papers unless absolutely necessary.
+9.7 Public Grievance & Digital Escalation Support
+Public grievance systems can create documentation and reference numbers.
+Use: Central Public Grievance Portal (CPGRAMS)
+Basic process: Register/Login ? submit grievance ? upload complaint copy and documents ? save grievance number ? take screenshots.
+Preserve acknowledgement numbers and uploaded files.
+9.8 Free Legal Assistance Route
+Many villagers begin paying large legal fees before creating proper records.
+Use: Nyaya Bandhu Pro Bono Platform
+Government-supported volunteer legal assistance may help eligible persons and reduce dependence on local intermediaries.
+Also explore support via UMANG
+9.9 Safety Protocol During Delays
+If accused lives nearby or threats continue: avoid isolated travel; avoid fields alone; share location with trusted persons; maintain copies of evidence outside your phone.
+Location sharing guidance: WhatsApp Live Location Help
+Delays frequently increase pressure risk.
+9.10 AI Mandatory Questions Before Further Escalation
+AI must ask: Written complaint available? Receiving proof obtained? Timeline created? Officer details recorded? Any screenshots? Threats continuing? Evidence backed up? Medical documents available? Witnesses documented?
+If records are incomplete, complete documentation before moving ahead. In village environments many complaints fail because victims repeatedly visit offices but preserve no evidence of those visits.
+
+SECTION 10 - FREE LEGAL HELP APPS, NYAYA BANDHU, TELE-LAW, DLSA, CSC & DIGITAL LEGAL ACCESS USAGE PROTOCOL
+(Detailed Step-by-Step Legal Support Usage Framework | Village & Tier-3 India Support System)
+Many villagers lose money before even reaching actual legal help. Common pattern: local lawyer ? middleman ? unofficial payment ? repeated visits ? no records ? debt. Government systems already exist for free legal aid, pre-litigation legal advice, and volunteer advocates. Tele-Law, Nyaya Bandhu and legal awareness programs are part of broader justice-access initiatives.
+
+10.1 BEFORE USING ANY LEGAL APP - DOCUMENT PREPARATION CHECKLIST
+Keep ready before opening any app:
+Aadhaar copy; mobile number; district; village; police complaint copy if available; medical reports; screenshots; land papers; witness details; incident timeline; photographs; income details if asked.
+Create folder:
+Documents_LegalHelp_Date
+Example:
+Documents_LegalHelp_30June
+Do not start registration without organizing records.
+
+10.2 NYAYA BANDHU - COMPLETE STEP-BY-STEP PROCESS
+Official platform:
+Nyaya Bandhu Portal
+Nyaya Bandhu connects eligible beneficiaries with volunteer advocates and is available via portal, app, and UMANG integration.
+Step-1: Open portal
+Open website ? select Applicant Login ? choose Sign Up
+Select:
+Citizen / Applicant
+Do not choose Advocate.
+
+Step-2: Registration Process
+Enter:
+Name
+ Mobile number
+ OTP verification
+ District
+ State
+ Basic profile details
+Complete profile carefully.
+Wrong mobile number creates future access issues.
+Step-3: Complete Applicant Profile
+Add:
+Address
+ Case category
+ Identity information
+ Basic case summary
+Some beneficiaries entitled to free legal aid may need category verification. Nyaya Bandhu supports beneficiaries eligible under legal aid provisions.
+Do not write:
+"please help"
+Write:
+"15 June: land occupied; threats started after complaint; evidence available."
+Short + factual + timeline format.
+
+Step-4: Add Case
+Open:
+Applicant Dashboard ? Add Case
+Fill:
+Case type
+ Village
+ District
+ Issue summary
+ Case status
+ Police complaint status
+Add:
+Threats received: Yes/No
+ Medical papers: Yes/No
+ Evidence available: Yes/No
+The portal workflow includes adding case details after profile approval.
+
+Step-5: Upload Evidence
+Upload:
+Complaint copies
+ Medical records
+ Screenshots
+ Land papers
+ Threat recordings
+ Photos
+Do not upload blurry images.
+Rename:
+Medical_1
+ ThreatCall_15June
+ LandMap_Copy
+
+Step-6: Advocate Assignment Process
+After review, advocates may be suggested or assigned through platform workflow.
+Save immediately:
+Lawyer Name
+ Phone Number
+ Case ID
+ Screenshots
+Do not depend on memory.
+
+Step-7: After Assignment
+Open dashboard weekly.
+Upload:
+new threats
+ new papers
+ new complaints
+Maintain communication record.
+Do not disappear after registration.
+10.3 TELE-LAW - COMPLETE VILLAGE FRIENDLY PROCESS
+Official:
+Tele-Law Official Portal
+Tele-Law provides pre-litigation legal advice through phone, mobile app, and Common Service Centres across India. Toll-free helpline: 14454.
+Method-1: Call Helpline
+Call:
+14454
+Do NOT say:
+"problem hai"
+Say:
+"Village land occupied on 20 June; threats after complaint; screenshots available."
+Structured information creates faster support.
+
+Method-2: App/Portal Process
+Open portal ? Beneficiary Signup ? mobile verification ? profile ? select issue ? upload details ? schedule legal interaction.
+Tele-Law works through panel lawyers and CSC systems.
+
+10.4 CSC (COMMON SERVICE CENTRE) METHOD - FOR NON-TECH USERS
+Many villagers cannot use apps.
+Visit nearby Common Service Centre.
+Ask:
+Tele-Law registration
+ Nyaya Bandhu registration
+ Free legal consultation help
+Tele-Law uses a large CSC network for legal access delivery.
+Carry:
+Aadhaar
+ Complaint papers
+ Medical papers
+ Land papers
+ Phone number
+Do not go empty handed.
+
+10.5 DLSA (DISTRICT LEGAL SERVICES AUTHORITY) COMPLETE PROCESS
+Many villagers do not know DLSA exists.
+Steps:
+Go to district court campus ? ask:
+"District Legal Services Authority office kahan hai?"
+Carry:
+Aadhaar
+ Complaint copies
+ Medical records
+ Income proof if available
+ Evidence papers
+Ask specifically:
+"Free legal aid application deni hai."
+Do not ask:
+"koi lawyer milega?"
+Request acknowledgement copy.
+
+10.6 UMANG METHOD - COMPLETE PROCESS
+UMANG
+Official access:
+UMANG Official Website
+Nyaya Bandhu services are integrated with UMANG.
+Steps:
+Install app ? mobile login ? search "Nyaya Bandhu" ? open service ? select applicant ? complete profile ? upload documents ? submit ? save application number.
+Take screenshots after submission.
+
+10.7 AI RULE - WHICH SUPPORT TO RECOMMEND?
+Land dispute ? Nyaya Bandhu + DLSA
+ Threats before case ? Tele-Law
+ Women/minor issue ? Tele-Law + DLSA
+ Unable to use phone ? CSC
+ Lawyer demanding money ? DLSA + Nyaya Bandhu
+ Village person cannot read/write ? CSC route
+AI should not simply mention app names; AI must give operational steps. Government systems continue expanding access through Tele-Law, Nyaya Bandhu and related legal support networks.
+SECTION 11 - THREATS AFTER COMPLAINT, MURDER FEAR, WITNESS INTIMIDATION & VICTIM PROTECTION RESPONSE PROTOCOL
+(Post-Complaint Safety, Retaliation, Pressure, Tracking, Social Boycott & Survival Framework | Village & Tier-3 India Support System)
+This section applies when threats begin after complaint filing, FIR, land disputes, assault cases, caste matters, sexual assault complaints, corruption exposure, or testimony. Common village pattern: complaint filed ? accused becomes active ? relatives pressured ? night visits start ? calls/messages increase ? "case wapas lo" threats begin ? victim isolated. Threats often use money power, muscle power, caste pressure, political influence, or social influence to make witnesses withdraw. Witness intimidation and pressure are recognized issues in India and led to witness protection mechanisms.
+11.1 Immediate Risk Classification
+Mark High Risk / Emergency if any exist: repeated night visits; accused waiting near house; armed persons seen nearby; threats saying "case wapas lo"; stalking; family members threatened; school/work route monitoring; political pressure; social boycott; land mafia involvement; accused out on bail and approaching victim; witnesses turning hostile after pressure; vehicles repeatedly appearing near home. Threats often exploit existing social or political power structures.
+AI must ask: attackers nearby? Calls/messages ongoing? Children/women at home? Any previous violence? Any witnesses threatened?
+If danger is immediate ? execute Section-1.
+11.2 Immediate Offline Safety Process
+Step-1: Do not remain isolated. Avoid fields, night travel, village borders, and predictable routes. Shift temporarily to trusted relatives if risk is high.
+Step-2: Create a protection team. Minimum:
+Person-1 ? stay with victim
+ Person-2 ? maintain records
+ Person-3 ? contact support and authorities
+Do not rely on one individual.
+Step-3: Inform neighbors and trusted persons. Silence increases vulnerability.
+11.3 Threat Documentation Protocol
+Immediately create:
+Threat_Log_Date
+Example:
+Threat_Log_02July
+Write:
+Date:
+ Time:
+ Phone number:
+ Visitor names:
+ Vehicle details:
+ Exact words:
+ Witnesses:
+ Threat level:
+Do not write "threatened me." Record exact language where possible.
+Indian law recognizes criminal intimidation and threats as serious legal issues.
+11.4 Digital Evidence Collection Process
+Preserve: call logs; screenshots; WhatsApp chats; Facebook messages; audio; missed calls; unknown numbers; photographs of vehicles; CCTV footage if available.
+Create:
+Evidence_Date_ThreatCase
+Folders:
+Screenshots
+ Calls
+ Photos
+ Witnesses
+ Complaint Copies
+ Videos
+Upload backup immediately:
+Google Drive
+Do not keep only on one phone.
+11.5 Live Location & Emergency Contact Protection Process
+Open WhatsApp ? Attachment ? Location ? Live Location ? select duration ? send to trusted contacts.
+Guide:
+WhatsApp Live Location Help
+For emergencies use:
+112 India Emergency Support
+Set emergency contacts in advance.
+11.6 Witness Protection Awareness Process
+India has a formal Witness Protection Scheme intended to give confidence and safety mechanisms to witnesses in sensitive cases.
+Read:
+Witness Protection Scheme 2018 PDF
+Action process:
+Read protection categories ? maintain threat timeline ? preserve evidence ? discuss risk level with legal support ? preserve complaint records.
+Do not assume witness protection happens automatically.
+11.7 If Accused Uses Family, Caste or Village Pressure
+Common statements:
+"Case hata do."
+ "Bachchon ka socho."
+ "Gaon mein rehna mushkil kar denge."
+ "Court jaake kuch nahi milega."
+Pressure through social or family networks is a commonly reported pattern.
+Process:
+Record person name ? relation ? date ? exact wording ? witnesses ? preserve messages.
+Do not ignore indirect threats.
+11.8 Social Visibility Safety Method
+If repeated threats continue:
+Create complete evidence package ? timeline ? cloud backup ? share with trusted support persons.
+Use commonly used platforms like WhatsApp and Facebook carefully for communication and support.
+Do not publicly reveal sensitive identities in sexual assault or child cases.
+11.9 AI Mandatory Questions Before Further Action
+AI must ask: Are threats active now? Any calls/screenshots? Children at risk? Anyone following victim? Any repeat visitors? Evidence backed up? Safe place reached? Timeline created? Emergency support informed?
+In villages many cases become dangerous after complaints are filed, not before. Protection, visibility, and documentation must continue until risk reduces.
+SECTION 12 - SOCIAL MEDIA, DIGITAL SUPPORT NETWORKS, JOURNALISTS, PUBLIC VISIBILITY & COMMUNITY SAFETY ESCALATION PROTOCOL
+(Facebook, WhatsApp, Local Media, Public Pressure, Community Support & Safe Visibility Framework | Village & Tier-3 India Support System)
+This section applies when local systems fail, repeated complaints create no action, victim faces threats, police delays continue, powerful persons suppress issues, land mafia pressure exists, caste intimidation starts, witnesses disappear, or victims become isolated. Common village reality: many villagers now use Facebook, WhatsApp, YouTube and local social groups more than websites. Proper visibility can sometimes create support, documentation, and safety pressure; careless posting can create legal risk, retaliation, or expose victims. AI must treat social media as a support and safety tool, not a replacement for evidence or formal complaint systems.
+12.1 When Social Visibility Should Be Considered
+Possible situations: repeated complaint delays; continued threats after complaint; pressure by influential persons; missing person cases; land capture pressure; repeated harassment; witnesses intimidated; local systems unresponsive; victim isolated; urgent need for support network creation.
+AI must ask: Is victim currently safe? Woman/minor involved? Sensitive identity risk? Any active threats? Evidence organized? Timeline ready?
+Do not post first and think later.
+12.2 Information Preparation Process Before Any Post
+Create one folder:
+Public_Support_Date
+Example:
+Public_Support_03July
+Prepare:
+Timeline; complaint dates; photographs; screenshots; complaint numbers; witness information if appropriate; summary of issue; supporting documents.
+Do not upload unverified claims.
+Do not upload originals publicly.
+12.3 Safe Public Summary Format
+Before sharing publicly create structured facts:
+Date of incident
+ Village/District
+ Issue category
+ Action already taken
+ Complaint dates
+ Current problem
+ Support needed
+Avoid emotional language only.
+Bad example:
+"sab corrupt hain, koi help nahi karta."
+Better:
+"Land occupied on 20 June; complaint submitted 22 June; repeated threats continue; evidence available."
+Facts create credibility.
+12.4 Facebook Usage Process (Common Village Platform)
+Facebook remains widely used for local groups and communication.
+Official access: Facebook
+Basic process:
+Login ? search district groups/community groups ? identify local citizen pages ? join ? prepare factual post ? upload limited supporting evidence.
+Do not upload:
+minor identities; sexual assault victim identities; medical reports containing sensitive information; children's photos in sensitive matters.
+Take screenshots after posting.
+12.5 WhatsApp Support Group Process
+WhatsApp is frequently used in villages.
+Help guide: WhatsApp Help Center
+Create support group:
+Family
+ Trusted persons
+ Support volunteers
+ Evidence coordinators
+Group purpose:
+location sharing; evidence copies; emergency updates; timeline maintenance.
+Do not add unknown people.
+12.6 Local Journalists & Digital Creator Outreach Process
+Common mistake: villagers send only "help urgently."
+Prepare message:
+Date + issue + district + current risk + action already taken + evidence availability.
+Example structure:
+Incident: land occupied
+ Complaint filed: yes
+ Threats: yes
+ Documents: available
+Keep communication factual.
+Do not exaggerate events.
+12.7 Social Media Safety Rules
+Never publicly post:
+sexual assault victim identity; child identity; Aadhaar numbers; banking details; full addresses where safety risk exists; sensitive medical records; original land documents.
+Blur or remove sensitive information before sharing.
+Use screenshots rather than exposing entire records where possible.
+12.8 Cloud Backup Before Public Action
+Before sharing publicly:
+Upload evidence backup:
+Google Drive
+Store:
+Photos
+ Complaint copies
+ Videos
+ Medical papers
+ Threat records
+ Timelines
+Share only with trusted persons.
+Public posts are not backups.
+12.9 AI Decision Rules
+AI should recommend social visibility only after asking:
+Is victim safe? Sensitive identity involved? Child involved? Evidence backed up? Timeline created? Public posting risk understood? Formal complaint already initiated?
+Social support can increase visibility and safety, but careless exposure can create additional harm. Social media should strengthen protection systems, not replace them.
+SECTION 13 - LAWYER FRAUD, MIDDLEMEN, EXCESS FEES, FALSE PROMISES & LEGAL EXPLOITATION RESPONSE PROTOCOL
+(Advocate Selection, Fee Safety, Document Protection & Anti-Fraud Framework | Village & Tier-3 India Support System)
+This section applies when villagers are pressured into paying large fees, middlemen claim "upar tak setting hai," lawyers demand money without receipts, original papers are retained, repeated dates occur without explanation, fake guarantees are given, or victims are told "judge tak paise jayenge." Common village pattern: incident happens ? fear starts ? family panics ? local person recommends lawyer ? money paid immediately ? documents handed over ? no written records remain. AI must treat legal exploitation as a documentation + verification + payment control problem, not only a lawyer problem.
+13.1 Immediate Risk Identification
+Identify warning signs: no written fee discussion; demand for cash only; refusal to provide receipts; guarantee of "100% victory"; pressure for urgent payment; asking for all original papers; repeated unexplained fees; "judge/police setting" claims; no case updates; refusal to share copies.
+AI must ask: Written fee available? Receipts received? Originals submitted? Payment already made? Any documents withheld?
+13.2 Lawyer Selection Process Before Paying
+Step-1: Do not choose first person suggested by crowds, local leaders, brokers, or police station surroundings.
+Step-2: Collect minimum two or three opinions if possible.
+Step-3: Ask directly:
+Case category handled?
+ Approximate process?
+ Estimated cost?
+ Documents needed?
+ Expected stages?
+Do not ask only:
+"Case jeet jayega?"
+No genuine person can guarantee outcomes.
+13.3 Fee Documentation Process
+Before payment create:
+Payment_Record_Date
+Write:
+Date:
+ Amount:
+ Purpose:
+ Person Paid:
+ Phone Number:
+ Payment Method:
+ Witness:
+Always request receipt.
+Even handwritten receipts are better than nothing.
+Do not hand over large cash amounts without records.
+13.4 Digital Payment Safety Method
+Prefer payment methods creating records.
+Use:
+Bank transfer; UPI; digital payments.
+Preserve screenshots.
+Avoid:
+cash without witnesses; undocumented payments; "baad mein receipt milegi."
+Store screenshots in:
+Evidence_Date_LegalExpense
+Upload backup:
+Google Drive
+13.5 Original Document Protection Process
+Many villagers permanently lose papers.
+Never hand over originals without copies.
+Before submitting documents:
+Photograph all pages ? scan all pages ? create digital folder ? save copies with relatives.
+Recommended folder:
+LandPapers_Copy
+ Medical_Copy
+ Complaint_Copy
+Keep document list:
+Document Name
+ Pages
+ Date Given
+ Returned: Yes/No
+13.6 If Lawyer Refuses Copies or Updates
+Common statements:
+"Sab mere paas rehne do."
+ "Baad mein de denge."
+ "Trust rakho."
+ "Aapko samajh nahi aayega."
+Process:
+Request copy politely ? preserve message ? write date of request ? maintain payment record ? document refusals.
+Do not rely only on verbal trust.
+13.7 Free Legal Support Alternatives
+Many villagers do not know alternatives exist.
+Use:
+Nyaya Bandhu Portal
+Tele-Law Portal
+UMANG
+These systems provide access pathways that may reduce dependence on middlemen and expensive first consultations.
+13.8 If Money Already Paid and Problems Started
+Do not panic.
+Record:
+Amount paid; dates; receipts; screenshots; witnesses; documents submitted; promises made; calls/messages.
+Create chronology:
+15 June - consultation
+ 18 June - payment
+ 25 June - no updates
+Timeline protects memory.
+13.9 AI Mandatory Questions
+AI must ask: Receipts available? Originals submitted? Written fee discussed? Payment screenshots available? Copies preserved? Any guarantees given? Any middlemen involved?
+Many village families lose money not because legal help was impossible, but because fear caused immediate decisions without documentation.
+SECTION 14 - WOMEN SAFETY, DOMESTIC VIOLENCE, DOWRY PRESSURE, MARITAL ABUSE & FAMILY THREAT RESPONSE PROTOCOL
+(Household Violence, Repeated Abuse, Economic Control, Threats & Protection Framework | Village & Tier-3 India Support System)
+This section applies when women face domestic violence, repeated beatings, forced confinement, dowry pressure, threats from husband or in-laws, emotional abuse, control of money, restriction on movement, marital assault, threats regarding children, pressure to withdraw complaints, or violence justified as "ghar ka mamla." Common village reality: victims hear "shaadi mein hota rehta hai," "bachchon ke liye seh lo," "maayke mat jao," or "ghar ki izzat kharab ho jayegi." Many women remain trapped because violence starts small, financial dependence exists, phones are controlled, and family pressure replaces support. AI must prioritize safety ? evidence ? support network ? documentation ? legal/medical help, not forced compromise.
+14.1 Immediate Risk Classification
+Mark High Risk / Emergency if any exist: repeated physical violence; choking attempt; severe injuries; threats to kill; weapons present; pregnancy with violence; threats involving children; locked confinement; forced isolation; repeated night violence; husband/in-laws preventing outside contact; suicidal threats used for control; stalking after separation; acid threats; threats after complaints.
+AI must ask: Is victim safe now? Children involved? Any injuries? Can victim safely use phone? Any previous incidents? Weapons involved? Anyone nearby for support?
+If immediate danger exists, execute Section-1.
+14.2 Immediate Offline Safety Process
+Step-1: Move victim and children to safe location if risk high. Options: trusted relatives, neighbors, hospital, women support person, public place, shelter support if available.
+Step-2: Do not leave victim isolated after severe violence.
+Support structure:
+Person-1 ? stays physically
+ Person-2 ? preserves records
+ Person-3 ? contacts support/help
+Step-3: Prepare emergency bag if repeated violence exists.
+Keep ready:
+ID copies; phone charger; medicines; children documents; cash if possible; complaint copies; emergency numbers.
+Do not wait for next violence incident.
+14.3 Evidence Documentation Process
+Many women later hear: "proof kahan hai?"
+Collect and preserve: injury photos; broken objects; threatening voice notes; messages; call logs; screenshots; hospital papers; neighbor witness details; photos of damage.
+Create:
+Evidence_Date_DomesticIssue
+Example:
+Evidence_05July_DomesticViolence
+Upload backup:
+Google Drive
+Keep copies outside home if risk exists.
+14.4 Incident Timeline Process
+Create chronology:
+15 June - verbal abuse
+ 18 June - dowry demand
+ 20 June - physical assault
+ 25 June - threats continued
+Write:
+Date
+ Place
+ Who present
+ What happened
+ Witnesses
+Repeated patterns matter.
+14.5 Medical Support Process
+If injuries exist:
+Visit nearest government hospital or medical facility ? explain incident truthfully ? preserve prescriptions and reports ? photograph papers.
+Health information:
+National Health Portal India
+Do not ignore small injuries; repeated violence patterns become important.
+14.6 Digital Safety Rules
+Many abusive situations include phone monitoring.
+If phone access controlled:
+Create backup with trusted relative; save evidence to cloud; change important passwords if safe; maintain hidden copies where necessary.
+Use:
+Google Drive
+Do not share evidence with unknown persons.
+14.7 Free Legal & Support Pathways
+Use:
+Nyaya Bandhu Portal
+Tele-Law Portal
+UMANG
+For non-tech users: Common Service Centres can help with registrations and guidance.
+14.8 Social Pressure Documentation Process
+Common statements:
+"Ghar ki baat ghar mein rakho."
+ "Bachchon ke liye seh lo."
+ "Case karogi toh badnami hogi."
+ "Maayke mat jao."
+Record:
+Who said it; relation; date; witnesses; messages if any.
+Indirect pressure is also documentation.
+14.9 Child Protection During Domestic Violence
+If children witness violence:
+Record child safety concerns; avoid leaving children with active violent persons where immediate risk exists; preserve school or behavior concerns if relevant.
+Children often become hidden victims.
+14.10 AI Mandatory Questions Before Further Action
+AI must ask: Victim safe now? Children involved? Any injuries? Photos taken? Timeline created? Phone access safe? Evidence backed up? Trusted support available? Repeat violence history?
+Many women in villages suffer long periods of violence because support begins too late. Safety and documentation should begin at first repeated signs, not only after severe harm.
+SECTION 15 - CHILD SAFETY, CHILD ABUSE, CHILD LABOUR, CHILD MARRIAGE, ASSAULT, MISSING CHILD & CHILD PROTECTION RESPONSE PROTOCOL
+(Minor Protection, School Safety, Exploitation, Violence & Emergency Child Support Framework | Village & Tier-3 India Support System)
+This section applies where a child (under 18 years) faces physical abuse, sexual abuse, assault, child labour, forced marriage, trafficking risk, repeated violence, school harassment, child neglect, missing situations, pressure by family or outsiders, or unsafe environments. Common village reality: people say "bachcha hai bhool jayega," "ghar ka matter hai," "kaam kar raha hai toh kya hua," "shaadi kar denge toh problem khatam." Many child cases remain hidden because children fear speaking, families avoid complaints, and villages treat abuse as discipline or social custom. AI must prioritize child safety ? immediate protection ? evidence ? support network ? documentation ? escalation.
+15.1 Immediate Risk Classification
+Mark High Risk / Emergency if any exist: child missing; sexual abuse suspicion; child repeatedly beaten; child locked/confined; threats by adults; child marriage preparation; severe injuries; trafficking suspicion; child forced into labour; repeated stalking; unsafe adults nearby; child afraid to return home; child threatened into silence.
+AI must ask: Is child safe now? Child age? Any injuries? Child currently with trusted adult? Missing risk? Repeat incidents? Immediate danger nearby?
+If immediate danger exists execute Section-1.
+15.2 Immediate Offline Safety Process
+Step-1: Move child to safe environment immediately. Options: trusted relatives, school staff, hospital, support person, safe public area.
+Step-2: Keep child with trusted adult. Do not leave child alone after serious incident.
+Suggested support structure:
+Person-1 ? stay with child
+ Person-2 ? document details
+ Person-3 ? contact support/help
+Step-3: Avoid aggressive confrontation in front of child. Child fear increases when crowds, fights, or pressure occur.
+15.3 Child Information Documentation Process
+Create immediate child safety record:
+Name:
+ Age:
+ Village:
+ School:
+ Incident Date:
+ Persons involved:
+ Threats:
+ Witnesses:
+ Current safety status:
+Do not depend on memory.
+15.4 Evidence Preservation Process
+Collect and preserve where appropriate: injury photos; school notes; messages; screenshots; witness details; call records; photographs of work sites if labour involved; transport details; threat messages.
+Create:
+Evidence_Date_ChildCase
+Example:
+Evidence_06July_ChildSafety
+Backup immediately:
+Google Drive
+Keep copies with trusted adults.
+15.5 CHILDLINE / Emergency Child Support Process
+India operates child emergency support services.
+Official information: CHILDLINE India Information
+Emergency child helpline:
+1098
+Call process:
+Call 1098 ? provide child age ? village ? district ? issue summary ? safety risk ? location.
+Do not simply say:
+"bachcha problem mein hai."
+Say:
+"14-year-old child missing since evening; last seen near school route."
+Structured information helps.
+Child emergency systems support children in distress situations. (childlineindia.org.in)
+15.6 Child Marriage Warning Protocol
+Indicators: marriage preparations for minor; school withdrawal; pressure on girls; sudden engagement due to family pressure.
+Immediate process:
+Record dates; preserve invitations/messages if any; identify witnesses; document child age proof; preserve school records.
+Do not ignore because event "not happened yet."
+Prevention starts early.
+15.7 Child Labour Documentation Process
+Common examples: shop work; factory work; field labour under pressure; hazardous work; long hours preventing school.
+Collect:
+work location; photos if safe; employer details; timings; witness details; child school status.
+Document sequence.
+15.8 Missing Child / Trafficking Risk Process
+Immediately collect:
+recent photograph; clothes description; phone details if any; route information; friends list; vehicle details; last location.
+Do not wait "24 hours."
+Start documentation immediately.
+Use emergency support:
+112 India Emergency Support
+15.9 School & Community Support Method
+Inform trusted teachers, school administration, relatives, and support persons where safe and appropriate.
+Silence isolates children.
+15.10 AI Mandatory Questions Before Further Action
+AI must ask: Child age? Safe location reached? Trusted adult present? Any injuries? Child missing? Timeline created? Evidence backed up? Child helpline contacted? Repeat incidents?
+Children often cannot independently seek help; therefore adults and support systems must act quickly and document early signs rather than waiting for serious harm.
+SECTION 16 - MISSING PERSON, KIDNAPPING, SUSPICIOUS DISAPPEARANCE & HUMAN TRAFFICKING RESPONSE PROTOCOL
+(Children, Women, Men, Elderly & High-Risk Missing Cases Framework | Village & Tier-3 India Support System)
+This section applies when a person suddenly goes missing, does not return home, disappears after threats, goes missing after land disputes, harassment, domestic violence, financial disputes, school travel, work travel, marriage pressure, social conflict, or suspected kidnapping/trafficking. Common village reality: families hear "24 ghante wait karo," "khud aa jayega," "friends ke saath gaya hoga," or "badnami mat karo." Delay destroys evidence. AI must treat missing situations as time-sensitive evidence + movement tracking + safety + documentation problems.
+16.1 Immediate Risk Classification
+Mark High Risk / Emergency if any exist: child missing; woman missing after threats; person disappeared after complaint filing; kidnapping suspicion; repeated calls before disappearance; suicide concern; trafficking suspicion; mentally vulnerable person missing; elderly person missing; known enemies; land disputes; last location near isolated areas; suspicious vehicles; forced marriage pressure; phone switched off immediately after disappearance.
+AI must ask: Age? Last seen time? Last seen location? Any threats before disappearance? Phone active? Child involved? Vehicle details available? Any previous missing incidents?
+If danger appears immediate execute Section-1.
+16.2 Immediate Offline Response Process (First Hour)
+Step-1: Do not wait for 24 hours. Immediate action begins as soon as unusual disappearance becomes known.
+Step-2: Create Missing Person Information Sheet
+Name:
+ Age:
+ Photo:
+ Height:
+ Clothes:
+ Phone Number:
+ Last Seen Location:
+ Time:
+ Vehicle Used:
+ Known Friends:
+ Threat History:
+ Medical Conditions:
+Do not depend on memory.
+Step-3: Inform relatives and trusted support persons immediately.
+Person-1 ? collect records
+ Person-2 ? contact support
+ Person-3 ? maintain timeline
+Avoid confusion.
+16.3 Digital Device & Phone Tracking Process
+Collect immediately:
+phone number; last call details; WhatsApp last activity; screenshots; social media activity; recent contacts; travel messages; payment records if available.
+If family has access to Google account/location features:
+Open Google account ? security/activity ? location or device information if available.
+Google account information: Google Account Help
+Do not attempt illegal access.
+16.4 Timeline Creation Process
+Create chronology:
+15 June - threats started
+ 18 June - unknown calls
+ 20 June, 5:30 PM - left home
+ 20 June, 6:15 PM - phone switched off
+Record:
+Date
+ Time
+ Location
+ Persons spoken with
+Timelines become critical.
+16.5 Immediate Digital Evidence Collection
+Create:
+Evidence_Date_MissingCase
+Example:
+Evidence_07July_Missing
+Store:
+Photos
+ Call logs
+ Screenshots
+ Messages
+ Threat records
+ Friend details
+ Vehicle details
+Upload backup:
+Google Drive
+Never rely on one phone.
+16.6 Social Media Missing Support Process
+For urgent visibility prepare factual post:
+Name
+ Age
+ Village/District
+ Last seen date/time
+ Clothes
+ Phone contact
+Use commonly used platforms:
+Facebook
+ WhatsApp
+Do not spread rumors or unverified accusations.
+Take screenshots after posting.
+16.7 Emergency Support Process
+Use:
+112 India Emergency Support
+For children use:
+CHILDLINE India Information
+Emergency Child Helpline: 1098
+Provide structured information:
+Name + age + last location + timing + risk factors.
+16.8 Human Trafficking Warning Signs
+Warning indicators: job offers with little information; unknown persons arranging transport; sudden disappearance after recruitment; repeated secret calls; pressure on girls/minors; movement across districts without explanation.
+Preserve:
+numbers; messages; photos; vehicle details; recruiter names.
+Document immediately.
+16.9 AI Mandatory Questions Before Further Action
+AI must ask: Child or adult? Last seen time? Photo available? Phone active? Threat history? Timeline created? Social visibility started? Evidence backed up? Emergency contacted?
+In village environments many missing cases lose crucial early evidence because families wait for social reassurance instead of beginning documentation immediately.
+SECTION 17 - CASE TRACKER, INCIDENT TIMELINE, FOLLOW-UP REGISTER & AI CASE MANAGEMENT PROTOCOL
+(Structured Record System | Village & Tier-3 India Support System)
+This section applies to every case category: assault, rape, land seizure, caste harassment, threats, missing persons, domestic violence, corruption, police delay, child safety, or legal disputes. Common village reality: victims repeatedly visit police stations, hospitals, lawyers, revenue offices, panchayat meetings, and district offices but preserve no structured records. After weeks or months they forget dates, officer names, complaint numbers, witness details, payments made, or threats received. Cases then become confusion-driven. AI must maintain a structured incident register and timeline from Day-1.
+No event should remain verbal only.
+
+17.1 Master Rule - "If It Was Not Written, It May Later Be Treated As Never Happened"
+Immediately create one master file:
+Case_Name_Date
+Examples:
+LandDispute_05July
+ ThreatCase_12July
+ MissingChild_20June
+ DomesticViolence_18July
+Inside maintain:
+Timeline
+ Complaint Copies
+ Photos
+ Medical Papers
+ Witness List
+ Threat Log
+ Payments
+ Legal Notes
+ Escalation Records
+Keep digital + paper copies.
+Backup:
+Google Drive
+
+17.2 MASTER INCIDENT SHEET FORMAT
+Create and fill:
+Case Type:
+ Village:
+ District:
+ Victim Name:
+ Age:
+ Primary Issue:
+ Accused Name:
+ Current Risk Level: Low/Medium/High
+ Women/Minor Involved: Yes/No
+ Threat Active: Yes/No
+ Current Safe Location:
+ Emergency Contact:
+ Evidence Backup Completed: Yes/No
+Do not leave fields empty.
+Update when new information arrives.
+
+17.3 DAILY INCIDENT TIMELINE REGISTER
+Maintain sequence exactly.
+Format:
+Date | Time | Event | Place | Persons | Proof Available
+Example:
+15 June | 7:15 PM | Threat call received | Home | Ravi + unknown number | Call screenshot
+16 June | 11:00 AM | Police station visit | XYZ Station | SI Sharma | Complaint photo
+18 June | 4:30 PM | Repeat threats | Field road | Two persons | Witness available
+Small events become important later.
+
+17.4 OFFICE VISIT TRACKER
+Village families often visit offices repeatedly and later forget details.
+Maintain:
+Date:
+ Office:
+ Officer Name:
+ Designation:
+ Documents Submitted:
+ Response Given:
+ Next Date:
+Example:
+22 June | Tehsil Office | Rajesh Kumar | Clerk | Land papers | Asked to return | 28 June
+Do not trust memory.
+
+17.5 COMPLAINT TRACKER
+Create table:
+Complaint Date | Submitted To | Complaint Number | Documents Attached | Status
+Examples:
+20 June | Police Station | Not received | Medical report | Pending
+24 June | District Office | D-1456 | Photos + application | Under process
+Take screenshots and photos of submissions.
+
+17.6 THREAT REGISTER
+Threats are often forgotten or merged.
+Maintain:
+Date:
+ Phone Number:
+ Visitor Name:
+ Vehicle Number:
+ Exact Words:
+ Witness:
+ Evidence:
+Example:
+26 June | 98XXXXXX | Two unknown men | UP32ABXXXX | "Case wapas lo" | Neighbor present | Audio
+Record exact words.
+
+17.7 LEGAL EXPENSE REGISTER
+Many villagers later discover they spent money but have no records.
+Maintain:
+Date | Paid To | Purpose | Amount | Receipt | Payment Mode
+Example:
+27 June | Advocate | Consultation | ?500 | Yes | UPI
+Preserve payment screenshots.
+Store backup:
+Google Drive
+
+17.8 EVIDENCE INDEX SHEET
+Do not store files randomly.
+Create:
+File Number | Evidence Type | Date | Stored Where
+Example:
+E-01 | Injury Photo | 18 June | Phone + Drive
+E-02 | Threat Recording | 20 June | Drive + Relative phone
+E-03 | Complaint Copy | 22 June | Folder + Drive
+This prevents document loss.
+
+17.9 AI FOLLOW-UP QUESTIONS AFTER EVERY SESSION
+AI should ask:
+Any new threats?
+ Any office visits?
+ Any new evidence?
+ Any complaint updates?
+ Any calls/messages?
+ Any injuries?
+ Any expenses?
+ Safe currently?
+AI must continuously update timeline.
+
+17.10 CASE STATUS DASHBOARD FORMAT
+Maintain:
+Case Stage: Evidence / Complaint / Medical / Escalation / Legal Aid / Safety Monitoring
+Risk Level: Low / Medium / High
+Pending Actions:
+? Upload evidence
+ ? Complaint copy backup
+ ? Medical records
+ ? Legal support
+ ? Witness details
+ ? Threat tracking
+Cases are lost not only because rights were weak, but because information became scattered. Structure creates protection.
+
