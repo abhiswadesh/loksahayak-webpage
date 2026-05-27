@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>आपकी मदद — अभी, यहाँ | Get Help Now - LokSahayak</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Join WhatsApp Community</a>
+                <a href="https://instagram.com/loksahayak" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Join Instagram Community</a>
+                <a href="tel:+91XXXXXXXXXX"><i class="fa-solid fa-phone"></i> Helpline: +91-XXXXXXXXXX</a>
+            </div>
+            <div class="top-bar-right">
+                <div id="google_translate_element"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div>Lok<span>Sahayak</span></div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">What We Do</a></li>
+                <li><a href="team.html">Our Team</a></li>
+                <li><a href="impact.html">Impact</a></li>
+                <li><a href="volunteer.html">Join Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="help.html" class="btn btn-primary" style="background-color: var(--dark-charcoal); color: var(--white);">GET HELP NOW</a>
+            </div>
+            <button class="hamburger"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="overlay"></div>
+    <div class="mobile-menu">
+        <button class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="help.html" style="color: var(--primary-saffron);">GET HELP NOW</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <div style="background-color: var(--primary-saffron); color: var(--white); padding: 60px 0; text-align: center;">
+        <div class="container">
+            <h1 style="color: var(--white); margin-bottom: 10px;">आपकी मदद — अभी, यहाँ</h1>
+            <p style="font-size: 1.2rem; font-family: var(--font-accent);">Your Help — Right Now</p>
+            <p style="margin-top: 20px; font-size: 1.1rem; max-width: 600px; margin-left: auto; margin-right: auto;">यह page बनी है सिर्फ एक काम के लिए — आपकी समस्या तक तुरंत पहुँचने के लिए।</p>
+        </div>
+    </div>
+
+    <!-- Reassurance Strip -->
+    <div style="background-color: var(--dark-charcoal); color: var(--white); padding: 15px 0; text-align: center;">
+        <div class="container" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; font-size: 0.95rem;">
+            <span>✅ बिल्कुल मुफ्त</span>
+            <span>✅ हिंदी में जवाब</span>
+            <span>✅ 24 घंटे उपलब्ध</span>
+            <span>✅ कोई डेटा बेचा नहीं जाता</span>
+        </div>
+    </div>
+
+    <!-- Help Options -->
+    <section class="section-padding" style="background-color: var(--accent-ivory);">
+        <div class="container">
+            <div class="grid grid-2" style="gap: 40px; align-items: start;">
+                
+                <!-- Option 1: WhatsApp -->
+                <div class="card" style="border: 2px solid #25D366; text-align: center; position: relative; overflow: hidden;">
+                    <div style="background-color: #25D366; color: white; position: absolute; top: 0; left: 0; width: 100%; padding: 5px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase;">Most Recommended</div>
+                    <div class="card-icon" style="margin: 30px auto 15px; color: #25D366; font-size: 4rem; width: 80px; height: 80px;"><i class="fa-brands fa-whatsapp"></i></div>
+                    <h2 style="margin-bottom: 15px; font-size: 1.8rem;">WhatsApp पर मैसेज करें</h2>
+                    <p style="font-size: 1.1rem; margin-bottom: 20px; color: var(--text-light);">सबसे तेज़ — हमारी team कुछ ही मिनटों में जवाब देती है<br>Hindi में लिखें, अपनी समस्या बताएं।</p>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=नमस्ते%20LokSahayak%2C%20मुझे%20मदद%20चाहिए%3A%20" class="btn btn-whatsapp" style="font-size: 1.2rem; padding: 15px 30px;" target="_blank">WhatsApp पर अभी भेजें &rarr;</a>
+                </div>
+
+                <!-- Option 2: Form -->
+                <div class="card">
+                    <h3 style="margin-bottom: 20px; text-align: center;">📋 Problem Form Submit</h3>
+                    <form action="https://formspree.io/f/placeholder" method="POST">
+                        <div class="form-group">
+                            <input type="text" name="name" class="form-control" placeholder="Name *" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="location" class="form-control" placeholder="Village / District *" required>
+                        </div>
+                        <div class="form-group">
+                            <select name="category" class="form-control">
+                                <option value="" disabled selected>Select Category</option>
+                                <option>Agriculture</option>
+                                <option>Crime</option>
+                                <option>Scheme</option>
+                                <option>Certificate</option>
+                                <option>Land</option>
+                                <option>Bank</option>
+                                <option>Corruption</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="problem" class="form-control" rows="4" placeholder="Your Problem *" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit — हमें भेजें</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Summary -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2025 LokSahayak | In Collaboration with Pulin Foundation | <a href="index.html" style="color: var(--primary-saffron);">Back to Home</a></p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/91XXXXXXXXXX" class="floating-whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
